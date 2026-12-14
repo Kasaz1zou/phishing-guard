@@ -5,7 +5,7 @@
 //   GEMINI_API_KEY=xxxx node scripts/evaluate.mjs   … Gemini も使う（URLだけを送る。ページは開かない）
 //
 // オプション（環境変数）:
-//   GEMINI_MODEL  使うモデル（既定: gemini-flash-latest）
+//   GEMINI_MODEL  使うモデル（既定: gemini-3.5-flash-lite）
 //   DELAY_MS      リクエスト間隔ミリ秒（既定: 6500 = 無料枠の回数制限よけ）
 //   LIMIT         各ラベルから使う件数（既定: 全件）
 //
@@ -28,14 +28,21 @@ const rows = readFileSync(new URL("../data/dataset.csv", import.meta.url), "utf8
     const [url, label] = l.split(",");
     return { url: refang(url), label };
   });
-const counts = { phishing: 0, legitimate: 0 };
-const data = rows.filter((r) => (counts[r.label] = (counts[r.label] || 0) + 1) <= limit);
+// フィッシングと正規を交互に並べる（途中で止まっても件数が偏らないように）
+const ph = rows.filter((r) => r.label === "phishing").slice(0, limit);
+const lg = rows.filter((r) => r.label === "legitimate").slice(0, limit);
+const data = [];
+for (let i = 0; i < Math.max(ph.length, lg.length); i++) {
+  if (ph[i]) data.push(ph[i]);
+  if (lg[i]) data.push(lg[i]);
+}
+let quotaExhausted = false;
 
 const results = [];
 for (const [i, r] of data.entries()) {
   const rule = analyzeUrl(r.url);
   const row = { ...r, ruleScore: rule.score, ruleLevel: rule.level, ai: null, aiConf: null, final: rule.level };
-  if (apiKey) {
+  if (apiKey && !quotaExhausted) {
     for (let attempt = 0; attempt < 3; attempt++) {
       try {
         const ai = await askGemini({ apiKey, model, url: r.url });
@@ -44,11 +51,19 @@ for (const [i, r] of data.entries()) {
         break;
       } catch (e) {
         row.aiError = e.message.slice(0, 120);
+        if (/per day|PerDay/i.test(e.message)) {
+          // 無料枠の1日の上限。ここで Gemini 判定を打ち切り、残りはルール判定だけ集計する
+          console.log(`\n1日の無料枠に達したため、${i} 件目で Gemini 判定を止めました`);
+          quotaExhausted = true;
+          break;
+        }
         if (/429/.test(e.message)) await sleep(30000); else break;
       }
     }
-    process.stdout.write(`\r${i + 1}/${data.length}`);
-    await sleep(delay);
+    if (!quotaExhausted) {
+      process.stdout.write(`\r${i + 1}/${data.length}`);
+      await sleep(delay);
+    }
   }
   results.push(row);
 }

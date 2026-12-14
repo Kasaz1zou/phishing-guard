@@ -18,7 +18,7 @@ test("Gemini の応答(JSON)を読み取れる", async () => {
   });
   assert.equal(r.verdict, "phishing");
   assert.equal(fakeFetch.last.headers["x-goog-api-key"], "k");
-  assert.match(fakeFetch.last.url, /gemini-flash-latest:generateContent$/);
+  assert.match(fakeFetch.last.url, /gemini-3.5-flash-lite:generateContent$/);
   assert.equal(fakeFetch.last.body.generationConfig.responseMimeType, "application/json");
   assert.match(fakeFetch.last.body.contents[0].parts[0].text, /PayPal ログイン/);
 });

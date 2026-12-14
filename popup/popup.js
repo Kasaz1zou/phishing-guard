@@ -111,7 +111,7 @@ async function loadSettings() {
 $("saveSettings").onclick = async () => {
   await send({ type: "saveSettings", settings: {
     apiKey: $("apiKey").value.trim(),
-    model: $("model").value.trim() || "gemini-flash-latest",
+    model: $("model").value.trim() || "gemini-3.5-flash-lite",
     autoAi: $("autoAi").checked,
   } });
   $("saved").textContent = "保存しました";

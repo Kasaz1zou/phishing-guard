@@ -1,7 +1,7 @@
 // Gemini API によるフィッシング判定
 // ルール判定（detector.js）とは別に、URLとページの内容をAIに読ませて判定する。
 
-export const DEFAULT_MODEL = "gemini-flash-latest";
+export const DEFAULT_MODEL = "gemini-3.5-flash-lite"; // 無料枠の1日の回数が多い軽量モデル
 const ENDPOINT = "https://generativelanguage.googleapis.com/v1beta/models";
 
 const SYSTEM_PROMPT = `あなたはフィッシングサイトを見分けるセキュリティ専門家です。
@@ -62,7 +62,7 @@ export async function askGemini({ apiKey, model = DEFAULT_MODEL, fetchFn = fetch
     const body = await res.text();
     const hint = res.status === 400 || res.status === 403 ? "（APIキーが正しいか確認してください）"
       : res.status === 429 ? "（無料枠の回数制限です。少し待ってください）" : "";
-    throw new Error(`Gemini API エラー ${res.status}${hint}: ${body.slice(0, 200)}`);
+    throw new Error(`Gemini API エラー ${res.status}${hint}: ${body.slice(0, 200)}${/PerDay/.test(body) ? " PerDay" : ""}`);
   }
   const data = await res.json();
   const text = data.candidates?.[0]?.content?.parts?.map((p) => p.text || "").join("") || "";
