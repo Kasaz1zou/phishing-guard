@@ -1,0 +1,8 @@
+{
+ "gemini-3.5-flash-lite hxxps://www[.]fjminbei[.]com/qxvotdd8#/login": {
+  "verdict": "suspicious",
+  "confidence": 85,
+  "brand": "",
+  "reason": "URLのドメイン（fjminbei.com）が一般的な有名企業の公式ドメインと一致していません。"
+ }
+}

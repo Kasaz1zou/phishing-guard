@@ -1,73 +1,105 @@
-// 実験: ルール判定と Gemini 判定の精度を比べる
+// 実験: 4つの判定方式の精度を比べる
+//   1. 自作ルール（src/detector.js）
+//   2. 公開機械学習モデル（pirocheto/phishing-url-detection、MITライセンス）
+//   3. Gemini（URLだけを送る。偽サイトのページは開かない）
+//   4. 二段構え：公開モデルが「危険」としたURLだけ Gemini に確認させる
 //
 // 使い方:
-//   node scripts/evaluate.mjs                       … ルール判定だけ
-//   GEMINI_API_KEY=xxxx node scripts/evaluate.mjs   … Gemini も使う（URLだけを送る。ページは開かない）
+//   npm run eval            … 世界のフィッシング（OpenPhish）
+//   npm run eval:jp         … 日本向けフィッシング（JPCERT/CC）
+//   GEMINI_API_KEY=xxxx を付けると Gemini も使う
 //
 // オプション（環境変数）:
 //   GEMINI_MODEL  使うモデル（既定: gemini-3.5-flash-lite）
-//   DELAY_MS      リクエスト間隔ミリ秒（既定: 6500 = 無料枠の回数制限よけ）
-//   LIMIT         各ラベルから使う件数（既定: 全件）
+//   DELAY_MS      Gemini へのリクエスト間隔ミリ秒（既定: 4500）
+//   DATASET       dataset（既定）または jp
 //
-// data/dataset.csv の URL は誤クリック防止のため「無害化」(hxxp, [.]) してある。
+// Gemini の結果は results/gemini-cache.json に保存し、同じURLは二度問い合わせない
+// （無料枠は1モデルあたり1日の回数に上限がある）。
+// data/*.csv の URL は誤クリック防止のため「無害化」(hxxp, [.]) してある。
 
-import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdirSync, existsSync } from "node:fs";
 import { analyzeUrl } from "../src/detector.js";
-import { askGemini, combine, DEFAULT_MODEL } from "../src/gemini.js";
+import { askGemini, DEFAULT_MODEL } from "../src/gemini.js";
+import { createMlScorer } from "./ml-node.mjs";
 
 const refang = (u) => u.replace(/^hxxp/, "http").replaceAll("[.]", ".");
+const defang = (u) => u.replace(/^http/, "hxxp").replaceAll(".", "[.]");
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const file = (p) => new URL(`../${p}`, import.meta.url);
 
 const apiKey = process.env.GEMINI_API_KEY;
 const model = process.env.GEMINI_MODEL || DEFAULT_MODEL;
-const delay = Number(process.env.DELAY_MS ?? 6500);
-const limit = Number(process.env.LIMIT || Infinity);
+const delay = Number(process.env.DELAY_MS ?? 4500);
+const datasetName = process.env.DATASET === "jp" ? "dataset-jp" : "dataset";
+const ML_THRESHOLD = 0.5;
 
-const rows = readFileSync(new URL("../data/dataset.csv", import.meta.url), "utf8")
-  .trim().split("\n").slice(1).map((l) => {
-    const [url, label] = l.split(",");
-    return { url: refang(url), label };
+// 引用符つきCSVの1行を分割する
+function parseCsvLine(line) {
+  const out = []; let cur = "", q = false;
+  for (let i = 0; i < line.length; i++) {
+    const c = line[i];
+    if (q) { if (c === '"' && line[i + 1] === '"') { cur += '"'; i++; } else if (c === '"') q = false; else cur += c; }
+    else if (c === '"') q = true; else if (c === ",") { out.push(cur); cur = ""; } else cur += c;
+  }
+  out.push(cur);
+  return out;
+}
+const rows = readFileSync(file(`data/${datasetName}.csv`), "utf8")
+  .trim().split(/\r?\n/).slice(1).map((l) => {
+    const [url, label, , brand = ""] = parseCsvLine(l);
+    return { url: refang(url), label, brand };
   });
+
 // フィッシングと正規を交互に並べる（途中で止まっても件数が偏らないように）
-const ph = rows.filter((r) => r.label === "phishing").slice(0, limit);
-const lg = rows.filter((r) => r.label === "legitimate").slice(0, limit);
+const ph = rows.filter((r) => r.label === "phishing");
+const lg = rows.filter((r) => r.label === "legitimate");
 const data = [];
 for (let i = 0; i < Math.max(ph.length, lg.length); i++) {
   if (ph[i]) data.push(ph[i]);
   if (lg[i]) data.push(lg[i]);
 }
-let quotaExhausted = false;
 
-const results = [];
-for (const [i, r] of data.entries()) {
+// 1. ルール  2. 公開モデル
+const ml = await createMlScorer();
+const probs = await ml(data.map((r) => r.url));
+const results = data.map((r, i) => {
   const rule = analyzeUrl(r.url);
-  const row = { ...r, ruleScore: rule.score, ruleLevel: rule.level, ai: null, aiConf: null, final: rule.level };
-  if (apiKey && !quotaExhausted) {
-    for (let attempt = 0; attempt < 3; attempt++) {
+  return { ...r, ruleScore: rule.score, ruleLevel: rule.level, mlProb: probs[i] };
+});
+
+// 3. Gemini（キャッシュつき）
+mkdirSync(file("results/"), { recursive: true });
+const cachePath = file("results/gemini-cache.json");
+const cache = existsSync(cachePath) ? JSON.parse(readFileSync(cachePath, "utf8")) : {};
+const key = (url) => `${model} ${defang(url)}`;
+if (apiKey) {
+  let done = 0;
+  for (const r of results) {
+    if (!cache[key(r.url)]) {
       try {
         const ai = await askGemini({ apiKey, model, url: r.url });
-        row.ai = ai.verdict; row.aiConf = ai.confidence; row.aiReason = (ai.reasons || [])[0] || "";
-        row.final = combine(rule, ai);
-        break;
+        cache[key(r.url)] = { verdict: ai.verdict, confidence: ai.confidence,
+          brand: ai.impersonated_brand || "", reason: (ai.reasons || [])[0] || "" };
+        writeFileSync(cachePath, JSON.stringify(cache, null, 1) + "\n");
       } catch (e) {
-        row.aiError = e.message.slice(0, 120);
-        if (/per day|PerDay/i.test(e.message)) {
-          // 無料枠の1日の上限。ここで Gemini 判定を打ち切り、残りはルール判定だけ集計する
-          console.log(`\n1日の無料枠に達したため、${i} 件目で Gemini 判定を止めました`);
-          quotaExhausted = true;
+        if (/PerDay|per day/i.test(e.message)) {
+          console.log(`\n1日の無料枠に達したので止めます（${done}/${results.length}件まで判定済み）。明日もう一度実行すると続きから判定します。`);
           break;
         }
-        if (/429/.test(e.message)) await sleep(30000); else break;
+        if (/429|503/.test(e.message)) { await sleep(30000); continue; }
+        console.log(`\n${defang(r.url)}: ${e.message.slice(0, 100)}`);
       }
-    }
-    if (!quotaExhausted) {
-      process.stdout.write(`\r${i + 1}/${data.length}`);
       await sleep(delay);
     }
+    process.stdout.write(`\r${++done}/${results.length}`);
   }
-  results.push(row);
+  console.log();
 }
-if (apiKey) console.log();
+for (const r of results) {
+  const c = cache[key(r.url)];
+  if (c) Object.assign(r, { ai: c.verdict, aiConf: c.confidence, aiBrand: c.brand, aiReason: c.reason });
+}
 
 // 評価指標
 function metrics(name, predict) {
@@ -79,37 +111,37 @@ function metrics(name, predict) {
     const actual = r.label === "phishing";
     if (p && actual) tp++; else if (p && !actual) fp++; else if (!p && actual) fn++; else tn++;
   }
-  const pct = (x) => (n ? (x * 100).toFixed(1) + "%" : "-");
+  const pct = (x) => (n ? Math.round(x * 1000) / 10 : null);
   const precision = tp / (tp + fp || 1), recall = tp / (tp + fn || 1);
-  return {
-    name, n, tp, fp, tn, fn,
-    accuracy: pct((tp + tn) / n), precision: pct(precision), recall: pct(recall),
-    f1: pct((2 * precision * recall) / (precision + recall || 1)),
-  };
+  return { name, n, tp, fp, tn, fn, accuracy: pct((tp + tn) / n), precision: pct(precision),
+    recall: pct(recall), f1: pct((2 * precision * recall) / (precision + recall || 1)) };
 }
 
+const mlFlag = (r) => r.mlProb >= ML_THRESHOLD;
+const aiFlag = (r) => (r.ai ? r.ai !== "legitimate" : null);
 const table = [
-  metrics("ルール（危険のみ）", (r) => r.ruleLevel === "danger"),
-  metrics("ルール（注意以上）", (r) => r.ruleLevel !== "safe"),
+  metrics("自作ルール（注意以上）", (r) => r.ruleLevel !== "safe"),
+  metrics("公開モデル", mlFlag),
 ];
-if (apiKey) {
+if (results.some((r) => r.ai)) {
   table.push(
-    metrics("Gemini（怪しい以上）", (r) => (r.ai ? r.ai !== "legitimate" : null)),
-    metrics("Gemini（フィッシングのみ）", (r) => (r.ai ? r.ai === "phishing" : null)),
-    metrics("組み合わせ（注意以上）", (r) => (r.ai ? r.final !== "safe" : null)),
+    metrics("Gemini（怪しい以上）", aiFlag),
+    metrics("二段構え（公開モデル→Gemini）", (r) => (r.ai ? mlFlag(r) && aiFlag(r) : null)),
   );
 }
 
 console.table(table.map(({ name, n, accuracy, precision, recall, f1, fp, fn }) =>
-  ({ 方式: name, 件数: n, 正解率: accuracy, 適合率: precision, 検出率: recall, F1: f1, 誤検知: fp, 見逃し: fn })));
+  ({ 方式: name, 件数: n, 正解率: accuracy + "%", 適合率: precision + "%", 検出率: recall + "%", F1: f1 + "%", 誤検知: fp, 見逃し: fn })));
+const geminiCalls = results.filter(mlFlag).length;
+console.log(`二段構えで Gemini に問い合わせる件数: ${geminiCalls}/${results.length}`);
 
-mkdirSync(new URL("../results/", import.meta.url), { recursive: true });
-const stamp = new Date().toISOString().slice(0, 10);
-const defang = (u) => u.replace(/^http/, "hxxp").replaceAll(".", "[.]");
-const csv = ["url,label,ruleScore,ruleLevel,ai,aiConf,final,aiReason,aiError",
-  ...results.map((r) => [defang(r.url), r.label, r.ruleScore, r.ruleLevel, r.ai ?? "", r.aiConf ?? "", r.final,
-    JSON.stringify(r.aiReason || ""), JSON.stringify(r.aiError || "")].join(","))].join("\n");
-writeFileSync(new URL(`../results/results-${stamp}.csv`, import.meta.url), csv + "\n");
-writeFileSync(new URL(`../results/summary-${stamp}.json`, import.meta.url),
-  JSON.stringify({ date: stamp, model: apiKey ? model : null, table }, null, 2) + "\n");
+const stamp = datasetName === "dataset" ? "global" : "jp";
+const csv = ["url,label,brand,ruleScore,ruleLevel,mlProb,ai,aiConf,aiBrand,aiReason",
+  ...results.map((r) => [JSON.stringify(defang(r.url)), r.label, JSON.stringify(r.brand || ""), r.ruleScore, r.ruleLevel,
+    r.mlProb.toFixed(4), r.ai ?? "", r.aiConf ?? "", JSON.stringify(r.aiBrand || ""), JSON.stringify(r.aiReason || "")].join(","))];
+writeFileSync(file(`results/results-${stamp}.csv`), csv.join("\n") + "\n");
+writeFileSync(file(`results/summary-${stamp}.json`), JSON.stringify({
+  date: new Date().toISOString().slice(0, 10), dataset: datasetName, geminiModel: model,
+  mlModel: "pirocheto/phishing-url-detection", mlThreshold: ML_THRESHOLD, geminiCallsTwoStage: geminiCalls, table,
+}, null, 2) + "\n");
 console.log(`results/results-${stamp}.csv と summary-${stamp}.json に保存しました`);
