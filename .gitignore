@@ -1,3 +1,5 @@
 phishing-guard.zip
 node_modules/
-model/
+model/model.onnx
+data/phishing/jpcert/
+__pycache__/

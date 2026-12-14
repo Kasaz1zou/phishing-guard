@@ -1,7 +1,7 @@
 // 実験: 4つの判定方式の精度を比べる
 //   1. 自作ルール（src/detector.js）
 //   2. 公開機械学習モデル（pirocheto/phishing-url-detection、MITライセンス）
-//   3. Gemini（URLだけを送る。偽サイトのページは開かない）
+//   3. Gemini（URLだけを10件ずつまとめて送る。偽サイトのページは開かない）
 //   4. 二段構え：公開モデルが「危険」としたURLだけ Gemini に確認させる
 //
 // 使い方:
@@ -20,7 +20,7 @@
 
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from "node:fs";
 import { analyzeUrl } from "../src/detector.js";
-import { askGemini, DEFAULT_MODEL } from "../src/gemini.js";
+import { askGeminiBatch, DEFAULT_MODEL } from "../src/gemini.js";
 import { createMlScorer } from "./ml-node.mjs";
 
 const refang = (u) => u.replace(/^hxxp/, "http").replaceAll("[.]", ".");
@@ -31,6 +31,7 @@ const file = (p) => new URL(`../${p}`, import.meta.url);
 const apiKey = process.env.GEMINI_API_KEY;
 const model = process.env.GEMINI_MODEL || DEFAULT_MODEL;
 const delay = Number(process.env.DELAY_MS ?? 4500);
+const BATCH = 10; // 1回のリクエストで判定させるURLの数
 const datasetName = process.env.DATASET === "jp" ? "dataset-jp" : "dataset";
 const ML_THRESHOLD = 0.5;
 
@@ -72,27 +73,29 @@ const results = data.map((r, i) => {
 mkdirSync(file("results/"), { recursive: true });
 const cachePath = file("results/gemini-cache.json");
 const cache = existsSync(cachePath) ? JSON.parse(readFileSync(cachePath, "utf8")) : {};
-const key = (url) => `${model} ${defang(url)}`;
+const key = (url) => `${model} batch${BATCH} ${defang(url)}`;
 if (apiKey) {
-  let done = 0;
-  for (const r of results) {
-    if (!cache[key(r.url)]) {
-      try {
-        const ai = await askGemini({ apiKey, model, url: r.url });
-        cache[key(r.url)] = { verdict: ai.verdict, confidence: ai.confidence,
+  const todo = results.filter((r) => !cache[key(r.url)]);
+  for (let i = 0; i < todo.length; i += BATCH) {
+    const chunk = todo.slice(i, i + BATCH);
+    try {
+      const answers = await askGeminiBatch({ apiKey, model, urls: chunk.map((r) => r.url) });
+      chunk.forEach((r, j) => {
+        const ai = answers[j];
+        if (ai) cache[key(r.url)] = { verdict: ai.verdict, confidence: ai.confidence,
           brand: ai.impersonated_brand || "", reason: (ai.reasons || [])[0] || "" };
-        writeFileSync(cachePath, JSON.stringify(cache, null, 1) + "\n");
-      } catch (e) {
-        if (/PerDay|per day/i.test(e.message)) {
-          console.log(`\n1日の無料枠に達したので止めます（${done}/${results.length}件まで判定済み）。明日もう一度実行すると続きから判定します。`);
-          break;
-        }
-        if (/429|503/.test(e.message)) { await sleep(30000); continue; }
-        console.log(`\n${defang(r.url)}: ${e.message.slice(0, 100)}`);
+      });
+      writeFileSync(cachePath, JSON.stringify(cache, null, 1) + "\n");
+    } catch (e) {
+      if (/PerDay|per day/i.test(e.message)) {
+        console.log("\n1日の無料枠に達したので止めます。明日もう一度実行すると続きから判定します。");
+        break;
       }
-      await sleep(delay);
+      console.log(`\n${e.message.slice(0, 120)}`);
+      if (/429|503/.test(e.message)) { await sleep(30000); i -= BATCH; continue; }
     }
-    process.stdout.write(`\r${++done}/${results.length}`);
+    process.stdout.write(`\r${Math.min(i + BATCH, todo.length)}/${todo.length}`);
+    await sleep(delay);
   }
   console.log();
 }

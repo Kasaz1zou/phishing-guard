@@ -29,6 +29,30 @@
       "precision": 69.6,
       "recall": 71,
       "f1": 70.3
+    },
+    {
+      "name": "Gemini（怪しい以上）",
+      "n": 200,
+      "tp": 100,
+      "fp": 17,
+      "tn": 83,
+      "fn": 0,
+      "accuracy": 91.5,
+      "precision": 85.5,
+      "recall": 100,
+      "f1": 92.2
+    },
+    {
+      "name": "二段構え（公開モデル→Gemini）",
+      "n": 200,
+      "tp": 71,
+      "fp": 9,
+      "tn": 91,
+      "fn": 29,
+      "accuracy": 81,
+      "precision": 88.8,
+      "recall": 71,
+      "f1": 78.9
     }
   ]
 }

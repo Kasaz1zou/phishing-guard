@@ -55,6 +55,25 @@ GEMINI_API_KEY=あなたのキー node scripts/evaluate.mjs
 
 結果は `results/` に保存されます。Gemini には URL だけを送り、フィッシングページそのものは開きません。
 
+## 自作AIモデルと継続学習
+
+| 段階 | 中身 | ファイル |
+|---|---|---|
+| データ自動収集 | JPCERT/CC の日本向けフィッシングURL（毎月）・OpenPhish（毎日）・正規サイト（Tranco 上位サイトを巡回） | `ml/collect_phishing.py`, `ml/collect_legit.py` |
+| AI開発 | URL の3〜5文字の並び（TF-IDF）＋ロジスティック回帰。JSON に書き出し、拡張機能の中（JS）で動かす | `ml/model.py`, `src/ml-model.js` |
+| 継続学習 | 毎月、直近12か月のデータで学び直す（GitHub Actions） | `ml/train_latest.py`, `.github/workflows/collect-and-train.yml` |
+| 長期的な性能評価 | 2023-01〜2026-07 を3か月ごとに評価 | `ml/longterm_eval.py` → `results/longterm.*` |
+
+### 長期評価の結果（JPCERT/CC データ、しきい値 0.5）
+
+| モデル | 平均検出率 | 2023-01 | 2026-07 | 正規URLの誤検知 |
+|---|---|---|---|---|
+| A. 2022年のデータで1回だけ学習 | 87.7% | 95.6% | 70.2% | 4.1% |
+| B. 毎月学び直す（継続学習） | **96.7%** | 95.2% | **94.6%** | 5.6%（平均） |
+| P. 公開モデル（pirocheto/phishing-url-detection） | 78.0% | 70.4% | 87.0% | 47.5% |
+
+一度だけ学習したモデルは年を追うごとに見逃しが増える一方、継続学習したモデルは 93% 以上を保った。
+
 ## インストール方法（Chrome / Edge）
 
 1. このフォルダ（`phishing-guard`）をPCに置く（zipの場合は展開する）

@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-14",
+  "dataset": "dataset-jp",
+  "geminiModel": "gemini-3.5-flash-lite",
+  "mlModel": "pirocheto/phishing-url-detection",
+  "mlThreshold": 0.5,
+  "geminiCallsTwoStage": 136,
+  "table": [
+    {
+      "name": "自作ルール（注意以上）",
+      "n": 200,
+      "tp": 8,
+      "fp": 0,
+      "tn": 100,
+      "fn": 92,
+      "accuracy": 54,
+      "precision": 100,
+      "recall": 8,
+      "f1": 14.8
+    },
+    {
+      "name": "公開モデル",
+      "n": 200,
+      "tp": 89,
+      "fp": 47,
+      "tn": 53,
+      "fn": 11,
+      "accuracy": 71,
+      "precision": 65.4,
+      "recall": 89,
+      "f1": 75.4
+    },
+    {
+      "name": "Gemini（怪しい以上）",
+      "n": 200,
+      "tp": 100,
+      "fp": 1,
+      "tn": 99,
+      "fn": 0,
+      "accuracy": 99.5,
+      "precision": 99,
+      "recall": 100,
+      "f1": 99.5
+    },
+    {
+      "name": "二段構え（公開モデル→Gemini）",
+      "n": 200,
+      "tp": 89,
+      "fp": 1,
+      "tn": 99,
+      "fn": 11,
+      "accuracy": 94,
+      "precision": 98.9,
+      "recall": 89,
+      "f1": 93.7
+    }
+  ]
+}

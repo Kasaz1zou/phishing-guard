@@ -1,0 +1,14 @@
+{
+  "data": "JPCERT/CC phishurl-list",
+  "start_train_A": 2022,
+  "window_B_months": 12,
+  "legit_train": 15146,
+  "legit_test": 6400,
+  "threshold": 0.5,
+  "mean_recall_A": 0.8770666666666667,
+  "mean_recall_B": 0.9669333333333332,
+  "mean_recall_P": 0.7802666666666664,
+  "fp_A": 0.04140625,
+  "mean_fp_B": 0.05556249999999999,
+  "fp_P": 0.475
+}

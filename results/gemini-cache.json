@@ -400,5 +400,2393 @@
   "confidence": 90,
   "brand": "DMM",
   "reason": "URLのドメインがDMMの正規ドメイン（dmm.co.jp）と一致しています。"
+ },
+ "gemini-3.5-flash-lite hxxps://www[.]javmk[.]com/MyJCB/Webmasters/UP_apps/Login": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "JCB",
+  "reason": "JCBの正規のドメインは「jcb.co.jp」ですが、怪しい別のドメインが使われています。"
+ },
+ "gemini-3.5-flash-lite hxxps://owst[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 90,
+  "brand": "",
+  "reason": "URLのドメインが「owst.jp」であり、これは飲食店予約サイト「ホットペッパーグルメ」などの正規の運営で使われているドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]fjminbei[.]com/qxvotdd8#/login": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "URLのドメインが企業の公式サイトと全く関係のない文字列になっています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]lixil[.]co[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 99,
+  "brand": "LIXIL",
+  "reason": "URLのドメインがLIXILの公式ドメイン（lixil.co.jp）と一致しています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://8739571[.]sksss[.]top/?j=hdtmQoIDAWNe0RJd0QdujTgkpn4AWXo741FLeSJYkuoUXuktuDOQfHgdydZ7ULKiOuFcXyyUBPC4bKr5nacER5XMxHmF_9EvnW1ue2-LWfAxSRXgT8JlE2k2QssjdGpxHzsyC5WoEhPi6ZCBfiaQIXNJLEHMNtExNAIKBUzHKCyreGFmcG7QN2-rIL5gOo64WEOB6hi-xB07VaQnvZQB6eVwvXySpil5huN2wA&k=8739571&logi=%7B%7Brecipient_email%7D%": {
+  "verdict": "phishing",
+  "confidence": 98,
+  "brand": "",
+  "reason": "ドメインが不審な個人運営の無料サービスなどの文字列になっています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]saisoncard[.]co[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 99,
+  "brand": "クレディセゾン",
+  "reason": "URLのドメインがクレディセゾンの公式ドメイン（saisoncard.co.jp）と一致しています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://seviv[.]trolysuckhoe[.]com/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "公式サービスとは全く関係のない外国の怪しいドメイン名が使われています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://mobage[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 99,
+  "brand": "モバゲー",
+  "reason": "URLのドメインがモバゲーの公式ドメイン（mobage.jp）と一致しています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://zjfengyufangzhi[.]com/TtXhNn": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "ドメインがランダムな文字列で構成されており、企業の公式サイトではありません。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://pcmax[.]jp/pcm/?ad_id=unknown": {
+  "verdict": "legitimate",
+  "confidence": 99,
+  "brand": "PCMAX",
+  "reason": "URLのドメインがPCMAXの公式ドメイン（pcmax.jp）と一致しています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://pairs[.]lvfreshly[.]com": {
+  "verdict": "phishing",
+  "confidence": 98,
+  "brand": "Pairs",
+  "reason": "人気のマッチングサービス「Pairs」を装っていますが、ドメインが全く別の無関係なものです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]hulu[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 99,
+  "brand": "Hulu",
+  "reason": "URLのドメインがHuluの公式ドメイン（hulu.jp）と一致しています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://ov6kvgo8sx7ku-gcci4tghxlm[.]s3[.]dualstack[.]ap-northeast-1[.]amazonaws[.]com/TbdaAj1fI9g": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "Amazon",
+  "reason": "URLにAmazonのS3ストレージが使われており、公式サービスを装っている可能性が極めて高いです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]jtb[.]co[.]jp:443/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "大手旅行会社JTBの公式ドメインを使用しています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://mwo4yz[.]info/pmgp1tpnk": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "brand": "",
+  "reason": "不審なドメイン名が使われており、正規の企業やサービスに関連していません。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://response[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 90,
+  "brand": "",
+  "reason": "自動車ニュースサイトResponseの正規ドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://1739087[.]skkky[.]top/?j=ED2itDVBJx10JBei1qbnNp8jlCgJlumnGPNomn7xevzj5bQdKaTQSIWBJ1H5mRYTWThf03xZE8q5nvF7aakPkVObzm-uwkU59oCFwzFK5AqN-OngR29A3RO0cy5e3mQDZI_RCyjMMUJ2XXe4lNOloWPozOCElNcliQYTwtOqWXCjpzRmEPF3QgR8GpCQEh_QKfVtq1RHRV2GuDC8v6lC5VvxvpMQ7g&k=1739087&logi=%7B%7Brecipient_email%7D%7D": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "見慣れない無料・ダイナミックDNSのドメインが使用されています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]nintendo[.]com/jp/index[.]html": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "任天堂の公式ドメインを使用しています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://jrepointua-ekinet[.]help/jrepoint-update": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "JRE POINT / えきねっと",
+  "reason": "JRE POINTやえきねっとを合わせたような不審なドメイン名です。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]epson[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "エプソンの公式ドメインを使用しています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://1016397[.]skkky[.]top/?j=cU2Ss7PXRZLrCrLO2xzfWfZ_8jqqqSKEX01MIvdTJ04JOLNZ4ItgohavcYZc9uTR_-GAh9Jaiq6bkTOJnAlgYr2pFvH8azmPW78dpYlNxQ23M6auw6PPbBTlSt9OV9WynVbSsqn1iacuctg1x9zeYKQF1jnWRnDuJnBzFtvz7fgw-eXn_LPFPFwLr9xxzdrgDD8e_NsnVvEmkXoChC-zGqRX-H9zZ1EBDsFeoa0&k=1016397&logi=%7B%7Brecipient_email%7D": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "怪しい海外のドメインが使われており、企業の正規サイトではありません。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://solution[.]toppan[.]co[.]jp/education/service/navima[.]html": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "凸版印刷（TOPPAN）の公式サービスのドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://8180054[.]skkky[.]top/?j=555sXLvapK7MlGwhzzMt4hb-llByCB6awQ027H3czZOG2CuKxkiI1nHHmDvxnB4lh7uaVAh6E2tzuUATD_5nZiTy9r95ZYiG-f0K-g-K5ZRaAaReXVojeENgViXXgOf6xAOb9HlV83qSyfrmoDvEjU3GVOUvIuuy1JlMwFsl-TEpQYS45QsknuYva4dbkXw4V_AdK0DjyAzTe0ZrkHAFM8yiwdjK1YUO&k=8180054&logi=%7B%7Brecipient_email%7D%7D": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "URLのドメインが怪しい文字列であり、正規のサービス名が含まれていません。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]mbs[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 99,
+  "brand": "",
+  "reason": "MBS毎日放送の正式なドメインを使用しています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://lzqhvj[.]cfd/uccard": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "UCカード",
+  "reason": "UCカードの名称を含んでいますが、ドメインが全く関係のない文字列です。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]nissan[.]co[.]jp:443/": {
+  "verdict": "legitimate",
+  "confidence": 99,
+  "brand": "",
+  "reason": "日産自動車の正式な公式ドメインを使用しています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://0553130[.]sksss[.]top/?j=Mzx0HbS-QWLR6m-cliYdQ5Q6UejbnGT9pK-DE2pLqif0gYbAPdIsgzfWa8Y1cbZ7gIE1hV9AblOXuB-3HrbHUliQTMX1nvCuQUIce-Y-0WVuMUJUGxELuUj94zbVUfU7XvsTLNjzXT0l4nGy9z833yYV-bYaak7k1OUfFnKs0gNdrmzEIimdgM6jHFueMkbbsVAALxrATPDFx-YLnlgK4jJsGJyGMNa-FfX694JAc1Et&k=0553130&logi=%7B%7Brecipient_ema": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "URLのドメインが怪しい文字列で構成されています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]fujisan[.]co[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 99,
+  "brand": "",
+  "reason": "富士山マガジンサービスの正式なドメインを使用しています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://jrepointmm-ekinet[.]help/login_page": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "JRE POINT / えきねっと",
+  "reason": "JRE POINTやえきねっとを装っていますが、ドメインが公式のものではありません。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]yomiuri[.]co[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 99,
+  "brand": "",
+  "reason": "読売新聞の正式な公式ドメインを使用しています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://1937702[.]sksss[.]top/?j=ySLBakHBOWQz-RiI9sunUOEn0ILAEUW9yj3wUNv_ooO-Xq1e22wTpB3c91hn45gpRKwlr9fxAE8LYJwCPOtZyIuEuE1c09E2riSPEx4kdPHz3AgZ3LDDSJJe8nSVKY7b8MxXHinQIqfmvUZj-Gcuo7CsmY3kV_3L4ahpTMhHzMBdBEFO22s8adKwZ7KAhPpYy3gbgijBRfSZCHBAO_V5ws2meJdAM2WGZg&k=1937702&logi=%7B%7Brecipient_email%7D%7D": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "怪しいドメイン名が使われており、大手企業のサイトではありません。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]ricoh[.]co[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 99,
+  "brand": "",
+  "reason": "リコーの正式な公式ドメインを使用しています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://eki-net-jreastport[.]help/_mypage_login": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "えきねっと (JR東日本)",
+  "reason": "JR東日本の「えきねっと」を装っていますが、公式ドメイン（eki-net.com）とは全く異なる不審なドメインが使われています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://chiikawamarket[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 90,
+  "brand": "",
+  "reason": "「ちいかわマーケット」の正規のドメインと一致しています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://nd7lej[.]info/list/r8tmyl9hunuf6": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "brand": "",
+  "reason": "無関係なランダムな文字列のドメインが使用されています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://impress[.]co[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "株式会社インプレス（impress.co.jp）の正規のドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://1152770[.]skkky[.]top/?j=JgKIuF3F76GMlmj6_GQir1_nPKyRpRMmLzBH4gAcJI7BR_M9kBWK-i4hgjwbWK6_pBSEQjyS0TEXcPdrDRzwaKbpuFb61Ba2BzsLEGK5cQcsLbia-BdTVFzRKOr57P2n2Grq8gVDestZk8sJgomO9Pia5yFN3YC8x-7cMn4VLlh5kAh7zUZx2bOeF2HA9sHmHkv-3JrQ6x6vS522n3L0FpS00AXxjjfcoEMl99_G&k=1152770&logi=%7B%7Brecipient_email%7": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "個人情報を盗むために作られた、意味不明な英数字のサブドメインと海外の無料系ドメインが使われています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://roomclip[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 90,
+  "brand": "",
+  "reason": "インテリア実例共有サービスの「RoomClip」の正規ドメイン（roomclip.jp）です。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]szjc-car[.]com/?token=PVFXT3pnRE93UVdaNUUyTWtoRE5raGpPNk1tWXRObk82QW5hdVVtYnVrR2RrNXljbEpYWmpCVWQ2bFdi&e=*&t=1788889838&direct=1": {
+  "verdict": "suspicious",
+  "confidence": 80,
+  "brand": "",
+  "reason": "中国のドメイン（.com）上で謎のトークンやパラメータが多数付与されています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://goope[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 90,
+  "brand": "",
+  "reason": "ホームページ作成サービスの「グーペ（goope.jp）」の正規ドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://bnohk[.]leujaycruz[.]com/": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "brand": "",
+  "reason": "大手企業やブランド名の一部を悪用したサブドメインと、見慣れない海外ドメインが組み合わせて使われています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]vektor-inc[.]co[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "株式会社ベクトル（vektor-inc.co.jp）の正規のコーポレートサイトのドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://5547463[.]skkky[.]top/?j=oBVb-7FSxC5Cwtp5xDn1YaXBqOIrml2dGuPUgpTyt8HFEbUxKzZZyTHRA8U5ST6Jq6urGIvwd6PsNsiIveKoBENZhK05s52Fp7KE4_Ji76Azi4mnfND4tvbfotSff6j26HvhqjqebUTptmVr7CXJqu4JEXsk9KOJv1a0iNGcUFIicKmsVMRwjpDlyfyqU9TdSdfL1GZAUicGK0gmZbP73T-ztYeGUmIn4e8&k=5547463&logi=%7B%7Brecipient_email%7D%7D": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "URLのドメインが怪しい文字列であり、公式なサービス名を含んでいないため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://pixta[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "PIXTA",
+  "reason": "日本のストックフォトサイト「PIXTA」の公式ドメインであるため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://savetheblue-quiz[.]com/WDz7dujeTU?_v=valid_20260910111132_fd4fc6174d95e8f384b897fe6326ece6": {
+  "verdict": "suspicious",
+  "confidence": 80,
+  "brand": "",
+  "reason": "ドメインが公式のものとは異なる第三者のものであるため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]mcdonalds[.]co[.]jp:443/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "マクドナルド",
+  "reason": "日本マクドナルドの公式ドメインを使用しているため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://5867567[.]sksss[.]top/?j=niItT8uhYfMkQ_SG77NRS0WTd3PUOJOtz-0FqpN_yprlyFSVwx4-Q_lMadvx_qQ8W7JMBrxQqXULR2hH3Pj395Q-aO-Ev73Vf0Z7-8FG_bfb-1BeUxDudT3FwIGHalXw7RqB5PIJwAZLzyJI6WLr6T2grKO2_r0f9xkI7XWJtpSNkjo2a5l9FfTAzfnt6YtxrvHAU9turqBnYElYB4wFamnJcNqqbiQ&k=5867567&logi=%7B%7Brecipient_email%7D%7D": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "URLのドメインが怪しい文字列であり、公式なサービス名を含んでいないため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://dropgame[.]jp/drop/play/top": {
+  "verdict": "legitimate",
+  "confidence": 90,
+  "brand": "",
+  "reason": "URLのドメインが日本の一般的なサービスやゲーム関連の正規ドメインと一致しているため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://0900298[.]skkky[.]top/?j=-G_8tAaC4RioAXHSgWf1M47PhO8-wFBuakerCdzxL1ZG0XWzDvBsQwPzeNHOYdj3X4u35o39LZDSte6mIwWP-Lo_K8jeEqiH3DsiHuoLy8UQFLZLDF6ODxtrEeqKQhEG2JUiBNEmgPeL8UDOtG555oKAyMn0YKr7XGg-GjFOt1ASL2bp9JHbLXUsGkzrswDomyAcP9PMF_J7slaX7cSJXXpzSmDHdg7xKYPUIe7P&k=0900298&logi=%7B%7Brecipient_email%7": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "URLのドメインが怪しい文字列であり、公式なサービス名を含んでいないため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://jfa[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "日本サッカー協会",
+  "reason": "日本サッカー協会（JFA）の公式ドメインであるため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]anitasaran[.]com/?token=MVFUTnpVMlkzVW1ZbE5qTmlORE1scGpPakpXYnpwak93cG1MbDVtTHVOMmJ1SVhZc0IzYndCa2MwTkhkdDFXZQ==&e=*&t=1788810433&direct=1": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "brand": "",
+  "reason": "個人の名前や無関係なブログのようなドメイン名を使用しているため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://bunshun[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "文春オンライン",
+  "reason": "「文春オンライン」の公式ドメインであるため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://jiuyingtiyu[.]com/MoFHwRGK/": {
+  "verdict": "suspicious",
+  "confidence": 70,
+  "brand": "",
+  "reason": "URLのドメインがブランド名やサービス名と一致していません。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://chatplus[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "公式のドメインと一致しています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://jrevolution-eki-net[.]help/_login_mypage": {
+  "verdict": "phishing",
+  "confidence": 99,
+  "brand": "えきねっと",
+  "reason": "「eki-net」という名前を含んでいますが、公式とは異なるドメインが使われています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://tumadouga[.]jp/age-check?rurl=%2F": {
+  "verdict": "legitimate",
+  "confidence": 85,
+  "brand": "",
+  "reason": "通常の日本のドメインを使用しており、公式サービスと一致しています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://6055037[.]sksss[.]top/?j=tqBQCAOF6DY8w9YcN6SHdLMJRYG76eMmXOhB1l8gG9NSafMAEJXQhHMX_6Etou4rP2Zy6pMuwh7c_B0THN6prpQiLQUomw1jhix3zBHJHDAWrsRkWpPbvnQ9SpUM-hgP0Ck4WCk00rti3_tUzuODS3P2j2AVI19NwwtH9GgLWt0x_qnYU1EClT5BwJnE69BxDIiajSKhUA6z5wdS8bAdeWCUsayXX4TBTrzcEIY&k=6055037&logi=%7B%7Brecipient_email%7D": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "ドメインが無関係な無料ダイナミックDNSサービスのものです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://moppy[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "ポイントサイト「モッピー」の公式ドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]charliesmotelusa[.]com/blade": {
+  "verdict": "suspicious",
+  "confidence": 75,
+  "brand": "",
+  "reason": "宿泊施設を名乗るドメインですが、URLのパス部分に不審な単語が含まれています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://myfans[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "ファンサイトプラットフォーム「myfans」の公式ドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://r0ligjotwm5dor3yzixs7ul98[.]s3[.]dualstack[.]ap-northeast-1[.]amazonaws[.]com/qfm16JelWz1": {
+  "verdict": "phishing",
+  "confidence": 98,
+  "brand": "",
+  "reason": "クラウドストレージのサブドメインを悪用して公式を装っています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://kuruma-news[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "乗り物ニュースの公式ドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]zhcn-wap-pg[.]com/?token=PT13WWpaRFppbFRObVoyTWlWR056RVRZNm96WWkxMmM2b0RjcTVTWnU1U1ppOUdibmxtWXVFbVpyQlVidk4yYQ==&e=*&t=1788802320&direct=1": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "URLのドメインが怪しい文字列であり、有名な企業やサービスのものではありません。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]businessinsider[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 99,
+  "brand": "Business Insider",
+  "reason": "ビジネスインサイドの正規のドメイン（businessinsider.jp）を使用しています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]primes[.]leokeyblues[.]com/MyJCB/Webmasters/UP_apps/Login": {
+  "verdict": "phishing",
+  "confidence": 100,
+  "brand": "JCB",
+  "reason": "JCBのサービス名（MyJCB）が含まれていますが、ドメインがJCBの公式のものではありません。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://game8[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 99,
+  "brand": "Game8",
+  "reason": "ゲーム攻略情報の正規サイトであるgame8.jpのドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://1454871[.]skkky[.]top/?j=PopV9VGfWeB6CwQh-oX9bkYSXXowmFcDjegumxk4ri2OI45i3FaFBrJcYtSdNLR3h-rbPZWhmj0gcaNlYBoLXsWmqJq9zkJyH69gBm09x8ImKbVoq9lLul7Fv780Euztd8QXvOzXiHpAEv0umPYp-jSycD2DMXhuieHtfD9VaV98qcIBb_UDlwFAD7_RD0irkiLbWP-2zh6yBHqOWM2-ehlCltTTmU8-&k=1454871&logi=%7B%7Brecipient_email%7D%7D": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "ドメインが完全にランダムな文字列や海外の無名サービスのものになっています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]golfdigest[.]co[.]jp:443/": {
+  "verdict": "legitimate",
+  "confidence": 99,
+  "brand": "ゴルフダイジェスト",
+  "reason": "ゴルフダイジェストの正規ドメイン（golfdigest.co.jp）です。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]muler-curtain[.]com/?token=PT1RT21Sak56WUdNaE56TjFRV08zWURPNm96WWkxMmM2b0RjcTVTWnU1aWJqOW1Mck4yYnNOR1F5VldidFYzY3pJVFoxeG1ZNXQyYw==&e=*&t=1788206736&direct=1": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "無関係なカーテン販売のようなドメイン名を使用しています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]dmm[.]co[.]jp/en/age_check/=/?rurl=https%3A%2F%2Fwww[.]dmm[.]co[.]jp%2Ftop%2F": {
+  "verdict": "legitimate",
+  "confidence": 99,
+  "brand": "DMM.com",
+  "reason": "DMM.comの正規のドメイン（dmm.co.jp）を使用しています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]javmk[.]com/MyJCB/Webmasters/UP_apps/Login": {
+  "verdict": "phishing",
+  "confidence": 100,
+  "brand": "JCB",
+  "reason": "JCBのログインページ（MyJCB）を装っていますが、ドメインが全く異なります。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://owst[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 99,
+  "brand": "飲食店向けサービス",
+  "reason": "飲食店予約サイト「おまかせ」などの正規ドメイン（owst.jp）です。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxp://apps-ltd-kering[.]com/uclqrpsboe": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "Kering",
+  "reason": "URLのドメインが有名なブランドや企業の正式なものと全く異なります。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://tantora[.]jp/pc": {
+  "verdict": "legitimate",
+  "confidence": 90,
+  "brand": "",
+  "reason": "日本の正規のドメイン（.jp）を使用しています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://eplus[.]obrgeeuuptia[.]top/evCZLnmN/": {
+  "verdict": "phishing",
+  "confidence": 99,
+  "brand": "eplus",
+  "reason": "チケット会社のブランド名が含まれていますが、ドメインが全く関係のない海外の無料または不審なものです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]huistenbosch[.]co[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 100,
+  "brand": "",
+  "reason": "ハウステンボス公式の正規ドメインを使用しています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://jrepointa-ekinet[.]help/jrepoint-update": {
+  "verdict": "phishing",
+  "confidence": 99,
+  "brand": "JRE POINT / Ekinet",
+  "reason": "JR東日本のJRE POINTやエキネットを偽装していますが、ドメインが全く異なります。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]hankyu[.]co[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 100,
+  "brand": "",
+  "reason": "阪急電鉄の公式ドメインを使用しています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://ywhrz[.]com/login?uid=REZ49XjGqX1KMa0rX3teAEsK": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "意味不明な文字列のドメインで、ログイン画面に直接誘導する不審なURLです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]tokyuhotels[.]co[.]jp/index[.]html": {
+  "verdict": "legitimate",
+  "confidence": 100,
+  "brand": "",
+  "reason": "東急ホテルの公式ドメインを使用しています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://judajing[.]com/0a0i4gfm#/login": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "ドメイン名がサービス名や企業名と一致せず、不審なログイン画面に誘導されています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]tokyo-sports[.]co[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 100,
+  "brand": "",
+  "reason": "東京スポーツの公式ドメインを使用しています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://yoov[.]shop/paypay[.]ne[.]jp": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "PayPay",
+  "reason": "URLのドメイン部分が「yoov.shop」であり、PayPayの正規ドメインではありません"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://duga[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 90,
+  "brand": "",
+  "reason": "正規のサービスで使われているドメイン構造をしています"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]have-zh-lemon[.]com/?token=PT1BTnhValozWWpOMFVtTmxCRFp3a2pNNm96WWkxMmM2b0RjcTVTWnU1aWJqUkhkdWtEZXRCVVp1Vm5aaFpXWQ==&e=*&t=1789318136&direct=1": {
+  "verdict": "suspicious",
+  "confidence": 85,
+  "brand": "",
+  "reason": "ドメインが「have-zh-lemon.com」であり、意味不明な文字列です"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://mixhost[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 90,
+  "brand": "",
+  "reason": "日本のクラウドサービス「mixhost」の正規ドメインと一致しています"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://jreastrail-eki-net[.]help/_login_mypage": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "えきねっと (JR東日本)",
+  "reason": "「jreastrail-eki-net.help」というドメインはJR東日本の「えきねっと」の正規のものではありません"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]brother[.]co[.]jp:443/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "ブラザー工業の公式な正規ドメインです"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://brethowen[.]cfd/screen/#/index": {
+  "verdict": "suspicious",
+  "confidence": 80,
+  "brand": "",
+  "reason": "聞き慣れない「.cfd」というトップレベルドメインが使われています"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://mypre[.]jp/": {
+  "verdict": "suspicious",
+  "confidence": 70,
+  "brand": "",
+  "reason": "ドメイン名が短く一般的なサービスを装っている可能性があります"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://wxu2q3bs[.]xyz/TITqFyWi/": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "brand": "",
+  "reason": "「.xyz」という無料や格安で取得できるドメインが使われています"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]nikkeibp[.]co[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "日経BPの公式かつ正規のドメインです"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://heyunlongshun[.]com/iqbnxpnw/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "URLのドメインが怪しい文字列であり、有名な企業やサービスのものに見えないため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://camp-fire[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "クラウドファンディングの「CAMPFIRE」の公式ドメインと一致しているため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://srcezoe6bk8n6-9huu0i[.]s3[.]eu-west-3[.]amazonaws[.]com/vH8rUTyni": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "クラウドストレージの無料URLが使われており、正規の企業サイトではないため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://fril[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "フリマアプリ「ラクマ（FRIL）」の公式ドメインと一致しているため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]umfbv[.]com/MyJCB/Webmasters/UP_apps/Login": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "JCB",
+  "reason": "JCBカードを名乗っているが、ドメインがJCBとは全く関係のない文字列のため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://crowdworks[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "クラウドソーシングの「クラウドワークス」の公式ドメインと一致しているため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]researchmylink[.]com/": {
+  "verdict": "suspicious",
+  "confidence": 70,
+  "brand": "",
+  "reason": "ドメイン名がサービス内容を特定しにくく、転送用やフィッシング用に使われやすい形式のため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://mora[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "音楽配信サービスの「mora」の公式ドメインと一致しているため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://ldfvuar[.]info/wNqaeHAc/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "ドメインが完全に無作為な文字列であり、信頼できる企業のサイトではないため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://gmoserver[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "お名前.comなどで知られるGMOのサーバー関連サービスのドメインと一致しているため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://hlpk7[.]info/696422": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "URLが不自然な文字列のドメイン名を使っています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://unicorn[.]inc/": {
+  "verdict": "legitimate",
+  "confidence": 80,
+  "brand": "",
+  "reason": "ドメイン名がシンプルで信頼性があります。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://elowynras[.]cfd/screen/#/index": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "brand": "",
+  "reason": "無料のトップレベルドメイン「.cfd」が悪用されています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]tohotheater[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "東宝シネマズ",
+  "reason": "東宝シネマズの正規のドメイン名です。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]prime[.]daoxer[.]com/Primes/Login/Singin/APP/servers/openid/return_to=3A2F": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "Amazon Prime",
+  "reason": "正規ではない複雑で怪しいサブドメインが含まれています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]shinobi[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "忍者ツールズ",
+  "reason": "忍者ツールズの正規のドメイン名です。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://lusenjinshu[.]com/pia-jp/?source=h3f3e": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "brand": "チケットぴあ",
+  "reason": "URLのパスに「pia-jp」とあり、チケットぴあを装っています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://corp[.]world[.]co[.]jp:443/": {
+  "verdict": "legitimate",
+  "confidence": 90,
+  "brand": "ワールド",
+  "reason": "ワールド（ファッション企業）の公式企業サイトのドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://emberlynxior[.]cfd/drgapmuh/": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "brand": "",
+  "reason": "怪しい文字列のドメインが使われています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]chunichi[.]co[.]jp:443/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "中日新聞",
+  "reason": "中日新聞の正規のドメイン名です。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://oxnmly[.]info/70735717": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "正規のサービスとは関係のない不審なドメインが使われています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]tfm[.]co[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "日本の信頼できる放送局の公式ドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://login[.]sogou-aat[.]com[.]cn/": {
+  "verdict": "suspicious",
+  "confidence": 80,
+  "brand": "",
+  "reason": "ログイン画面を装ったURLですが、正規のサービス名とは異なるドメインが使われています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://thetv[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "有名なテレビ情報サイトの公式ドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]prime[.]nddsw[.]com/Primes/Login/Singin/APP/servers/openid/return_to=3A2F": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "brand": "Amazon Prime",
+  "reason": "有名企業の名前を悪用した不審なサブドメインが含まれています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]felissimo[.]co[.]jp:443/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "通販会社の公式ドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://jrekinetweb-eki-net[.]help/_login_mypage": {
+  "verdict": "phishing",
+  "confidence": 99,
+  "brand": "えきねっと",
+  "reason": "「eki-net」の名前を悪用していますが、公式のドメインではありません。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://uec[.]ac[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "日本の大学の公式ドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://bakja[.]info/record/mx05n1z7liwx": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "見知らぬ怪しいドメインが使われています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://clius[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "医療用サービスの公式ドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://j120mt[.]info/srantvpp/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "URLのドメインが怪しい文字列であり、正規のサービス名が含まれていません。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]bandai[.]co[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 98,
+  "brand": "バンダイ",
+  "reason": "株式会社バンダイの正式な公式サイトのドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://thyrvanthely[.]cfd/screen/#/index": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "ドメインが不審な文字列であり、企業の公式サイトではありません。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://kakuyomu[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 98,
+  "brand": "カクヨム",
+  "reason": "小説投稿サイト「カクヨム」の公式ドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]okjihgrh[.]com/?G=login__6AukB0nNNEJLyjGoTBPzRjJ3": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "URLのドメインが意味のないランダムな文字列になっています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://kabutan[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 98,
+  "brand": "株探",
+  "reason": "株式情報サイト「株探（かぶたん）」の公式ドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://gdbowenjy[.]com/ref/fclfkkcyrx": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "ドメインが怪しい文字列であり、信頼できる企業のURLではありません。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]xserver[.]ne[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 98,
+  "brand": "エックスサーバー",
+  "reason": "レンタルサーバー大手の「エックスサーバー」の公式ドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]peiyaoshi1985[.]com/Primes/singns/reture/apps/mermers": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "個人名のような不自然な文字列のドメインが使われています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://fantia[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 98,
+  "brand": "Fantia",
+  "reason": "クリエイター支援プラットフォーム「ファンティア」の公式ドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://scmsjm[.]com/papa155/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "正規のサービスとは関係のない不審なドメインが使われています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://jaist[.]ac[.]jp/index[.]html": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "北陸先端科学技術大学院大学",
+  "reason": "日本の大学の正規のドメイン（ac.jp）が使用されています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://woaiys[.]com/mUdkFcVJ/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "企業の公式サイトとは明らかに異なる無関係なドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://macaro-ni[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "macaroni",
+  "reason": "実際のグルメ情報メディア「macaroni」の公式ドメインと一致しています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://jrepointuf-ekinet[.]help/jrepoint-update": {
+  "verdict": "phishing",
+  "confidence": 99,
+  "brand": "JR東日本",
+  "reason": "JR東日本のサービス（JRE POINTやえきねっと）の名前が含まれていますが、公式とは違うドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]hokkaido-np[.]co[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "北海道新聞",
+  "reason": "北海道新聞の公式ドメイン（hokkaido-np.co.jp）が使用されています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://jcb-co[.]indarespace[.]com/HMRfGmjJ-Login/": {
+  "verdict": "phishing",
+  "confidence": 99,
+  "brand": "JCB",
+  "reason": "JCBカードを装っていますが、公式ではない全く別のドメインが使われています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://jra[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "JRA",
+  "reason": "日本中央競馬会（JRA）の公式ドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://miaohuaqb[.]com/KxODtSjH/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "よくある海外の怪しい無料ドメインや意味のない文字列が使われています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]zoho[.]com/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "Zoho",
+  "reason": "ビジネス向けソフトウェアを提供するZohoの公式ドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://fedvtr[.]shop/JmKqZzSt/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "URLのドメインが無関係な文字列です"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]okinawatimes[.]co[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "沖縄タイムス",
+  "reason": "沖縄タイムスの公式なドメインを使っています"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://jreastnavi-eki-net[.]help/_login_mypage": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "えきねっと",
+  "reason": "「eki-net」と名乗っていますが公式のドメインではありません"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]nihon-u[.]ac[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "日本大学",
+  "reason": "日本大学の正式なドメインです"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]szwenlin[.]com/lifecard-points": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "ライフカード",
+  "reason": "ライフカードのポイントを装っていますが関係のない海外ドメインです"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]fukuishimbun[.]co[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "福井新聞",
+  "reason": "福井新聞の正式なドメインです"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://vqvoi[.]leujaycruz[.]com/": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "brand": "",
+  "reason": "怪しい文字列のドメインが使われています"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]lpga[.]or[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "日本女子プロゴルフ協会",
+  "reason": "日本女子プロゴルフ協会の公式ドメインです"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://jrepointus-ekinet[.]help/jrepoint-update": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "JRE POINT",
+  "reason": "JR東日本のポイントサービスを装った偽サイトです"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://keirin[.]kdreams[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "Kドリームス",
+  "reason": "Kドリームスの公式なドメインです"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://ukfbwd[.]info/lhhi8-y85": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "URLのドメインが怪しい文字列であり、正規のサービスと関係がないため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]freee[.]co[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 99,
+  "brand": "freee",
+  "reason": "会計ソフトfreeeの正規のドメイン（co.jp）を使用しているため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]bdludeng[.]com/view-point": {
+  "verdict": "suspicious",
+  "confidence": 80,
+  "brand": "",
+  "reason": "知名度のない海外のドメインが使われており、企業公式ページのように見えないため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]fnn[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 99,
+  "brand": "FNN",
+  "reason": "フジニュースネットワーク（FNN）の正規のドメイン（fnn.jp）であるため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://rakusiyo-clud22[.]com/wp-includes/images/blobp[.]html": {
+  "verdict": "phishing",
+  "confidence": 98,
+  "brand": "楽市労働や類似のサービス",
+  "reason": "ドメインに「rakusiyo」という不審な文字列が含まれており、正規サービスを装っている可能性が高いため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]gizmodo[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 99,
+  "brand": "Gizmodo Japan",
+  "reason": "テクノロジーブログ「ギズモード・ジャパン」の正規ドメインであるため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxp://kddi[.]cqzyu[.]com/login/#/index": {
+  "verdict": "phishing",
+  "confidence": 99,
+  "brand": "KDDI",
+  "reason": "KDDIを騙っているが、ドメインが「cqzyu.com」でありKDDI公式のものとは全く異なるため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://famu[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "「famu.jp」という日本の正規のドメインを使用しているため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://9tnk4c[.]info/vpgeyn8": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "ドメインがランダムな英数字で構成されており、フィッシングサイトによく見られる特徴があるため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]skyperfectv[.]co[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 99,
+  "brand": "スカパー！",
+  "reason": "スカパー！の公式サイトである正規のドメイン（skyperfectv.co.jp）を使用しているため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]jingyilt[.]com/Jrnjmmjni": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "URLのドメインがブランド名や企業名とまったく関係のない文字列であるため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://asahi-net[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "AsahiNet",
+  "reason": "日本の正規プロバイダである「AsahiNet」の正式なドメインを使用しているため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://vepruzih[.]cfd/screen/#/index": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "brand": "",
+  "reason": "無料または低信頼のトップレベルドメイン（.cfd）を使用しているため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://crea-tv[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 80,
+  "brand": "",
+  "reason": "日本の一般的なドメイン（.jp）を使用しており、不審な点が見当たらないため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://china-tianming[.]com/": {
+  "verdict": "suspicious",
+  "confidence": 70,
+  "brand": "",
+  "reason": "ドメイン名が特定の外国の地名や企業名を含んでおり、日本の主要なサービスを装う詐欺に使われる可能性があるため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://umanity[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 90,
+  "brand": "Umanity",
+  "reason": "競馬情報サイト「Umanity（ウマニティ）」の正式な公式ドメインであるため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://eqspd[.]info/90616482": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "ドメインが「.info」であり、意味不明な長い数字のパスが付いているため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://privacymark[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "プライバシーマーク",
+  "reason": "プライバシーマーク制度の公式・正規ドメインを使用しているため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://dakutm[.]com/?label=032c99328495a9c66c5b51982a25bf86": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "不審なランダムなドメイン名を使用しているため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]kirin[.]co[.]jp:443/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "キリン",
+  "reason": "大手飲料メーカー「キリン（KIRIN）」の正式な公式ドメインを使用しているため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]rongdemf[.]com/ulpab": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "不明",
+  "reason": "URLのドメインが有名企業の公式のものではない"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://baby-calendar[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 90,
+  "brand": "",
+  "reason": "ドメインが実際のサービス名と一致している"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://chalcache[.]com/BJtAPRDH/?source=tcjnz": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "brand": "不明",
+  "reason": "不審なパラメータが含まれている"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]mbga[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "公式のドメイン名を使用している"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]youdaofj[.]com/lifecard-points": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "ライフカード",
+  "reason": "ドメインが「lifecard」に関連する公式のものではない"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]cinematoday[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 90,
+  "brand": "",
+  "reason": "映画情報の公式ドメインである"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://bamjtss[.]com/content/qiufifftuk": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "不明",
+  "reason": "デタラメな英字の組み合わせのドメインである"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]nicovideo[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "ニコニコ動画の公式ドメインである"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://vpsad[.]ct12356[.]com/PcKra": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "不明",
+  "reason": "無料で作ったような怪しいサブドメインを使用している"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]inside-games[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 90,
+  "brand": "",
+  "reason": "ゲームニュースの公式ドメインである"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://syyicaotang[.]com/auth/screen/na/authorize/response_type/code": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "URLのドメインが関係のない文字列になっており、正規のサービス名が含まれていません。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://getnews[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "ガジェット通信の正規ドメイン（getnews.jp）を使用しています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://agl2xl[.]info/34443405": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "ドメインがランダムな英数字で構成されており、公式のサービスではありません。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]minkou[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "みんなの学校情報の正規ドメイン（minkou.jp）を使用しています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://vivowan[.]com/?label=24782ae91091c9244120e8fe65d0f99e": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "brand": "",
+  "reason": "ドメインとサービス名が一致せず、意味不明な文字列が使われています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://paypay[.]ne[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 98,
+  "brand": "PayPay",
+  "reason": "PayPayの公式ドメイン（paypay.ne.jp）を使用しています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://dpfuhk[.]cfd/pocketcard/#/index": {
+  "verdict": "phishing",
+  "confidence": 98,
+  "brand": "ポケットカード",
+  "reason": "ポケットカードを名乗っていますが、ドメイン（dpfuhk.cfd）がまったく関係のないものです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://the-ans[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "THE ANSWERの正規ドメイン（the-ans.jp）を使用しています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://dongnantrip[.]com/content/bkowdluqwh": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "brand": "",
+  "reason": "ドメイン名が旅行情報とは無関係な文字列になっています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]mitsubishielectric[.]co[.]jp/ja/": {
+  "verdict": "legitimate",
+  "confidence": 98,
+  "brand": "三菱電機",
+  "reason": "三菱電機の公式ドメイン（mitsubishielectric.co.jp）を使用しています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://chinacyq[.]com/content/ebxrwkpukg": {
+  "verdict": "suspicious",
+  "confidence": 70,
+  "brand": "",
+  "reason": "URLの文字列が意味不明で、正規のサービス名が含まれていません。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://makip[.]co[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 60,
+  "brand": "",
+  "reason": "日本の一般的なドメイン（.co.jp）が使われています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://hongzeoiltools[.]com/visit/fudfrvasml": {
+  "verdict": "suspicious",
+  "confidence": 70,
+  "brand": "",
+  "reason": "URLの後半に意味のない文字列が含まれています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://peta2[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 60,
+  "brand": "",
+  "reason": "日本の一般的なドメイン（.jp）が使われています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://hizmetveririm[.]com/IQOPgNmX/": {
+  "verdict": "suspicious",
+  "confidence": 70,
+  "brand": "",
+  "reason": "不審なパス名が含まれています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://hatena[.]blog/": {
+  "verdict": "legitimate",
+  "confidence": 85,
+  "brand": "はてなブログ",
+  "reason": "日本の有名なブログサービスのはてなブログの公式ドメインと一致しています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://vwvuuuo[.]com/#/addr": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "brand": "",
+  "reason": "ランダムな文字列のドメインが使われています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://diamond[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 85,
+  "brand": "ダイヤモンド社",
+  "reason": "日本の有名な経済メディア「ダイヤモンド・オンライン」の公式ドメインと一致しています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://oricporifgn[.]qehi74[.]info/iricyygen": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "意味のない文字列の組み合わせで作られたドメインが使われています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]tv-tokyo[.]co[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "テレビ東京",
+  "reason": "テレビ東京の公式ドメインと一致しています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxp://hwqzqmeh[.]a2hosted[.]com/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "URLが無名で不審な無料ホスティングサービスのものだから。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://dashboard[.]balena-cloud[.]com/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "balenaCloud",
+  "reason": "正規の「balenaCloud」の公式ドメインを使用しているから。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://shopee-jkt899[.]blogspot[.]com/": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "brand": "Shopee",
+  "reason": "有名企業の名前が使われているのに無料のブログサービスのドメインだから。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]google[.]com/": {
+  "verdict": "legitimate",
+  "confidence": 100,
+  "brand": "",
+  "reason": "Googleの公式ドメインである"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://suitepages-app[.]pages[.]dev/de": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "brand": "",
+  "reason": "無料のクラウドサービスで作られた偽サイトによく使われるドメインだから。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://benesse[.]ne[.]jp/": {
+  "verdict": "legitimate",
+  "confidence": 100,
+  "brand": "ベネッセ",
+  "reason": "ベネッセの正式な日本国内のドメインだから。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://mydpd[.]tuzvc[.]xyz/track-ch": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "DPD",
+  "reason": "配送業者を騙る偽サイトによく使われる不審な文字列が含まれているから。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxp://m6gvr-a6r-c5i2-0y5aq-12122026-aa[.]pages[.]dev/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "意味不明な文字列が羅列された不審なドメインだから。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]bombuj[.]si/": {
+  "verdict": "legitimate",
+  "confidence": 85,
+  "brand": "",
+  "reason": "スロベニアの国別コードトップレベルドメインを使用しているから。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://youthful-overlay-139409[.]framer[.]app/": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "brand": "",
+  "reason": "個人でも簡単に偽サイトが作れる無料のデザインプラットフォームのURLだから。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]eyeota[.]com:443/": {
+  "verdict": "legitimate",
+  "confidence": 90,
+  "brand": "",
+  "reason": "URLのドメインが公式の企業名と一致しています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxp://web-nickkoutrelakos-eco-178-unblock-permissioned-f27a9b-uniswap[.]vercel[.]app/buy": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "Uniswap",
+  "reason": "無料のクラウドサービスであるVercelのサブドメインが使われています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]kingmods[.]net/en/": {
+  "verdict": "legitimate",
+  "confidence": 85,
+  "brand": "",
+  "reason": "公式のドメイン名を使用しており、不自然な点はありません。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://g5[.]lu/hayrc": {
+  "verdict": "suspicious",
+  "confidence": 75,
+  "brand": "",
+  "reason": "URL短縮サービスが使われており、遷移先の本当のサイトが隠されています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]france[.]tv/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "フランスの公式テレビ局の正しいドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxp://www[.]shopee-jkt899[.]blogspot[.]com/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "Shopee",
+  "reason": "無料のブログサービス上で運営されており、公式のサイトではありません。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]ntppool[.]org/en/": {
+  "verdict": "legitimate",
+  "confidence": 90,
+  "brand": "",
+  "reason": "公開されている信頼性の高いネットワークプールのドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxp://cgk02-070-mrzp-xnef3-12122026-aa[.]pages[.]dev/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "無料のホスティングサービスで作られた偽サイトです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]dogdrip[.]net/": {
+  "verdict": "legitimate",
+  "confidence": 90,
+  "brand": "",
+  "reason": "正規のコミュニティサイトのドメインであり、不審な点は見当たりません。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]sexy-whatsapp[.]blogspot[.]com/": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "brand": "WhatsApp",
+  "reason": "無料ブログサービスを利用して有名アプリを装っています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]gala[.]de/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "信頼性の高いニュースメディアの正規ドメインを使用している。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://kavmari-zorkumo-veldari[.]pages[.]dev/": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "brand": "",
+  "reason": "無料のホスティングサービス（pages.dev）が悪用されている。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]uni-bonn[.]de/de": {
+  "verdict": "legitimate",
+  "confidence": 98,
+  "brand": "",
+  "reason": "ドイツの正式な大学機関を示す「.de」ドメインを使用している。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxp://fpeoh-8qv-mv68-6fzis-12122026-aa[.]pages[.]dev/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "無料のクラウドサービスであるpages.devを利用している。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://easybrain[.]com/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "企業の公式な独自ドメインを使用している。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxp://dazkumo-zulrani-kervzelo[.]pages[.]dev/": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "brand": "",
+  "reason": "無料のWebページ公開サービス（pages.dev）が使われている。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]afr[.]com/": {
+  "verdict": "legitimate",
+  "confidence": 98,
+  "brand": "",
+  "reason": "オーストラリアの有名な経済紙の公式ドメインである。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://sp5ct12-rulzemi-biz-d3p[.]pages[.]dev/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "フィッシングサイトによく使われる無料のホスティングドメイン（pages.dev）である。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]classificadosx[.]net/pt/": {
+  "verdict": "suspicious",
+  "confidence": 70,
+  "brand": "",
+  "reason": "海外の一般的なドメインを使用しているが、コンテンツの信頼性が低い可能性がある。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxp://sp5ct12-darmelo-biz[.]pages[.]dev/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "無料のドメイン配信サービス（pages.dev）が悪用されている。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://copilot[.]com/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "Microsoftの公式Copilotサービスのドメインと一致しています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxp://www[.]crypto-frontendtwo[.]vercel[.]app/": {
+  "verdict": "suspicious",
+  "confidence": 85,
+  "brand": "Crypto Service",
+  "reason": "無料のホスティングサービス「Vercel」のサブドメインが使われています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]alipay[.]com/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "中国の決済大手アリペイの公式ドメインと一致しています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://zulvani-ravkelo-morkari[.]pages[.]dev/": {
+  "verdict": "suspicious",
+  "confidence": 90,
+  "brand": "",
+  "reason": "無料のクラウドサービス「Cloudflare Pages」のサブドメインが使われています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://gboxlab[.]com/": {
+  "verdict": "suspicious",
+  "confidence": 75,
+  "brand": "",
+  "reason": "知名度が低い独自のドメインが使用されています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://binancelivetrade[.]blogspot[.]com/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "Binance",
+  "reason": "有名な暗号資産取引所「Binance」の名前を含んでいますが、公式ドメインではありません。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://xamadores[.]com/": {
+  "verdict": "suspicious",
+  "confidence": 75,
+  "brand": "",
+  "reason": "ドメイン名がブランド名やサービス名を連想させない不審な文字列です。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://berzavi-kxt-qelmora-p6t2hk95[.]pages[.]dev/": {
+  "verdict": "suspicious",
+  "confidence": 90,
+  "brand": "",
+  "reason": "無料のホスティングサービス「Cloudflare Pages」のサブドメインが使われています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]scribd[.]com/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "文書共有サイトとして有名なScribdの公式ドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://umair-abd[.]github[.]io/laari/": {
+  "verdict": "suspicious",
+  "confidence": 85,
+  "brand": "",
+  "reason": "無料のウェブホスティング「GitHub Pages」が使われています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxp://90ya2-892-wh5d-jlauw-14-10-2026-aa[.]pages[.]dev/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "URLに意味のないランダムな文字列が含まれています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://profi[.]ru/": {
+  "verdict": "legitimate",
+  "confidence": 90,
+  "brand": "",
+  "reason": "ロシアの正規サービスプロフィールのドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxp://zorkelo-mavlani-veldari[.]pages[.]dev/": {
+  "verdict": "suspicious",
+  "confidence": 85,
+  "brand": "",
+  "reason": "見慣れない不審なドメイン名が使われています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]claro[.]com[.]ar/personas": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "Claro",
+  "reason": "アルゼンチンの通信会社Claroの公式ドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://faq-atomic-wallet-cdn-us[.]typedream[.]app/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "Atomic Wallet",
+  "reason": "Atomic Walletを装っていますが、公式ドメインではありません。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://movieboxwatch[.]com/": {
+  "verdict": "suspicious",
+  "confidence": 75,
+  "brand": "",
+  "reason": "映画視聴サイトを装った、安全性が確認できないドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://airbnb-clone-roan[.]vercel[.]app/": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "brand": "Airbnb",
+  "reason": "Airbnbのクローン（偽）サイトであり、公式のドメインではありません。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://onlinesbi[.]sbi[.]bank[.]in/": {
+  "verdict": "legitimate",
+  "confidence": 90,
+  "brand": "State Bank of India",
+  "reason": "インドのState Bank of Indiaの正規ドメインの構造を保っています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://v2202612458095573439[.]supersrv[.]de/MySwisscom-Kundencenter/einloggen/index[.]php": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "Swisscom",
+  "reason": "スイスコム（Swisscom）を装っていますが、ドメインが全く関係ありません。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]abb[.]com/global/en": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "正規のABB社の公式サイトのドメインを使用しています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxp://www[.]zaanoavips[.]com/": {
+  "verdict": "suspicious",
+  "confidence": 70,
+  "brand": "",
+  "reason": "聞き慣れない不審な文字列のドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]ama-assn[.]org/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "米国医師会（AMA）の正規の組織ドメインを使用しています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxp://kavzari-mavluko-ruldelo[.]pages[.]dev/": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "brand": "",
+  "reason": "無料のクラウドサービスであるCloudflare Pagesのサブドメインが悪用されています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]protothema[.]gr/": {
+  "verdict": "legitimate",
+  "confidence": 90,
+  "brand": "",
+  "reason": "ギリシャの著名なニュースメディアの正規ドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxp://kpapuz3l-nscgxxs-5603217-7tucunmmm[.]pages[.]dev/": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "brand": "",
+  "reason": "無料のホスティングサービスのサブドメインが悪用されています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://wuytg[.]com/": {
+  "verdict": "suspicious",
+  "confidence": 75,
+  "brand": "",
+  "reason": "意味を持たない短い文字列のドメインで、正体が不明です。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxp://egmnyyde-olbvfmd-venbhyzzzn-1jxpgcjo[.]pages[.]dev/": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "brand": "",
+  "reason": "無料のWebページ公開サービス（pages.dev）が悪用されています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://nlnetlabs[.]nl/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "インターネットのインフラを支えるNLnet Labsの正規ドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://mulutat-app[.]netlify[.]app/": {
+  "verdict": "phishing",
+  "confidence": 85,
+  "brand": "",
+  "reason": "無料のホスティングサービスであるNetlifyのドメインを使用しています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://cuni[.]cz/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "カレル大学の正式なトップレベルドメイン（.cz）を使用しています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxp://9pg901kml-8tr3tnu-90o3s8ue-8368383[.]pages[.]dev/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "無料のホスティングサービス「pages.dev」が使われています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]nsf[.]gov/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "アメリカ国立科学財団の公式な政府・教育用ドメイン（.gov）を使用しています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://g5wwa-jgt-23d6-o9mmh-12122026-aa[.]pages[.]dev/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "無料のホスティングサービス「pages.dev」が使われています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://uc-share[.]com/": {
+  "verdict": "suspicious",
+  "confidence": 70,
+  "brand": "",
+  "reason": "正規の大学や企業名によく似せた一般的なドメイン名です。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://mqhql-vs5-vfff-dn5nu-14122026-aa[.]pages[.]dev/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "無料のホスティングサービス「pages.dev」を利用しています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://sexmupxinh[.]cc/": {
+  "verdict": "suspicious",
+  "confidence": 80,
+  "brand": "",
+  "reason": "怪しい文字列を含んだ聞き慣れないドメインを使用しています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://roblox[.]com[.]et/users/5932582505/profile": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "brand": "Roblox",
+  "reason": "本家のroblox.comとは異なる「.et」の国別ドメインが使われています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]utk[.]edu/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "テネシー大学の公式な教育機関向けドメイン（.edu）です。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://sy9yba6m45-48m0lmzv03-puthtoj1-9177978717[.]pages[.]dev/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "無料のWebサイト公開サービス（pages.dev）が悪用されています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://xn--l3ca4b6dsc1b[.]com/": {
+  "verdict": "suspicious",
+  "confidence": 70,
+  "brand": "",
+  "reason": "日本語のドメイン名が使われていますが、正式なサービス名と一致しているか確認できません。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxp://appsupportledger-live-logincdnus[.]vercel[.]app/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "Ledger",
+  "reason": "無料のホスティングサービス「vercel.app」が悪用されています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]bigolive[.]tv/": {
+  "verdict": "legitimate",
+  "confidence": 90,
+  "brand": "",
+  "reason": "ライブ配信プラットフォーム「BIGO LIVE」の公式ドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://aramex[.]w-tracking-au[.]com/": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "brand": "Aramex",
+  "reason": "大手物流会社「Aramex」の名前を借りていますが、ドメインが公式のものではありません。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]cbc[.]ca/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "カナダの公共放送局「CBC」の公式ドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://smbc-com-jp[.]ccwu[.]cc/memx/index[.]html": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "三井住友銀行",
+  "reason": "三井住友銀行（SMBC）を装っていますが、公式ではない怪しいドメインが使われています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://alidns[.]com/": {
+  "verdict": "legitimate",
+  "confidence": 90,
+  "brand": "",
+  "reason": "Alibabaが提供するパブリックDNSサービスの公式ドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://nsanyu28[.]github[.]io/netflix-3tier-practice/": {
+  "verdict": "suspicious",
+  "confidence": 80,
+  "brand": "Netflix",
+  "reason": "無料のコード公開サイト「GitHub Pages」が使われています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]youtube[.]com/": {
+  "verdict": "legitimate",
+  "confidence": 99,
+  "brand": "",
+  "reason": "世界最大の動画共有サイト「YouTube」の公式ドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://whatsapp-app[.]btstaging[.]site/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "WhatsApp",
+  "reason": "チャットアプリ「WhatsApp」の名前が入っていますが、公式のドメインではありません。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://amplify[.]com/": {
+  "verdict": "legitimate",
+  "confidence": 85,
+  "brand": "",
+  "reason": "公式のドメインを使用しているため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://dehoofdzaak[.]eu/images/jgdwfze/wdqsjit/hmqngzt/emailloader[.]html": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "メールサービス",
+  "reason": "無関係な欧州のドメインの配下に怪しいフォルダパスが含まれているため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]10jqka[.]com[.]cn/": {
+  "verdict": "legitimate",
+  "confidence": 80,
+  "brand": "",
+  "reason": "中国の有名な金融情報の正規ドメインと一致しているため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://leboncoin[.]id6296[.]click/182996424": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "leboncoin",
+  "reason": "フランスの有名なフリマサイトのブランド名が使われているが、ドメインが全く関係のない無料のクリックドメインになっているため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]seznam[.]cz/": {
+  "verdict": "legitimate",
+  "confidence": 90,
+  "brand": "",
+  "reason": "チェコの有名なポータルサイトの公式ドメインであるため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxp://ew-uniswap[.]vercel[.]app/positions/create/v4": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "brand": "Uniswap",
+  "reason": "有名な分散型取引所の名前を含んでいるが、無料のホスティングサービス「vercel.app」を使用しているため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://pixai[.]art/": {
+  "verdict": "legitimate",
+  "confidence": 85,
+  "brand": "",
+  "reason": "画像生成AIサービスの公式ドメインであるため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxp://m[.]10959[.]cc/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "数字の羅列で作られた怪しいIPやドメインの形をしており、安全性が確認できないため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]sch[.]gr/": {
+  "verdict": "legitimate",
+  "confidence": 90,
+  "brand": "",
+  "reason": "ギリシャの教育ネットワークの公式ドメインであるため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://rjsrr-e4q-e27p-igsa1-15-11-2026-aa[.]pages[.]dev/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "ランダムな文字列が含まれており、無料で誰でも作れるCloudflare Pagesのドメインが悪用されているため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://my[.]nsone[.]net/": {
+  "verdict": "legitimate",
+  "confidence": 90,
+  "brand": "",
+  "reason": "URLのドメインが正規のサービスのものと一致しています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxp://dorkumo-mavzari-zermelo[.]pages[.]dev/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "誰でも無料でサイトを作れる「pages.dev」というサービスが悪用されています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]dhlottery[.]co[.]kr/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "韓国の正規の宝くじ公式サイトのドメイン（co.kr）を使用しています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxp://a-main[.]mcardlek450[.]workers[.]dev/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "cloudflare workersの無料サブドメインが使われており、詐欺サイトによくある特徴です。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://codeberg[.]org/": {
+  "verdict": "legitimate",
+  "confidence": 90,
+  "brand": "",
+  "reason": "オープンソースのコードホスティングサービスである正規のドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://kavlori-murzuko-dazvani[.]pages[.]dev/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "無料のWebホスティングサービス（pages.dev）が悪用されています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://nj[.]gov/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "アメリカ・ニュージャージー州の公式政府ドメイン（nj.gov）です。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://redtiger-secure-chase-com[.]mybcgam[.]com/web/auth/dashboard": {
+  "verdict": "phishing",
+  "confidence": 98,
+  "brand": "Chase",
+  "reason": "大手銀行の「chase」という名前がURLに含まれていますが、ドメインは全く関係のない別物です。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]bbc[.]co[.]uk/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "イギリスの公共放送BBCの正規のドメイン（co.uk）です。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxp://xenqaro-mpt-vafqelo-p5d8ka97[.]pages[.]dev/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "無料のWebサイト公開サービス（pages.dev）が使われています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://clck[.]ru/": {
+  "verdict": "suspicious",
+  "confidence": 60,
+  "brand": "",
+  "reason": "URL短縮サービスのため、実際のリンク先が隠されています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://aaco-6[.]pages[.]dev/": {
+  "verdict": "suspicious",
+  "confidence": 75,
+  "brand": "",
+  "reason": "無料のホスティングサービス（pages.dev）が使われています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://git-scm[.]com/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "Gitの公式ドメイン（git-scm.com）です。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxp://davkumo-kelmari-zorkavi[.]pages[.]dev/": {
+  "verdict": "suspicious",
+  "confidence": 80,
+  "brand": "",
+  "reason": "無料のクラウドサービス（pages.dev）のサブドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://cursor[.]com/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "AIエディタ「Cursor」の公式ドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxp://www[.]kucoin799[.]com/": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "brand": "KuCoin",
+  "reason": "暗号資産取引所「KuCoin」の名前が入っていますが、公式ではないドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]swr[.]de/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "ドイツの公共放送「SWR」の公式ドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://sp22ct-ravik-biz-zeli-puro[.]pages[.]dev/": {
+  "verdict": "suspicious",
+  "confidence": 80,
+  "brand": "",
+  "reason": "無料のホスティングサービス（pages.dev）を利用しています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://my[.]kinsta[.]com/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "ホスティング会社「Kinsta」の正規の管理画面URLです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxp://ws-askhrwqyu[.]vip/": {
+  "verdict": "phishing",
+  "confidence": 85,
+  "brand": "",
+  "reason": "見慣れない不審なトップレベルドメイン（.vip）が使われています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]grow[.]me/": {
+  "verdict": "legitimate",
+  "confidence": 80,
+  "brand": "",
+  "reason": "URLのドメインがブランド名と一致している"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://rulmero-zavlani-kervuko[.]pages[.]dev/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "無料のホスティングサービス（pages.dev）が悪用されている"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://mmcdn[.]com/": {
+  "verdict": "legitimate",
+  "confidence": 70,
+  "brand": "",
+  "reason": "正規のCDNまたはコンテンツ配信のドメインとみられる"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://sp5ct12-davzuni-biz-dej[.]pages[.]dev/send_appeal_request/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "無料のホスティングサービス（pages.dev）が使われている"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]library[.]gov[.]au/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "政府機関の公式ドメイン（.gov.au）を使用している"
+ },
+ "gemini-3.5-flash-lite batch10 hxxp://support-info-renouvellementcom[.]com/": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "brand": "",
+  "reason": "サポートや更新を装った不自然な文字列が含まれている"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://tenda[.]com[.]cn/": {
+  "verdict": "legitimate",
+  "confidence": 80,
+  "brand": "",
+  "reason": "中国の企業などの正規のドメインとみられる"
+ },
+ "gemini-3.5-flash-lite batch10 hxxp://www[.]738747hfuvhwwwww[.]weebly[.]com/": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "brand": "",
+  "reason": "無料ブログサービス（weebly.com）のサブドメインで作られている"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://p77so-kl6-glbu-fl2wb-06122026-aa[.]pages[.]dev/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "無料のホスティングサービス（pages.dev）が使われている"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]php[.]net/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "公式のドメイン名とサービスが一致しています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxp://id3165[.]business-hub-agency[.]com/": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "brand": "",
+  "reason": "怪しい無料のサブドメインが使われています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]merkle[.]io/": {
+  "verdict": "legitimate",
+  "confidence": 90,
+  "brand": "",
+  "reason": "公式のドメイン名と一致しています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxp://korvumo-zavlori-melzari[.]pages[.]dev/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "無料のホスティングサービス用のドメインが悪用されています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]nokia[.]com/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "公式のドメイン名と一致しています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://bravorzundralis-xelquendravex-morplazenthis-qelvath[.]pages[.]dev/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "無料のホスティングサービスのドメインが使われています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://mzansipornvideos[.]com/": {
+  "verdict": "suspicious",
+  "confidence": 70,
+  "brand": "",
+  "reason": "ドメイン名が不審な文字列を含んでいます。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://f[.]digitalmaillane[.]com/igit/4/ahly9m6Vh5z74o7iysV2u9VdrfextVhsxVuumV5iVyVr": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "brand": "",
+  "reason": "怪しいサブドメインと複雑なパスが使われています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://kingdeportes[.]com/": {
+  "verdict": "suspicious",
+  "confidence": 60,
+  "brand": "",
+  "reason": "ドメイン名とサービス内容の関連が不透明です。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://cn[.]7uh4qt7q2cdu[.]com/": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "brand": "",
+  "reason": "ランダムな文字で構成された不審なドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]sudouest[.]fr:443/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "フランスの有名なニュースメディア「Sud Ouest」の正規ドメインであるため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://2146a2[.]sazivann[.]at/kraken/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "Kraken",
+  "reason": "URLのパスに暗号資産取引所の「kraken」が含まれているが、ドメインが全く無関係であるため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]dealer[.]com/": {
+  "verdict": "legitimate",
+  "confidence": 90,
+  "brand": "",
+  "reason": "自動車ディーラー向けの正規のデジタルマーケティングプラットフォームのドメインであるため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxp://sp5ct12-zelmuko-biz[.]pages[.]dev/": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "brand": "",
+  "reason": "誰でも無料でホームページを作れる「pages.dev」が悪用されているため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://xhamster2[.]com/": {
+  "verdict": "legitimate",
+  "confidence": 90,
+  "brand": "",
+  "reason": "広く知られているエンターテインメント関連の正規サイトのURLであるため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxp://murvuko-zalkari-vemzelo[.]pages[.]dev/": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "brand": "",
+  "reason": "意味のないランダムな文字列と「pages.dev」という無料サービスが組み合わされているため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://comix[.]to/user/domain-move": {
+  "verdict": "legitimate",
+  "confidence": 80,
+  "brand": "",
+  "reason": "ドメイン自体がシンプルであり、よくある漫画やコンテンツ関連のサービスと一致しているため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://334256405-ft4cg2q-9234925-280hpk4y[.]pages[.]dev/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "長い数字や意味不明な文字列が並んでおり、フィッシング用の使い捨てURLの典型例であるため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]zdf[.]de/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "ドイツの公共放送局「ZDF」の公式ドメインであるため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxp://netflix-clone[.]nawanshu[.]dpdns[.]org/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "Netflix",
+  "reason": "URLに「netflix-clone」と含まれており、Netflixを騙った偽サイトであるため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]warframe[.]com/en": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "正規のゲーム公式サイトのドメインが使われています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxp://track[.]assistance-ui[.]info/tEa": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "brand": "",
+  "reason": "見知らぬ無料サブドメインや追跡用とみられる不審なURL構造です。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]radiofrance[.]fr/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "フランスの正規ラジオ局の公式ドメインが使用されています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxp://ravzari-kelmuko-zavdelo[.]pages[.]dev/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "無料のホスティングサービス用ドメインが悪用されています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://tracker[.]cl/": {
+  "verdict": "legitimate",
+  "confidence": 80,
+  "brand": "",
+  "reason": "国別コードトップレベルドメイン（.cl）の通常の形式です。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxp://g30gixa4-025wzqs9v2-i846kpu22o-7nmpajh4t[.]pages[.]dev/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "無料の公開プラットフォームのドメインが使われています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://allthefallen[.]moe/": {
+  "verdict": "legitimate",
+  "confidence": 85,
+  "brand": "",
+  "reason": "個人やコミュニティ用の正規の独自ドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxp://qerzavi-kxt-zanfeta-p1t7fc96[.]pages[.]dev/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "無料のクラウドサービス用ドメインが使われています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]hotebonytube[.]com/": {
+  "verdict": "suspicious",
+  "confidence": 70,
+  "brand": "",
+  "reason": "アダルト関連のサイト名ですが、安全なHTTPS接続が使用されています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://6333305-h6e4rg88i-rqnevkyg6-5c2g1zrdj[.]pages[.]dev/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "無料のホスティングサービス用のドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]derstandard[.]at/consent/tcf/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "オーストリアの有名なニュースメディア「DER STANDARD」の公式ドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxp://mavkelo-zurkari-vemlori[.]pages[.]dev/": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "brand": "",
+  "reason": "無料でサイトを作れるサービス（Cloudflare Pages）のサブドメインが悪用されています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://grafana[.]com/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "データ可視化ソフトで有名な「Grafana」の公式ドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://dorkumo-kavlori-zavmari[.]pages[.]dev/": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "brand": "",
+  "reason": "無料のウェブホスティングサービスを利用した、詐欺サイトによく使われるURLです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://sprinthost[.]ru/": {
+  "verdict": "legitimate",
+  "confidence": 90,
+  "brand": "",
+  "reason": "ロシアの老舗ホスティング会社「Sprinthost」の公式ドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://w9ew-4gms-emk-xyqlfh-x38e93[.]pages[.]dev/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "Cloudflare Pagesを使った無料のドメインで、詐欺サイトの温床になっています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://vrtcal[.]com/": {
+  "verdict": "legitimate",
+  "confidence": 90,
+  "brand": "",
+  "reason": "広告テクノロジー企業の「Vrtcal」の公式ドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxp://sp5ct12-darmavi-biz[.]pages[.]dev/": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "brand": "",
+  "reason": "無料のクラウドサービスを利用して作られた、怪しい個人作成のページです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://c6gj-static[.]net/": {
+  "verdict": "suspicious",
+  "confidence": 70,
+  "brand": "",
+  "reason": "見慣れないドメインが使われており、正規のサービスであるか判断できません。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://loquacious-sprinkles-a03acc[.]netlify[.]app/": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "brand": "",
+  "reason": "誰でも無料でホームページを作れる「Netlify」の無料ドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://core[.]ac[.]uk/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "正規の機関や大学の論文を検索できる公式ドメインを使用しています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxp://norqumi-kxt-belfavi-a5x2fc67[.]pages[.]dev/": {
+  "verdict": "phishing",
+  "confidence": 99,
+  "brand": "",
+  "reason": "無料のホスティングサービス（pages.dev）が悪用されています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]medallia[.]com/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "有名な顧客体験管理プラットフォームの公式ドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]netbiznes-billing[.]vercel[.]app/": {
+  "verdict": "phishing",
+  "confidence": 98,
+  "brand": "",
+  "reason": "無料のアプリ開発プラットフォーム（vercel.app）のサブドメインが使われています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://ruta1000[.]com[.]ar/": {
+  "verdict": "suspicious",
+  "confidence": 60,
+  "brand": "",
+  "reason": "個別の国コードドメインが使われていますが、内容が不明瞭です。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://sp22ct-zemik-biz-panu-ravi-eq7[.]pages[.]dev/": {
+  "verdict": "phishing",
+  "confidence": 99,
+  "brand": "",
+  "reason": "無料のクラウドサービス（pages.dev）のドメインが悪用されています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]lookmovie2[.]to/": {
+  "verdict": "suspicious",
+  "confidence": 75,
+  "brand": "",
+  "reason": "映画などのストリーミング系サイトでよく見られるドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxp://www[.]blxparty[.]com/": {
+  "verdict": "suspicious",
+  "confidence": 70,
+  "brand": "",
+  "reason": "知名度の低い独自のドメインが使われています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]promiedos[.]com[.]ar/": {
+  "verdict": "legitimate",
+  "confidence": 90,
+  "brand": "",
+  "reason": "アルゼンチンの有名なサッカー速報・結果サイトの公式ドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://reconsideration-perspective-af8b[.]s3397[.]workers[.]dev/Verify_Resource_Accessibility/": {
+  "verdict": "phishing",
+  "confidence": 99,
+  "brand": "",
+  "reason": "無料のクラウドワーカープラットフォーム（workers.dev）が悪用されています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://redis[.]io/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "公式のドメイン（redis.io）が使用されているため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://kavzelo-rulmuko-velzani[.]pages[.]dev/": {
+  "verdict": "suspicious",
+  "confidence": 80,
+  "brand": "",
+  "reason": "無料のホスティングサービス（pages.dev）が使われているため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://pencairan-saldodana[.]netlify[.]app/": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "brand": "DANA",
+  "reason": "「DANA」という電子決済サービスの名前が含まれているが、公式ドメインではないため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]expediapartnercentral[.]com/Account/Logon?returnUrl=https%3A%2F%2Fwww[.]expediapartnercentral[.]com%2F": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "旅行会社エクスペディアの公式パートナー用ログインページであるため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://halaalldomain17[.]vercel[.]app/": {
+  "verdict": "suspicious",
+  "confidence": 80,
+  "brand": "",
+  "reason": "無料のホスティングサービス（vercel.app）が使われているため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://lalamasa[.]mobi/": {
+  "verdict": "suspicious",
+  "confidence": 75,
+  "brand": "",
+  "reason": "あまり見慣れないトップレベルドメイン（.mobi）が使われているため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://trejourio-start[.]pages[.]dev/robots[.]txt": {
+  "verdict": "suspicious",
+  "confidence": 80,
+  "brand": "",
+  "reason": "無料のホスティングサービス（pages.dev）上で動いているため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://collider[.]com/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "有名な映画・エンタメ情報サイトの公式ドメイン（collider.com）であるため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxp://officce365[.]lk-fa1[.]workers[.]dev/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "Microsoft Office 365",
+  "reason": "マイクロソフトのOffice 365を騙っているが、公式ドメインではないため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://apptracer[.]ru/": {
+  "verdict": "suspicious",
+  "confidence": 70,
+  "brand": "",
+  "reason": "ロシアの国別コードトップレベルドメイン（.ru）が使われており、注意が必要なため。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxp://www[.]appsupportledger-live-logincdnus[.]vercel[.]app/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "Ledger",
+  "reason": "URLのドメインがVercelの無料サブドメインであり、公式の運営元と全く関係のない場所で作られています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]infineon[.]com/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "半導体メーカーのインフィニオンテクノロジーズの公式ドメインを使用しています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://ravdari-zermuko-kavzani[.]pages[.]dev/": {
+  "verdict": "suspicious",
+  "confidence": 85,
+  "brand": "",
+  "reason": "Cloudflare Pagesの無料サービスを利用したドメインであり、公式な企業のサイトとしては不自然です。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://qiita[.]com/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "日本の代表的なプログラミング情報共有サイト「Qiita」の公式ドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://dzxw3-hsb-t4g9-ay0pc-10122026-aa[.]pages[.]dev/": {
+  "verdict": "suspicious",
+  "confidence": 85,
+  "brand": "",
+  "reason": "無料のホスティングサービスのサブドメインが使用されています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]sicredi[.]com[.]br/home/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "ブラジルの金融機関であるシクレディの公式なブラジル国内ドメイン（.br）を使用しています。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://sp22ct-zorak-biz-maku-nelo[.]pages[.]dev/": {
+  "verdict": "suspicious",
+  "confidence": 85,
+  "brand": "",
+  "reason": "無料のクラウドサービスであるpages.devを利用したドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://bigo[.]sg/": {
+  "verdict": "legitimate",
+  "confidence": 90,
+  "brand": "",
+  "reason": "シンガポールの国別コードトップレベルドメイン（.sg）を使用した公式のサービスサイトです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://yljp06uehj-yebcyakeo-klmfdnou-nlhopiv[.]pages[.]dev/": {
+  "verdict": "suspicious",
+  "confidence": 85,
+  "brand": "",
+  "reason": "無料のWebホスティングサービスで作られたURLです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://brave[.]com/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "プライバシー重視のブラウザとして知られるBraveの公式ドメインです。"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://ceroaeroi[.]click/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "URLのドメインが無関係な文字列であること"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]idnes[.]cz/": {
+  "verdict": "legitimate",
+  "confidence": 90,
+  "brand": "",
+  "reason": "チェコの有名な大手ニュースサイトの正規ドメインであること"
+ },
+ "gemini-3.5-flash-lite batch10 hxxp://www[.]paiioplops[.]bond/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "brand": "",
+  "reason": "怪しい文字列のドメインが使われていること"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://datatables[.]net/": {
+  "verdict": "legitimate",
+  "confidence": 95,
+  "brand": "",
+  "reason": "有名なJavaScriptライブラリ「DataTables」の公式正規サイトであること"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://aramex[.]qw-track-au[.]com/": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "brand": "Aramex",
+  "reason": "国際配送会社「Aramex」の名前が含まれているが公式ドメインではないこと"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://currently[.]att[.]yahoo[.]com/": {
+  "verdict": "legitimate",
+  "confidence": 90,
+  "brand": "",
+  "reason": "AT&TとYahooの正当な提携サービスに関連するドメイン構造であること"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://upohixdlogens[.]gitbook[.]io/us": {
+  "verdict": "suspicious",
+  "confidence": 75,
+  "brand": "",
+  "reason": "正規のドキュメント作成サービス（gitbook.io）を利用しているが、URLの一部がランダムな文字列であり注意が必要であること"
+ },
+ "gemini-3.5-flash-lite batch10 hxxps://www[.]liveinternet[.]ru/": {
+  "verdict": "legitimate",
+  "confidence": 90,
+  "brand": "",
+  "reason": "ロシアの有名な老舗Webサービスの正規ドメインであること"
  }
 }

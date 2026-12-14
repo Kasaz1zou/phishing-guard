@@ -75,7 +75,50 @@ export async function askGemini({ apiKey, model = DEFAULT_MODEL, fetchFn = fetch
 export function combine(ruleResult, ai) {
   if (!ai) return ruleResult.level;
   if (ai.verdict === "phishing" && ai.confidence >= 70) return "danger";
-  if (ai.verdict === "legitimate" && ai.confidence >= 80 && ruleResult.level === "caution") return "safe";
+  // 二段構え: AIモデルやルールが怪しいとしたものでも、Gemini が自信を持って正規と言えば1段階下げる
+  if (ai.verdict === "legitimate" && ai.confidence >= 80) {
+    if (ruleResult.level === "caution") return "safe";
+    if (ruleResult.level === "danger") return "caution";
+  }
   if (ai.verdict === "suspicious" && ruleResult.level === "safe") return "caution";
   return ruleResult.level;
+}
+
+/**
+ * 複数のURLをまとめて1回で判定させる（実験用。無料枠の回数制限の節約と高速化のため）
+ * ページ内容は送らず、URLだけで判定する。
+ * @returns {Promise<Array<{verdict:string, confidence:number, impersonated_brand?:string, reasons:string[]}>>}
+ */
+export async function askGeminiBatch({ apiKey, model = DEFAULT_MODEL, urls, fetchFn = fetch }) {
+  if (!apiKey) throw new Error("Gemini APIキーが設定されていません");
+  const list = urls.map((u, i) => `${i + 1}. ${u}`).join("\n");
+  const res = await fetchFn(`${ENDPOINT}/${encodeURIComponent(model)}:generateContent`, {
+    method: "POST",
+    signal: AbortSignal.timeout(90000),
+    headers: { "Content-Type": "application/json", "x-goog-api-key": apiKey },
+    body: JSON.stringify({
+      systemInstruction: { parts: [{ text: SYSTEM_PROMPT }] },
+      contents: [{ role: "user", parts: [{ text:
+        `次の${urls.length}件のURLを、それぞれ独立に判定してください（ページ内容は未取得。URLだけで判定）。` +
+        `結果は入力と同じ順番で、index に番号を入れて返してください。\n<page>\n${list}\n</page>` }] }],
+      generationConfig: {
+        temperature: 0,
+        responseMimeType: "application/json",
+        responseSchema: { type: "ARRAY", items: {
+          ...RESPONSE_SCHEMA,
+          properties: { index: { type: "INTEGER" }, ...RESPONSE_SCHEMA.properties },
+          required: ["index", ...RESPONSE_SCHEMA.required],
+        } },
+      },
+    }),
+  });
+  if (!res.ok) {
+    const body = await res.text();
+    throw new Error(`Gemini API エラー ${res.status}: ${body.slice(0, 200)}${/PerDay/.test(body) ? " PerDay" : ""}`);
+  }
+  const data = await res.json();
+  const text = data.candidates?.[0]?.content?.parts?.map((p) => p.text || "").join("") || "[]";
+  const arr = JSON.parse(text);
+  const byIndex = new Map(arr.map((x) => [Number(x.index), x]));
+  return urls.map((_, i) => byIndex.get(i + 1) || null);
 }

@@ -1,0 +1,44 @@
+# データ自動収集と継続学習
+#   毎日: OpenPhish のフィッシングURLを集めて data/phishing/openphish/ に追記
+#   毎月5日: JPCERT/CC の最新月を取り込み、モデルを学び直して model/phish-model.json を更新、
+#           長期評価（results/longterm.*）も更新
+name: collect-and-train
+
+on:
+  schedule:
+    - cron: "17 3 * * *"   # 毎日 12:17（日本時間）
+    - cron: "41 4 5 * *"   # 毎月5日 13:41（日本時間）
+  workflow_dispatch:        # 手動実行用
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install scikit-learn numpy onnxruntime
+
+      - name: 毎日：OpenPhish を収集
+        run: python ml/collect_phishing.py openphish
+
+      - name: 毎月：JPCERT/CC 取り込み・学び直し・長期評価
+        if: github.event.schedule == '41 4 5 * *' || github.event_name == 'workflow_dispatch'
+        run: |
+          python ml/collect_phishing.py jpcert
+          curl -sL -o model/model.onnx https://huggingface.co/pirocheto/phishing-url-detection/resolve/main/model.onnx
+          python ml/train_latest.py
+          python ml/longterm_eval.py
+
+      - name: 結果をコミット
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/phishing/openphish model/phish-model.json results/longterm.csv results/longterm.json || true
+          git diff --cached --quiet || git commit -m "自動収集・継続学習 $(date -u +%F)"
+          git push

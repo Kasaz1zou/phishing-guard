@@ -32,6 +32,6 @@ test("ルール判定とAI判定の組み合わせ", () => {
   assert.equal(combine({ level: "caution" }, { verdict: "phishing", confidence: 90 }), "danger");
   assert.equal(combine({ level: "caution" }, { verdict: "legitimate", confidence: 90 }), "safe");
   assert.equal(combine({ level: "safe" }, { verdict: "suspicious", confidence: 60 }), "caution");
-  assert.equal(combine({ level: "danger" }, { verdict: "legitimate", confidence: 99 }), "danger");
+  assert.equal(combine({ level: "danger" }, { verdict: "legitimate", confidence: 99 }), "caution");
   assert.equal(combine({ level: "safe" }, null), "safe");
 });

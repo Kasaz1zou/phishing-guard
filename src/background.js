@@ -1,5 +1,6 @@
 import { analyzeUrl, analyzePage, getRegisteredDomain } from "./detector.js";
 import { askGemini, combine, DEFAULT_MODEL } from "./gemini.js";
+import { loadModel, scoreUrl } from "./ml-model.js";
 
 const BADGE = {
   safe: { text: "", color: "#2e7d32" },
@@ -21,9 +22,28 @@ function setBadge(tabId, level) {
   chrome.action.setBadgeBackgroundColor({ tabId, color: b.color });
 }
 
+// ルール判定に、自作AIモデルの判定を合わせる
+async function analyzeWithModel(url, allowlist) {
+  const result = analyzeUrl(url, { allowlist });
+  if (result.level === "skip" || result.reasons.some((r) => r.text === "許可リストに登録済み")) return result;
+  try {
+    const { prob } = scoreUrl(await loadModel(), url);
+    const mlScore = Math.round(prob * 100);
+    result.mlProb = prob;
+    if (mlScore >= 30) {
+      result.reasons.unshift({ text: `AIモデル：過去のフィッシングURLとの似かたから、危険度 ${mlScore}%`, weight: mlScore });
+    }
+    result.score = Math.max(result.score, mlScore);
+    result.level = result.score >= 60 ? "danger" : result.score >= 30 ? "caution" : "safe";
+  } catch (e) {
+    console.warn("AIモデルを読み込めませんでした", e);
+  }
+  return result;
+}
+
 async function checkTab(tabId, url) {
   const { allowlist } = await getSettings();
-  const result = analyzeUrl(url, { allowlist });
+  const result = await analyzeWithModel(url, allowlist);
   const entry = { url, ...result, finalLevel: result.level };
   results.set(tabId, entry);
   setBadge(tabId, result.level);
@@ -76,7 +96,7 @@ chrome.runtime.onMessage.addListener((msg, sender, sendResponse) => {
       sendResponse(results.get(msg.tabId) || null);
     } else if (msg.type === "checkUrl") {
       const { allowlist } = await getSettings();
-      sendResponse(analyzeUrl(msg.url, { allowlist }));
+      sendResponse(await analyzeWithModel(msg.url, allowlist));
     } else if (msg.type === "checkUrlAi") {
       const { apiKey, model } = await getSettings();
       try { sendResponse({ ai: await askGemini({ apiKey, model, url: msg.url }) }); }
