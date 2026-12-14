@@ -1,4 +1,5 @@
 import { analyzeUrl, analyzePage, getRegisteredDomain } from "./detector.js";
+import { askGemini, combine, DEFAULT_MODEL } from "./gemini.js";
 
 const BADGE = {
   safe: { text: "", color: "#2e7d32" },
@@ -7,11 +8,11 @@ const BADGE = {
   skip: { text: "", color: "#9e9e9e" },
 };
 
-const results = new Map(); // tabId -> result
+const results = new Map(); // tabId -> { url, ...ruleResult, page, ai, aiError, finalLevel }
 
-async function getAllowlist() {
-  const { allowlist = [] } = await chrome.storage.local.get("allowlist");
-  return allowlist;
+async function getSettings() {
+  const s = await chrome.storage.local.get(["allowlist", "apiKey", "model", "autoAi"]);
+  return { allowlist: s.allowlist || [], apiKey: s.apiKey || "", model: s.model || DEFAULT_MODEL, autoAi: !!s.autoAi };
 }
 
 function setBadge(tabId, level) {
@@ -21,42 +22,80 @@ function setBadge(tabId, level) {
 }
 
 async function checkTab(tabId, url) {
-  const result = analyzeUrl(url, { allowlist: await getAllowlist() });
-  results.set(tabId, { url, ...result });
+  const { allowlist } = await getSettings();
+  const result = analyzeUrl(url, { allowlist });
+  const entry = { url, ...result, finalLevel: result.level };
+  results.set(tabId, entry);
   setBadge(tabId, result.level);
-  return result;
+  return entry;
+}
+
+// Gemini で判定して結果を保存する
+async function runAi(tabId) {
+  const entry = results.get(tabId);
+  if (!entry || entry.level === "skip") return entry;
+  const { apiKey, model } = await getSettings();
+  try {
+    entry.ai = await askGemini({
+      apiKey, model, url: entry.url,
+      title: entry.page?.title, text: entry.page?.text, forms: entry.page,
+    });
+    entry.aiError = null;
+  } catch (e) {
+    entry.aiError = e.message;
+  }
+  entry.finalLevel = combine(entry, entry.ai);
+  setBadge(tabId, entry.finalLevel);
+  return entry;
 }
 
 chrome.tabs.onUpdated.addListener((tabId, info, tab) => {
-  if (info.url || info.status === "loading") checkTab(tabId, info.url || tab.url);
+  if (info.url) checkTab(tabId, info.url);
+  else if (info.status === "loading" && tab.url) checkTab(tabId, tab.url);
 });
 chrome.tabs.onRemoved.addListener((tabId) => results.delete(tabId));
 
 chrome.runtime.onMessage.addListener((msg, sender, sendResponse) => {
   (async () => {
     if (msg.type === "pageInfo" && sender.tab) {
-      const base = await checkTab(sender.tab.id, sender.tab.url);
-      const final = base.level === "skip" ? base : analyzePage(msg.info, base);
-      results.set(sender.tab.id, { url: sender.tab.url, ...final });
-      setBadge(sender.tab.id, final.level);
-      sendResponse(final);
+      const tabId = sender.tab.id;
+      const base = await checkTab(tabId, sender.tab.url);
+      if (base.level === "skip") return sendResponse(base);
+      const page = analyzePage(msg.info, base);
+      const entry = { ...base, ...page, page: msg.info, finalLevel: page.level };
+      results.set(tabId, entry);
+      setBadge(tabId, entry.finalLevel);
+
+      // 自動AI判定: 注意・危険のページだけ Gemini に送る（安全なページの情報は送らない）
+      const { autoAi, apiKey } = await getSettings();
+      if (autoAi && apiKey && entry.level !== "safe") await runAi(tabId);
+      sendResponse(results.get(tabId));
+    } else if (msg.type === "runAi") {
+      sendResponse(await runAi(msg.tabId));
     } else if (msg.type === "getResult") {
       sendResponse(results.get(msg.tabId) || null);
     } else if (msg.type === "checkUrl") {
-      sendResponse(analyzeUrl(msg.url, { allowlist: await getAllowlist() }));
+      const { allowlist } = await getSettings();
+      sendResponse(analyzeUrl(msg.url, { allowlist }));
+    } else if (msg.type === "checkUrlAi") {
+      const { apiKey, model } = await getSettings();
+      try { sendResponse({ ai: await askGemini({ apiKey, model, url: msg.url }) }); }
+      catch (e) { sendResponse({ aiError: e.message }); }
     } else if (msg.type === "allow") {
-      const allowlist = await getAllowlist();
-      const host = new URL(msg.url).hostname;
-      const reg = getRegisteredDomain(host);
+      const { allowlist } = await getSettings();
+      const reg = getRegisteredDomain(new URL(msg.url).hostname);
       if (!allowlist.includes(reg)) allowlist.push(reg);
       await chrome.storage.local.set({ allowlist });
       sendResponse({ ok: true, domain: reg });
     } else if (msg.type === "removeAllow") {
-      const allowlist = (await getAllowlist()).filter((d) => d !== msg.domain);
+      const allowlist = (await getSettings()).allowlist.filter((d) => d !== msg.domain);
       await chrome.storage.local.set({ allowlist });
       sendResponse({ ok: true });
-    } else if (msg.type === "getAllowlist") {
-      sendResponse(await getAllowlist());
+    } else if (msg.type === "getSettings") {
+      sendResponse(await getSettings());
+    } else if (msg.type === "saveSettings") {
+      await chrome.storage.local.set(msg.settings);
+      sendResponse({ ok: true });
     }
   })();
   return true; // 非同期応答

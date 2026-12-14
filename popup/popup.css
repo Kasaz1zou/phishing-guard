@@ -18,3 +18,17 @@ button { padding: 6px 10px; border: 0; border-radius: 6px; background: #1a237e; 
 .allowlist li { display: flex; justify-content: space-between; align-items: center; padding: 3px 0; }
 .allowlist button { background: none; color: #c62828; padding: 2px 6px; }
 .empty { color: #999; }
+.row { display: flex; gap: 6px; margin-top: 6px; }
+.ai-btn { background: #6a1b9a; }
+.sub { background: #eee; color: #333; }
+.ai-box { background: #f3e5f5; border-radius: 8px; padding: 8px 10px; margin-top: 8px; }
+.ai-box .verdict { font-weight: bold; font-size: 14px; }
+.ai-box.phishing .verdict { color: #c62828; }
+.ai-box.suspicious .verdict { color: #e65100; }
+.ai-box.legitimate .verdict { color: #2e7d32; }
+.ai-box.error { background: #fff3e0; color: #bf360c; }
+.final { margin-top: 6px; font-weight: bold; }
+.check { display: block; margin: 6px 0; font-size: 12px; }
+details summary { padding: 8px 14px; cursor: pointer; font-size: 12px; color: #555; border-bottom: 1px solid #eee; }
+details input[type=password], details input[type=text] { width: 100%; box-sizing: border-box; margin-bottom: 6px; }
+.note { font-size: 11px; color: #888; margin: 4px 0 8px; }

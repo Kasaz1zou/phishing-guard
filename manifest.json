@@ -1,17 +1,25 @@
 {
   "manifest_version": 3,
   "name": "Phishing Guard",
-  "version": "1.0.0",
-  "description": "開いたページのURLを調べ、フィッシングサイトの可能性があれば警告します。",
-  "permissions": ["tabs", "storage"],
+  "version": "1.1.0",
+  "description": "開いたページのURLを調べ、フィッシングサイトの可能性があれば警告します。Gemini APIによるAI判定にも対応。",
+  "permissions": [
+    "tabs",
+    "storage"
+  ],
   "background": {
     "service_worker": "src/background.js",
     "type": "module"
   },
   "content_scripts": [
     {
-      "matches": ["http://*/*", "https://*/*"],
-      "js": ["src/content.js"],
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "js": [
+        "src/content.js"
+      ],
       "run_at": "document_idle"
     }
   ],
@@ -28,5 +36,8 @@
     "16": "icons/icon16.png",
     "48": "icons/icon48.png",
     "128": "icons/icon128.png"
-  }
+  },
+  "host_permissions": [
+    "https://generativelanguage.googleapis.com/*"
+  ]
 }

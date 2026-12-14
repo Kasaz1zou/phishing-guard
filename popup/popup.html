@@ -8,11 +8,15 @@
   <header>🛡 Phishing Guard</header>
 
   <section id="current">
-    <div class="label">このページ</div>
+    <div class="label">このページ（ルール判定）</div>
     <div id="status" class="status skip">確認中…</div>
     <div id="host" class="host"></div>
     <ul id="reasons"></ul>
-    <button id="allowBtn" hidden>このサイトを信頼する</button>
+    <div class="row">
+      <button id="aiBtn" class="ai-btn">🤖 Gemini で判定</button>
+      <button id="allowBtn" class="sub" hidden>このサイトを信頼する</button>
+    </div>
+    <div id="aiResult"></div>
   </section>
 
   <section>
@@ -21,13 +25,29 @@
       <input id="urlInput" type="text" placeholder="https://..." autocomplete="off">
       <button type="submit">判定</button>
     </form>
+    <label class="check"><input id="manualAi" type="checkbox"> Gemini でも判定する</label>
     <div id="manualResult"></div>
   </section>
 
-  <section>
-    <div class="label">信頼済みサイト</div>
-    <ul id="allowlist" class="allowlist"></ul>
-  </section>
+  <details>
+    <summary>⚙ 設定（Gemini API）</summary>
+    <section>
+      <div class="label">APIキー（Google AI Studio で無料発行）</div>
+      <input id="apiKey" type="password" placeholder="AIza..." autocomplete="off">
+      <div class="label">モデル</div>
+      <input id="model" type="text" placeholder="gemini-flash-latest">
+      <label class="check"><input id="autoAi" type="checkbox"> 「注意」「危険」のページは自動で Gemini に判定させる</label>
+      <p class="note">Gemini で判定するとき、ページのURL・タイトル・本文の先頭部分が Google に送信されます。</p>
+      <button id="saveSettings">保存</button> <span id="saved"></span>
+    </section>
+  </details>
+
+  <details>
+    <summary>✅ 信頼済みサイト</summary>
+    <section>
+      <ul id="allowlist" class="allowlist"></ul>
+    </section>
+  </details>
 
   <script type="module" src="popup.js"></script>
 </body>

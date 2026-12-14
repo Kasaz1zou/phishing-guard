@@ -29,6 +29,32 @@
 
 PayPal、Amazon、Apple、Microsoftなどの海外大手に加え、楽天、三菱UFJ、三井住友、みずほ、ゆうちょ、ヤマト、佐川、ドコモ、メルカリ、PayPayなど、国内で狙われやすいブランドを登録しています（`src/detector.js` の `BRANDS`）。
 
+## Gemini API によるAI判定
+
+ルール判定に加えて、Google の Gemini API にURLとページの内容を読ませて判定できます。
+
+1. https://aistudio.google.com/apikey で APIキーを発行（無料）
+2. 拡張機能のアイコンをクリックし、「⚙ 設定」にキーを入れて保存
+3. 「🤖 Gemini で判定」ボタンで判定。「自動で判定」をオンにすると、「注意」「危険」のページだけ自動で Gemini に送ります
+
+Gemini が「フィッシング（自信70%以上）」と判定すると、ルール判定が「注意」でも警告画面を出します。
+判定のときは、ページのURL・タイトル・本文の先頭部分が Google に送信されます。
+
+## 実験（ルール判定 vs Gemini）
+
+`data/dataset.csv` に、OpenPhish のフィッシングURL 100件と、Tranco 上位1万サイトから選んだ正規サイト 100件があります。
+誤ってクリックしないよう、URLは `hxxp` `[.]` の形に無害化しています。
+
+```bash
+node scripts/evaluate.mjs
+```
+
+```bash
+GEMINI_API_KEY=あなたのキー node scripts/evaluate.mjs
+```
+
+結果は `results/` に保存されます。Gemini には URL だけを送り、フィッシングページそのものは開きません。
+
 ## インストール方法（Chrome / Edge）
 
 1. このフォルダ（`phishing-guard`）をPCに置く（zipの場合は展開する）
@@ -50,4 +76,3 @@ npm test
 ## 今後の拡張案
 
 - Google Safe Browsing API などのブラックリストとの照合
-- 機械学習モデル（公開データセットで学習）による判定
