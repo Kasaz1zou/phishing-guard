@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>🛡 Phishing Guard</header>
+
+  <section id="current">
+    <div class="label">このページ</div>
+    <div id="status" class="status skip">確認中…</div>
+    <div id="host" class="host"></div>
+    <ul id="reasons"></ul>
+    <button id="allowBtn" hidden>このサイトを信頼する</button>
+  </section>
+
+  <section>
+    <div class="label">URLを手動チェック</div>
+    <form id="checkForm">
+      <input id="urlInput" type="text" placeholder="https://..." autocomplete="off">
+      <button type="submit">判定</button>
+    </form>
+    <div id="manualResult"></div>
+  </section>
+
+  <section>
+    <div class="label">信頼済みサイト</div>
+    <ul id="allowlist" class="allowlist"></ul>
+  </section>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+body { width: 340px; margin: 0; font-family: system-ui, sans-serif; font-size: 13px; color: #222; }
+header { background: #1a237e; color: #fff; padding: 10px 14px; font-weight: bold; font-size: 15px; }
+section { padding: 10px 14px; border-bottom: 1px solid #eee; }
+.label { font-size: 11px; color: #777; margin-bottom: 6px; }
+.status { font-size: 16px; font-weight: bold; padding: 8px 10px; border-radius: 8px; }
+.status.safe { background: #e8f5e9; color: #2e7d32; }
+.status.caution { background: #fff8e1; color: #e65100; }
+.status.danger { background: #ffebee; color: #c62828; }
+.status.skip { background: #f5f5f5; color: #757575; }
+.host { color: #555; margin: 6px 0; word-break: break-all; }
+ul { padding-left: 18px; margin: 6px 0; line-height: 1.5; }
+form { display: flex; gap: 6px; }
+input { flex: 1; padding: 6px 8px; border: 1px solid #ccc; border-radius: 6px; }
+button { padding: 6px 10px; border: 0; border-radius: 6px; background: #1a237e; color: #fff; cursor: pointer; }
+#allowBtn { background: #eee; color: #333; margin-top: 4px; }
+#manualResult .status { margin-top: 8px; }
+.allowlist { list-style: none; padding: 0; }
+.allowlist li { display: flex; justify-content: space-between; align-items: center; padding: 3px 0; }
+.allowlist button { background: none; color: #c62828; padding: 2px 6px; }
+.empty { color: #999; }
