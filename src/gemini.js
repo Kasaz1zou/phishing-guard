@@ -46,6 +46,7 @@ export async function askGemini({ apiKey, model = DEFAULT_MODEL, fetchFn = fetch
   if (!apiKey) throw new Error("Gemini APIキーが設定されていません");
   const res = await fetchFn(`${ENDPOINT}/${encodeURIComponent(model)}:generateContent`, {
     method: "POST",
+    signal: AbortSignal.timeout(30000), // 30秒で打ち切る
     headers: { "Content-Type": "application/json", "x-goog-api-key": apiKey },
     body: JSON.stringify({
       systemInstruction: { parts: [{ text: SYSTEM_PROMPT }] },
