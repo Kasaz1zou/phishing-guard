@@ -9,6 +9,23 @@ const MULTI_SUFFIXES = new Set([
   "com.br", "com.cn", "com.tw", "com.hk", "co.kr", "co.nz", "co.in", "com.sg",
 ]);
 
+// 有名サービスの中でも、誰でもページやフォームを作れる場所（偽サイトの置き場所になる）
+const USER_CONTENT = [
+  ["sites.google.com"], ["docs.google.com", "/forms"], ["forms.gle"], ["script.google.com"],
+  ["script.googleusercontent.com"], ["drive.google.com"], ["storage.googleapis.com"],
+  ["forms.office.com"], ["forms.microsoft.com"], ["onedrive.live.com"], ["1drv.ms"],
+  ["notion.site"], ["canva.site"], ["typeform.com"], ["jotform.com"], ["paper.dropbox.com"],
+];
+
+/** 誰でも作れるページ（Googleフォームなど）か */
+export function isUserContent(url) {
+  let u;
+  try { u = new URL(url); } catch { return false; }
+  const host = u.hostname.toLowerCase();
+  return USER_CONTENT.some(([h, path]) =>
+    (host === h || host.endsWith("." + h)) && (!path || u.pathname.startsWith(path)));
+}
+
 // 正規ドメイン（ブランド名 → 正規の登録ドメイン）
 const BRANDS = {
   paypal: ["paypal.com"],
@@ -250,14 +267,23 @@ export function analyzeUrl(urlString, { allowlist = [] } = {}) {
   const score = Math.min(100, reasons.reduce((s, r) => s + r.weight, 0));
   const level = score >= 60 ? "danger" : score >= 30 ? "caution" : "safe";
   reasons.sort((a, b) => b.weight - a.weight);
-  return { score, level, host, reasons };
+  return { score, level, host, reasons, userContent: isUserContent(urlString) };
 }
 
 /**
  * ページ内容の判定（content script から集めた情報を使う）
  */
+// フォームの決まり文句（「Google フォームでパスワードを送信しないでください」など）は除いて調べる
+const SECRET_WORDS = /パスワード|暗証番号|カード番号|セキュリティコード|有効期限|口座番号|ワンタイム|password|passcode|card number|cvv|cvc|security code|one-time/i;
+const FORM_NOTICE = /(google\s*フォーム|google forms?)[^。.]{0,30}(パスワード|passwords?)[^。.]*[。.]?|never submit passwords[^.]*\.?/gi;
+
 export function analyzePage(pageInfo, urlResult) {
   const extra = [];
+  if (urlResult.userContent) {
+    const text = `${pageInfo.title || ""} ${pageInfo.text || ""}`.replace(FORM_NOTICE, " ");
+    if (pageInfo.hasPassword || SECRET_WORDS.test(text))
+      extra.push({ text: "誰でも作れるページ（Googleフォームなど）で、パスワードやカード番号を聞いている", weight: 60 });
+  }
   if (pageInfo.hasPassword && pageInfo.protocol === "http:")
     extra.push({ text: "暗号化されていないページでパスワードを入力させようとしている", weight: 30 });
   if (pageInfo.externalFormActions > 0 && pageInfo.hasPassword)

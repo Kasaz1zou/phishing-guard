@@ -61,3 +61,18 @@ test("HTTPでのパスワード入力は加点", () => {
   const r = analyzePage({ protocol: "http:", hasPassword: true, externalFormActions: 1 }, base);
   assert.equal(r.level, "danger");
 });
+
+test("誰でも作れるページ：パスワードやカード番号を聞くと危険", () => {
+  const url = "https://docs.google.com/forms/d/e/1FAIpQLSf/viewform";
+  const r = analyzeUrl(url);
+  assert.equal(r.userContent, true);
+  const phish = analyzePage({ protocol: "https:", hasPassword: false, externalFormActions: 0,
+    title: "Amazon アカウント確認", text: "メールアドレス パスワード カード番号を入力してください" }, r);
+  assert.equal(phish.level, "danger");
+  // 普通のアンケート（フォームの決まり文句だけ）は危険にしない
+  const normal = analyzePage({ protocol: "https:", hasPassword: false, externalFormActions: 0,
+    title: "部活アンケート", text: "参加できる日を選んでください Google フォームでパスワードを送信しないでください。" }, r);
+  assert.notEqual(normal.level, "danger");
+  assert.equal(analyzeUrl("https://docs.google.com/document/d/1abc/edit").userContent, false);
+  assert.equal(analyzeUrl("https://github.com/login").userContent, false);
+});

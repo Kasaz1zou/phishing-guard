@@ -28,8 +28,9 @@ async function analyzeWithModel(url, allowlist) {
   if (result.level === "skip" || result.reasons.some((r) => r.text === "許可リストに登録済み")) return result;
   try {
     // アクセス上位の有名サイト（github.com など）は、AIモデルの判定を使わない
+    // ただし Googleフォームなど誰でも作れるページは、有名サイト上でも判定する
     const trusted = await loadTrusted();
-    if (trusted.has(getRegisteredDomain(result.host))) {
+    if (!result.userContent && trusted.has(getRegisteredDomain(result.host))) {
       result.trusted = true;
       return result;
     }
