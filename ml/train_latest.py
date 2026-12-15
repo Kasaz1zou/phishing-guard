@@ -4,7 +4,7 @@
   → model/phish-model.json（拡張機能が読み込む）
   → 学習に使っていない最新月のデータがあれば、その成績も meta に記録する
 
-使い方: python ml/train_latest.py
+使い方: python ml/build_top_domains.py && python ml/train_latest.py
 """
 import csv, datetime as dt, json, sys
 from pathlib import Path
@@ -32,12 +32,15 @@ def main():
     for f in sorted(op_dir.glob("*.csv")):
         phish += [refang(r["url"]) for r in csv.DictReader(f.open(encoding="utf-8"))]
     legit_train, legit_test = load_legit()
-    model = train(phish, legit_train + legit_test)  # 本番用は正規URLを全部使う
+    # 有名サイトのトップページも正規として学ばせる（.com などの見た目だけで危険と判定しないように）
+    top = json.loads((ROOT / "model" / "top-domains.json").read_text(encoding="utf-8"))["domains"]
+    extra = [f"https://{d}/" for d in top] + [f"https://www.{d}/" for d in top[::2]]
+    model = train(phish, legit_train + legit_test + extra)  # 本番用は正規URLを全部使う
     fp = float(np.mean(predict(model, legit_test) >= 0.5))
     meta = {
         "trainedAt": dt.date.today().isoformat(),
         "phishingMonths": f"{months[0][0]}-{months[0][1]:02d}〜{last[0]}-{last[1]:02d}",
-        "nPhishing": len(phish), "nLegit": len(legit_train) + len(legit_test),
+        "nPhishing": len(phish), "nLegit": len(legit_train) + len(legit_test) + len(extra),
         "source": "JPCERT/CC phishurl-list, OpenPhish, Tranco",
     }
     export_json(model, OUT, meta)

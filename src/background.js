@@ -1,6 +1,6 @@
 import { analyzeUrl, analyzePage, getRegisteredDomain } from "./detector.js";
 import { askGemini, combine, DEFAULT_MODEL } from "./gemini.js";
-import { loadModel, scoreUrl } from "./ml-model.js";
+import { loadModel, loadTrusted, scoreUrl } from "./ml-model.js";
 
 const BADGE = {
   safe: { text: "", color: "#2e7d32" },
@@ -27,6 +27,12 @@ async function analyzeWithModel(url, allowlist) {
   const result = analyzeUrl(url, { allowlist });
   if (result.level === "skip" || result.reasons.some((r) => r.text === "許可リストに登録済み")) return result;
   try {
+    // アクセス上位の有名サイト（github.com など）は、AIモデルの判定を使わない
+    const trusted = await loadTrusted();
+    if (trusted.has(getRegisteredDomain(result.host))) {
+      result.trusted = true;
+      return result;
+    }
     const { prob } = scoreUrl(await loadModel(), url);
     const mlScore = Math.round(prob * 100);
     result.mlProb = prob;

@@ -49,3 +49,18 @@ export async function loadModel() {
   }
   return cached;
 }
+
+let trustedCache = null;
+
+/** 信頼済みドメイン（ml/build_top_domains.py で作る、アクセス上位の有名サイト）の Set */
+export async function loadTrusted() {
+  if (!trustedCache) {
+    try {
+      const res = await fetch(chrome.runtime.getURL("model/top-domains.json"));
+      trustedCache = new Set((await res.json()).domains);
+    } catch {
+      trustedCache = new Set();
+    }
+  }
+  return trustedCache;
+}

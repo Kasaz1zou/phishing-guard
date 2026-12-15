@@ -32,6 +32,7 @@ jobs:
         run: |
           python ml/collect_phishing.py jpcert
           curl -sL -o model/model.onnx https://huggingface.co/pirocheto/phishing-url-detection/resolve/main/model.onnx
+          python ml/build_top_domains.py
           python ml/train_latest.py
           python ml/longterm_eval.py
 
