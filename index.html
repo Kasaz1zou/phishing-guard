@@ -41,6 +41,13 @@
   .examples button { background: none; color: var(--ai); padding: 4px 0; font-weight: 500; text-decoration: underline; display: block; text-align: left; word-break: break-all; }
   footer { margin-top: 36px; font-size: .8rem; color: var(--muted); border-top: 1px solid var(--line); padding-top: 14px; }
   footer a { color: var(--ai); }
+  .gem { margin-top: 12px; padding: 12px 14px; border: 1px dashed #c9b6d8; border-radius: 10px; font-size: .9rem; }
+  .gem b { color: var(--ai); }
+  details { margin-top: 22px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; font-size: .9rem; }
+  summary { cursor: pointer; font-weight: 700; }
+  details input { margin: 8px 0; font-size: 16px; }
+  details .buttons button { padding: 10px 14px; }
+  #saveKey { background: var(--ai); color: #fff; } #delKey { background: #eee; color: var(--ink); }
   #status { color: var(--muted); font-size: .85rem; min-height: 1.4em; margin: 6px 0 0; }
 </style>
 </head>
@@ -64,8 +71,22 @@
     <div class="meter"><span id="bar"></span></div>
     <p class="score" id="score"></p>
     <ul id="reasons"></ul>
+    <p class="gem" id="gem" hidden></p>
     <p class="advice" id="advice"></p>
   </section>
+
+  <details id="settings">
+    <summary>🤖 Gemini で二段構えにする（<span id="keyState">未設定</span>）</summary>
+    <p>自作AIが「迷った」URL（危険度10〜89%）だけを Google の Gemini にも聞いて、最終判定します。
+      自作AIが自信を持って判定できたURLは Gemini に送りません。</p>
+    <p>APIキーは <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">Google AI Studio</a> で無料で作れます。
+      キーはこの端末（ブラウザ）の中だけに保存され、Google 以外には送られません。</p>
+    <input id="key" type="password" placeholder="Gemini APIキー（AIza…）" autocomplete="off" aria-label="Gemini APIキー">
+    <div class="buttons">
+      <button type="button" id="saveKey">保存</button>
+      <button type="button" id="delKey">削除</button>
+    </div>
+  </details>
 
   <div class="examples">
     ためしてみる：
@@ -75,10 +96,10 @@
   </div>
 
   <footer>
-    JPCERT/CC が毎月公開するフィッシングURLで、毎月学び直す自作AIと、URLのルールで判定しています。
+    JPCERT/CC・PhishTank のフィッシングURLで毎月学び直す自作AIと、URLのルールで判定しています。
     <span id="meta"></span>
     判定は目安です。「安全」でも、ID・パスワードやカード番号を入れる前に、公式アプリやブックマークから開き直しましょう。<br>
-    入力したURLはこの端末の中だけで判定し、どこにも送信しません。<br>
+    入力したURLはこの端末の中だけで判定します。Gemini を設定したときだけ、自作AIが迷ったURLを Google の Gemini に送ります。<br>
     <a href="https://github.com/Kasaz1zou/phishing-guard">GitHub（Chrome 拡張機能版・研究データ）</a>
   </footer>
 </main>
@@ -86,6 +107,13 @@
 <script type="module">
 import { analyzeUrl, getRegisteredDomain } from "./src/detector.js";
 import { scoreUrl } from "./src/ml-model.js";
+import { askGemini } from "./src/gemini.js";
+
+// 二段構え：自作AIの危険度がこの範囲（迷っている）のときだけ Gemini に聞く（研究の評価で一番よかった範囲）
+const ASK_LO = 10, ASK_HI = 90;
+const KEY_NAME = "phishingGuard.geminiKey";
+const getKey = () => localStorage.getItem(KEY_NAME) || "";
+let runId = 0;
 
 const $ = (id) => document.getElementById(id);
 let model, trusted;
@@ -122,28 +150,9 @@ function clean(input) {
   return u;
 }
 
-function check() {
-  const url = clean($("url").value);
-  if (!url) { $("status").textContent = "URLを入力してください。"; return; }
-  const r = analyzeUrl(url);
-  if (r.level === "skip") {
-    $("status").textContent = r.reasons[0]?.text || "判定できませんでした。";
-    $("result").hidden = true;
-    return;
-  }
-  $("status").textContent = "";
-  // 自作AI：アクセス上位の有名サイト（Googleフォームなど誰でも作れるページを除く）では使わない
-  const isTrusted = !r.userContent && trusted.has(getRegisteredDomain(r.host));
-  if (!isTrusted) {
-    const ml = Math.round(scoreUrl(model, url).prob * 100);
-    if (ml >= 30) r.reasons.unshift({ text: `AIモデル：過去のフィッシングURLとの似かたから、危険度 ${ml}%`, weight: ml });
-    r.score = Math.max(r.score, ml);
-    r.level = r.score >= 60 ? "danger" : r.score >= 30 ? "caution" : "safe";
-  } else {
-    r.reasons.unshift({ text: "アクセスの多い有名サイトのドメインです", weight: 0 });
-  }
-  if (r.userContent) r.reasons.push({ text: "誰でもページを作れるサービス上のページです。パスワードやカード番号を聞かれたら入力しないでください", weight: 0 });
+function levelOf(score) { return score >= 60 ? "danger" : score >= 30 ? "caution" : "safe"; }
 
+function render(r) {
   const [title, advice] = LABEL[r.level];
   $("result").className = `result ${r.level}`;
   $("verdict").textContent = title;
@@ -154,6 +163,69 @@ function check() {
     .slice(0, 6).map((x) => Object.assign(document.createElement("li"), { textContent: x.text })));
   $("advice").textContent = advice;
   $("result").hidden = false;
+}
+
+function showGem(html) { $("gem").hidden = !html; $("gem").innerHTML = html || ""; }
+const esc = (t) => String(t).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
+
+// 2段目：Gemini の答えで最終判定を決める
+async function secondStage(url, r, ruleScore, ml, id) {
+  showGem("🤖 自作AIが迷ったので、Gemini にも確認しています…");
+  $("check").disabled = true;
+  try {
+    const ai = await askGemini({ apiKey: getKey(), url });
+    if (id !== runId) return;
+    const name = { phishing: "フィッシング", suspicious: "怪しい", legitimate: "正規のサイト" }[ai.verdict] || ai.verdict;
+    let score;
+    if (ai.verdict === "phishing") score = Math.max(70, ruleScore);
+    else if (ai.verdict === "suspicious") score = Math.max(45, ruleScore);
+    else score = ruleScore; // Gemini が正規と言えば、自作AIの危険度は使わない（URLのルールだけ残す）
+    r.score = Math.min(100, score);
+    r.level = levelOf(r.score);
+    render(r);
+    showGem(`<b>二段構え：</b>自作AIの危険度が ${ml}% で迷ったため、Gemini にも聞きました。<br>` +
+      `Gemini の判定：<b>${esc(name)}</b>（自信 ${ai.confidence}%）` +
+      (ai.impersonated_brand ? `／なりすまし：${esc(ai.impersonated_brand)}` : "") +
+      `<br>${(ai.reasons || []).slice(0, 3).map((x) => "・" + esc(x)).join("<br>")}`);
+  } catch (e) {
+    if (id !== runId) return;
+    showGem(`Gemini に聞けませんでした（${esc(e.message.slice(0, 120))}）。自作AIとルールだけで判定しています。`);
+  } finally {
+    if (id === runId) $("check").disabled = false;
+  }
+}
+
+function check() {
+  const id = ++runId;
+  const url = clean($("url").value);
+  if (!url) { $("status").textContent = "URLを入力してください。"; return; }
+  const r = analyzeUrl(url);
+  if (r.level === "skip") {
+    $("status").textContent = r.reasons[0]?.text || "判定できませんでした。";
+    $("result").hidden = true;
+    return;
+  }
+  $("status").textContent = "";
+  const ruleScore = r.score;
+  let ml = null;
+  // 自作AI：アクセス上位の有名サイト（Googleフォームなど誰でも作れるページを除く）では使わない
+  const isTrusted = !r.userContent && trusted.has(getRegisteredDomain(r.host));
+  if (!isTrusted) {
+    ml = Math.round(scoreUrl(model, url).prob * 100);
+    if (ml >= 30) r.reasons.unshift({ text: `AIモデル：過去のフィッシングURLとの似かたから、危険度 ${ml}%`, weight: ml });
+    r.score = Math.max(r.score, ml);
+    r.level = levelOf(r.score);
+  } else {
+    r.reasons.unshift({ text: "アクセスの多い有名サイトのドメインです", weight: 0 });
+  }
+  if (r.userContent) r.reasons.push({ text: "誰でもページを作れるサービス上のページです。パスワードやカード番号を聞かれたら入力しないでください", weight: 0 });
+
+  render(r);
+  const unsure = ml !== null && ml >= ASK_LO && ml < ASK_HI;
+  if (unsure && getKey()) secondStage(url, r, ruleScore, ml, id);
+  else if (unsure) showGem("自作AIが迷っています（危険度 " + ml + "%）。下の設定で Gemini を使うと、二段構えで確かめられます。");
+  else if (ml !== null && getKey()) showGem(`自作AIが自信を持って判定できた（危険度 ${ml}%）ので、Gemini には聞いていません。`);
+  else showGem("");
   $("result").scrollIntoView({ behavior: "smooth", block: "nearest" });
 }
 
@@ -162,6 +234,14 @@ $("paste").addEventListener("click", async () => {
   try { $("url").value = await navigator.clipboard.readText(); if (model) check(); }
   catch { $("status").textContent = "貼り付けできませんでした。入力欄を長押しして貼り付けてください。"; }
 });
+function showKeyState() { $("keyState").textContent = getKey() ? "設定済み" : "未設定"; }
+$("saveKey").addEventListener("click", () => {
+  const k = $("key").value.trim();
+  if (!/^[A-Za-z0-9_\-]{20,}$/.test(k)) { alert("APIキーの形が正しくないようです。"); return; }
+  localStorage.setItem(KEY_NAME, k); $("key").value = ""; showKeyState();
+});
+$("delKey").addEventListener("click", () => { localStorage.removeItem(KEY_NAME); $("key").value = ""; showKeyState(); });
+showKeyState();
 document.querySelectorAll("[data-u]").forEach((b) =>
   b.addEventListener("click", () => { $("url").value = b.dataset.u; if (model) check(); }));
 load();
