@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phishing Guard｜URLチェッカー</title>
+<meta name="description" content="URLを貼るだけで、フィッシングサイトの可能性を判定します。毎月学び直す自作AIを使っています。">
+<link rel="icon" href="icons/icon128.png">
+<style>
+  :root {
+    --bg: #fafafa; --ink: #1f2937; --muted: #6b7280; --line: #e5e7eb; --card: #fff;
+    --ai: #7b3fa0; --safe: #2e7d32; --caution: #b26a00; --danger: #c62828;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+    font-family: "Hiragino Sans", "Noto Sans JP", "Yu Gothic UI", system-ui, sans-serif; line-height: 1.6; }
+  main { max-width: 640px; margin: 0 auto; padding: 28px 18px 48px; }
+  h1 { font-size: 1.5rem; margin: 0 0 4px; }
+  .lead { color: var(--muted); margin: 0 0 22px; font-size: .95rem; }
+  form { display: flex; flex-direction: column; gap: 10px; }
+  input { font: inherit; font-size: 16px; padding: 14px; border: 1.5px solid #d1d5db; border-radius: 12px; background: #fff; width: 100%; }
+  input:focus { outline: none; border-color: var(--ai); box-shadow: 0 0 0 3px #7b3fa022; }
+  .buttons { display: flex; gap: 8px; }
+  button { font: inherit; font-weight: 700; border: 0; border-radius: 12px; padding: 13px 16px; cursor: pointer; }
+  #check { flex: 1; background: var(--ai); color: #fff; }
+  #check:disabled { opacity: .6; cursor: wait; }
+  #paste { background: #ede9f3; color: var(--ai); }
+  .result { margin-top: 22px; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px; border-top-width: 6px; }
+  .result[hidden] { display: none; }
+  .result.safe { border-top-color: var(--safe); } .result.caution { border-top-color: var(--caution); } .result.danger { border-top-color: var(--danger); }
+  .verdict { font-size: 1.4rem; font-weight: 800; margin: 0; }
+  .safe .verdict { color: var(--safe); } .caution .verdict { color: var(--caution); } .danger .verdict { color: var(--danger); }
+  .host { color: var(--muted); word-break: break-all; font-size: .9rem; margin: 2px 0 14px; }
+  .meter { height: 10px; background: var(--line); border-radius: 99px; overflow: hidden; }
+  .meter span { display: block; height: 100%; border-radius: 99px; }
+  .safe .meter span { background: var(--safe); } .caution .meter span { background: var(--caution); } .danger .meter span { background: var(--danger); }
+  .score { font-size: .85rem; color: var(--muted); margin: 6px 0 12px; }
+  ul { margin: 0; padding-left: 1.2em; } li { margin: 4px 0; }
+  .advice { margin: 14px 0 0; padding: 12px 14px; background: #f6f3f9; border-radius: 10px; font-size: .92rem; }
+  .examples { margin-top: 26px; font-size: .9rem; color: var(--muted); }
+  .examples button { background: none; color: var(--ai); padding: 4px 0; font-weight: 500; text-decoration: underline; display: block; text-align: left; word-break: break-all; }
+  footer { margin-top: 36px; font-size: .8rem; color: var(--muted); border-top: 1px solid var(--line); padding-top: 14px; }
+  footer a { color: var(--ai); }
+  #status { color: var(--muted); font-size: .85rem; min-height: 1.4em; margin: 6px 0 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>🛡️ Phishing Guard</h1>
+  <p class="lead">怪しいURLを貼って「チェック」を押すと、フィッシングサイトの可能性を判定します。ページは開かないので安全です。</p>
+
+  <form id="form" autocomplete="off">
+    <input id="url" type="text" inputmode="url" placeholder="https://… をここに貼り付け" aria-label="調べるURL">
+    <div class="buttons">
+      <button type="button" id="paste">貼り付け</button>
+      <button type="submit" id="check" disabled>AIを読み込み中…</button>
+    </div>
+  </form>
+  <p id="status"></p>
+
+  <section id="result" class="result" hidden aria-live="polite">
+    <p class="verdict" id="verdict"></p>
+    <p class="host" id="host"></p>
+    <div class="meter"><span id="bar"></span></div>
+    <p class="score" id="score"></p>
+    <ul id="reasons"></ul>
+    <p class="advice" id="advice"></p>
+  </section>
+
+  <div class="examples">
+    ためしてみる：
+    <button type="button" data-u="https://www.amazon.co.jp/">https://www.amazon.co.jp/</button>
+    <button type="button" data-u="http://amazon-co-jp.verify-login.xyz/signin">http://amazon-co-jp.verify-login.xyz/signin</button>
+    <button type="button" data-u="https://smbc-card.com.secure-update.top/">https://smbc-card.com.secure-update.top/</button>
+  </div>
+
+  <footer>
+    JPCERT/CC が毎月公開するフィッシングURLで、毎月学び直す自作AIと、URLのルールで判定しています。
+    <span id="meta"></span>
+    判定は目安です。「安全」でも、ID・パスワードやカード番号を入れる前に、公式アプリやブックマークから開き直しましょう。<br>
+    入力したURLはこの端末の中だけで判定し、どこにも送信しません。<br>
+    <a href="https://github.com/Kasaz1zou/phishing-guard">GitHub（Chrome 拡張機能版・研究データ）</a>
+  </footer>
+</main>
+
+<script type="module">
+import { analyzeUrl, getRegisteredDomain } from "./src/detector.js";
+import { scoreUrl } from "./src/ml-model.js";
+
+const $ = (id) => document.getElementById(id);
+let model, trusted;
+
+const LABEL = {
+  safe: ["✅ 安全そうです", "目立った危険は見つかりませんでした。"],
+  caution: ["⚠️ 注意してください", "怪しい点があります。リンクからではなく、公式アプリやブックマークから開いてください。"],
+  danger: ["⛔ フィッシングの可能性が高いです", "開かないでください。ID・パスワード・カード番号は絶対に入力しないでください。"],
+};
+
+async function load() {
+  try {
+    const [m, t] = await Promise.all([
+      fetch("model/phish-model.json").then((r) => r.json()),
+      fetch("model/top-domains.json").then((r) => r.json()),
+    ]);
+    model = m;
+    trusted = new Set(t.domains);
+    if (m.meta?.trainedAt) $("meta").textContent = `（AIの学習日：${m.meta.trainedAt}、データ：${m.meta.phishingMonths}）`;
+    $("check").disabled = false;
+    $("check").textContent = "チェック";
+    const q = new URLSearchParams(location.search).get("u");
+    if (q) { $("url").value = q; check(); }
+  } catch (e) {
+    $("check").textContent = "読み込みに失敗しました";
+    $("status").textContent = "ページを再読み込みしてください。";
+  }
+}
+
+// 「hxxp://example[.]com」のような書き方や、前後の文字も受け付ける
+function clean(input) {
+  let u = input.trim().replace(/^hxxp/i, "http").replace(/\[\.\]/g, ".").replace(/^["'<（(]+|[>"'）)。、]+$/g, "");
+  if (u && !/^[a-z]+:\/\//i.test(u)) u = "http://" + u;
+  return u;
+}
+
+function check() {
+  const url = clean($("url").value);
+  if (!url) { $("status").textContent = "URLを入力してください。"; return; }
+  const r = analyzeUrl(url);
+  if (r.level === "skip") {
+    $("status").textContent = r.reasons[0]?.text || "判定できませんでした。";
+    $("result").hidden = true;
+    return;
+  }
+  $("status").textContent = "";
+  // 自作AI：アクセス上位の有名サイト（Googleフォームなど誰でも作れるページを除く）では使わない
+  const isTrusted = !r.userContent && trusted.has(getRegisteredDomain(r.host));
+  if (!isTrusted) {
+    const ml = Math.round(scoreUrl(model, url).prob * 100);
+    if (ml >= 30) r.reasons.unshift({ text: `AIモデル：過去のフィッシングURLとの似かたから、危険度 ${ml}%`, weight: ml });
+    r.score = Math.max(r.score, ml);
+    r.level = r.score >= 60 ? "danger" : r.score >= 30 ? "caution" : "safe";
+  } else {
+    r.reasons.unshift({ text: "アクセスの多い有名サイトのドメインです", weight: 0 });
+  }
+  if (r.userContent) r.reasons.push({ text: "誰でもページを作れるサービス上のページです。パスワードやカード番号を聞かれたら入力しないでください", weight: 0 });
+
+  const [title, advice] = LABEL[r.level];
+  $("result").className = `result ${r.level}`;
+  $("verdict").textContent = title;
+  $("host").textContent = r.host;
+  $("bar").style.width = `${Math.max(3, r.score)}%`;
+  $("score").textContent = `危険度 ${r.score} / 100`;
+  $("reasons").replaceChildren(...(r.reasons.length ? r.reasons : [{ text: "怪しい特徴は見つかりませんでした" }])
+    .slice(0, 6).map((x) => Object.assign(document.createElement("li"), { textContent: x.text })));
+  $("advice").textContent = advice;
+  $("result").hidden = false;
+  $("result").scrollIntoView({ behavior: "smooth", block: "nearest" });
+}
+
+$("form").addEventListener("submit", (e) => { e.preventDefault(); if (model) check(); });
+$("paste").addEventListener("click", async () => {
+  try { $("url").value = await navigator.clipboard.readText(); if (model) check(); }
+  catch { $("status").textContent = "貼り付けできませんでした。入力欄を長押しして貼り付けてください。"; }
+});
+document.querySelectorAll("[data-u]").forEach((b) =>
+  b.addEventListener("click", () => { $("url").value = b.dataset.u; if (model) check(); }));
+load();
+</script>
+</body>
+</html>
