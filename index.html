@@ -79,6 +79,8 @@
     <summary>🤖 Gemini で二段構えにする（<span id="keyState">未設定</span>）</summary>
     <p>自作AIが「迷った」URL（危険度10〜89%）だけを Google の Gemini にも聞いて、最終判定します。
       自作AIが自信を持って判定できたURLは Gemini に送りません。</p>
+    <p id="proxyNote" hidden>このページでは、キーを入れなくても Gemini が使えます（1日に使える回数には上限があります）。
+      自分のキーを使いたいときだけ、下に入力してください。</p>
     <p>APIキーは <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">Google AI Studio</a> で無料で作れます。
       キーはこの端末（ブラウザ）の中だけに保存され、Google 以外には送られません。</p>
     <input id="key" type="password" placeholder="Gemini APIキー（AIza…）" autocomplete="off" aria-label="Gemini APIキー">
@@ -113,6 +115,19 @@ import { askGemini } from "./src/gemini.js";
 const ASK_LO = 10, ASK_HI = 90;
 const KEY_NAME = "phishingGuard.geminiKey";
 const getKey = () => localStorage.getItem(KEY_NAME) || "";
+// 中継サーバー（worker/README.md）。ここに URL を書くと、キーを入れていない人も Gemini を使える
+const PROXY_URL = "";
+const geminiReady = () => Boolean(getKey() || PROXY_URL);
+
+async function askViaProxy(url) {
+  const res = await fetch(PROXY_URL, {
+    method: "POST", headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ url }), signal: AbortSignal.timeout(30000),
+  });
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) throw new Error(data.error || `中継サーバーのエラー ${res.status}`);
+  return data;
+}
 let runId = 0;
 
 const $ = (id) => document.getElementById(id);
@@ -173,7 +188,7 @@ async function secondStage(url, r, ruleScore, ml, id) {
   showGem("🤖 自作AIが迷ったので、Gemini にも確認しています…");
   $("check").disabled = true;
   try {
-    const ai = await askGemini({ apiKey: getKey(), url });
+    const ai = getKey() ? await askGemini({ apiKey: getKey(), url }) : await askViaProxy(url);
     if (id !== runId) return;
     const name = { phishing: "フィッシング", suspicious: "怪しい", legitimate: "正規のサイト" }[ai.verdict] || ai.verdict;
     let score;
@@ -222,9 +237,9 @@ function check() {
 
   render(r);
   const unsure = ml !== null && ml >= ASK_LO && ml < ASK_HI;
-  if (unsure && getKey()) secondStage(url, r, ruleScore, ml, id);
+  if (unsure && geminiReady()) secondStage(url, r, ruleScore, ml, id);
   else if (unsure) showGem("自作AIが迷っています（危険度 " + ml + "%）。下の設定で Gemini を使うと、二段構えで確かめられます。");
-  else if (ml !== null && getKey()) showGem(`自作AIが自信を持って判定できた（危険度 ${ml}%）ので、Gemini には聞いていません。`);
+  else if (ml !== null && geminiReady()) showGem(`自作AIが自信を持って判定できた（危険度 ${ml}%）ので、Gemini には聞いていません。`);
   else showGem("");
   $("result").scrollIntoView({ behavior: "smooth", block: "nearest" });
 }
@@ -234,7 +249,10 @@ $("paste").addEventListener("click", async () => {
   try { $("url").value = await navigator.clipboard.readText(); if (model) check(); }
   catch { $("status").textContent = "貼り付けできませんでした。入力欄を長押しして貼り付けてください。"; }
 });
-function showKeyState() { $("keyState").textContent = getKey() ? "設定済み" : "未設定"; }
+function showKeyState() {
+  $("keyState").textContent = getKey() ? "自分のキーを使用中" : PROXY_URL ? "オン" : "未設定";
+  $("proxyNote").hidden = !PROXY_URL;
+}
 $("saveKey").addEventListener("click", () => {
   const k = $("key").value.trim();
   if (!/^[A-Za-z0-9_\-]{20,}$/.test(k)) { alert("APIキーの形が正しくないようです。"); return; }
