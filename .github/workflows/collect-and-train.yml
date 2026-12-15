@@ -24,7 +24,7 @@ jobs:
           python-version: "3.12"
       - run: pip install scikit-learn numpy onnxruntime
 
-      - name: 毎日：OpenPhish を収集
+      - name: 毎日：OpenPhish・PhishTank を収集
         run: python ml/collect_phishing.py openphish
 
       - name: 毎月：JPCERT/CC 取り込み・学び直し・長期評価
@@ -40,6 +40,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/phishing/openphish model/phish-model.json results/longterm.csv results/longterm.json || true
+          git add data/phishing/openphish data/phishing/phishtank model/phish-model.json results/longterm.csv results/longterm.json || true
           git diff --cached --quiet || git commit -m "自動収集・継続学習 $(date -u +%F)"
           git push

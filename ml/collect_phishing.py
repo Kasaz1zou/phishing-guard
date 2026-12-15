@@ -6,11 +6,14 @@
      → data/phishing/jpcert/YYYYMM.csv にそのまま保存（.gitignore 済み。いつでも取り直せる）
   2. OpenPhish コミュニティフィード … 世界のフィッシングURL（12時間ごとに更新、過去分は公開されない）
      → data/phishing/openphish/YYYY-MM.csv に「無害化」して追記（過去分が消えるのでリポジトリに残す）
+  3. PhishTank … 世界中の利用者が報告し、確認済みになったフィッシングURL（今オンラインのもの、約4万件）
+     https://phishtank.org/
+     → data/phishing/phishtank/YYYY-MM.csv に「無害化」して追記（報告日時つき）
 
 使い方:
   python ml/collect_phishing.py           … 両方
   python ml/collect_phishing.py jpcert    … JPCERT/CC だけ
-  python ml/collect_phishing.py openphish … OpenPhish だけ
+  python ml/collect_phishing.py openphish … OpenPhish と PhishTank（毎日）
 """
 import csv, datetime as dt, sys, urllib.error, urllib.request
 from pathlib import Path
@@ -20,6 +23,8 @@ JP_DIR = ROOT / "data" / "phishing" / "jpcert"
 OP_DIR = ROOT / "data" / "phishing" / "openphish"
 JP_RAW = "https://raw.githubusercontent.com/JPCERTCC/phishurl-list/main/{y}/{y}{m:02d}.csv"
 OP_FEED = "https://openphish.com/feed.txt"
+PT_DIR = ROOT / "data" / "phishing" / "phishtank"
+PT_FEED = "https://data.phishtank.com/data/online-valid.csv"
 
 
 def defang(u):
@@ -75,9 +80,32 @@ def collect_openphish():
     print(f"OpenPhish: {len(urls)} 件中 {len(added)} 件が新規 → {path.relative_to(ROOT)}")
 
 
+def collect_phishtank():
+    PT_DIR.mkdir(parents=True, exist_ok=True)
+    seen = set()
+    for f in PT_DIR.glob("*.csv"):
+        seen |= {r["url"] for r in csv.DictReader(f.open(encoding="utf-8"))}
+    rows = [r for r in csv.DictReader(get(PT_FEED).splitlines())
+            if r.get("verified") == "yes" and r.get("url", "").startswith("http")]
+    added = [r for r in rows if defang(r["url"]) not in seen]
+    path = PT_DIR / f"{dt.datetime.now(dt.timezone.utc):%Y-%m}.csv"
+    new_file = not path.exists()
+    with path.open("a", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        if new_file:
+            w.writerow(["submitted_at", "url", "target"])
+        for r in added:
+            w.writerow([r["submission_time"][:16], defang(r["url"]), r.get("target", "")])
+    print(f"PhishTank: {len(rows):,} 件中 {len(added):,} 件が新規 → {path.relative_to(ROOT)}")
+
+
 if __name__ == "__main__":
     which = sys.argv[1] if len(sys.argv) > 1 else "all"
     if which in ("all", "jpcert"):
         collect_jpcert()
     if which in ("all", "openphish"):
         collect_openphish()
+        try:
+            collect_phishtank()
+        except Exception as e:  # PhishTank が落ちていても OpenPhish の収集は続ける
+            print(f"PhishTank: 取得できませんでした（{e}）")

@@ -31,17 +31,21 @@ def main():
     op_dir = ROOT / "data" / "phishing" / "openphish"
     for f in sorted(op_dir.glob("*.csv")):
         phish += [refang(r["url"]) for r in csv.DictReader(f.open(encoding="utf-8"))]
+    # 海外のフィッシング（JPCERT/CC は日本向けばかりなので、海外のものに弱くなるのを防ぐ）
+    for f in sorted((ROOT / "data" / "phishing" / "phishtank").glob("*.csv")):
+        phish += [refang(r["url"]) for r in csv.DictReader(f.open(encoding="utf-8"))]
+    phish = list(dict.fromkeys(phish))
     legit_train, legit_test = load_legit()
     # 有名サイトのトップページも正規として学ばせる（.com などの見た目だけで危険と判定しないように）
     top = json.loads((ROOT / "model" / "top-domains.json").read_text(encoding="utf-8"))["domains"]
     extra = [f"https://{d}/" for d in top] + [f"https://www.{d}/" for d in top[::2]]
-    model = train(phish, legit_train + legit_test + extra)  # 本番用は正規URLを全部使う
+    model = train(phish, legit_train + legit_test + extra, max_per_class=80_000)  # 本番用は正規URLを全部使う
     fp = float(np.mean(predict(model, legit_test) >= 0.5))
     meta = {
         "trainedAt": dt.date.today().isoformat(),
         "phishingMonths": f"{months[0][0]}-{months[0][1]:02d}〜{last[0]}-{last[1]:02d}",
         "nPhishing": len(phish), "nLegit": len(legit_train) + len(legit_test) + len(extra),
-        "source": "JPCERT/CC phishurl-list, OpenPhish, Tranco",
+        "source": "JPCERT/CC phishurl-list, OpenPhish, PhishTank, Tranco",
     }
     export_json(model, OUT, meta)
     m = json.loads(OUT.read_text(encoding="utf-8"))

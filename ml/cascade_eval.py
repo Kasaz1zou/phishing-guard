@@ -29,6 +29,7 @@ from build_top_domains import registered_domain  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 GEMINI_MODEL = "gemini-3.5-flash-lite"
 DATASETS = ["dataset.csv", "dataset-jp.csv"]
+TEST_DAY = "2026-12-14"   # 評価用の海外フィッシングURLを集めた日
 BANDS = [(0.5, 0.5), (0.4, 0.6), (0.3, 0.7), (0.2, 0.8), (0.1, 0.9), (0.05, 0.95), (0.02, 0.98), (0.0, 1.01)]
 
 
@@ -55,7 +56,15 @@ def load_test():
     return rows
 
 
-def train_fair(test_rows):
+def load_phishtank(before="9999"):
+    """PhishTank の確認済みフィッシングURL（海外が中心）。before より前に報告されたものだけ"""
+    out = []
+    for f in sorted((ROOT / "data" / "phishing" / "phishtank").glob("*.csv")):
+        out += [refang(r["url"]) for r in csv.DictReader(f.open(encoding="utf-8")) if r["submitted_at"] < before]
+    return list(dict.fromkeys(out))
+
+
+def train_fair(test_rows, use_phishtank=True):
     """評価データと同じホスト・登録ドメインのURLを除いて、本番と同じ作り方で学習する"""
     bad_hosts = {host(r["url"]) for r in test_rows}
     bad_domains = {registered_domain(h) for h in bad_hosts}
@@ -66,13 +75,15 @@ def train_fair(test_rows):
     phish = [u for k in range(WINDOW - 1, -1, -1) for u in jp.get(shift(last, -k), [])]
     for f in sorted((ROOT / "data" / "phishing" / "openphish").glob("*.csv")):
         phish += [refang(r["url"]) for r in csv.DictReader(f.open(encoding="utf-8"))]
+    if use_phishtank:
+        phish += load_phishtank(before=TEST_DAY)  # 評価データ（2026-12-14 収集）より前のものだけ
     legit_train, legit_test = load_legit()
     top = json.loads((ROOT / "model" / "top-domains.json").read_text(encoding="utf-8"))["domains"]
     extra = [f"https://{d}/" for d in top] + [f"https://www.{d}/" for d in top[::2]]
     phish = [u for u in phish if keep(u)]
     legit = [u for u in legit_train + legit_test + extra if keep(u)]
     print(f"学習データ（評価データと重なるドメインを除外）: フィッシング {len(phish):,} / 正規 {len(legit):,}")
-    return train(phish, legit)
+    return train(phish, legit, max_per_class=80_000)
 
 
 def score(y, pred):
@@ -87,6 +98,9 @@ def main():
     t0 = time.time()
     rows = [r for r in load_test() if r["gemini"] is not None]
     print(f"評価データ: {len(rows)} 件（Geminiの答えがあるもの）")
+    print("改良前（海外データ少なめ）:", end=" ")
+    p_old = predict(train_fair(rows, use_phishtank=False), [r["url"] for r in rows])
+    print("改良後（PhishTank 追加）:", end=" ")
     model = train_fair(rows)
 
     t1 = time.perf_counter()
@@ -95,7 +109,9 @@ def main():
     y = [r["y"] for r in rows]
     gem = [r["gemini"] for r in rows]
 
-    results = [{"method": "自作AIだけ", "lo": None, "hi": None, "gemini_calls": 0, **score(y, (p >= 0.5).astype(int))},
+    results = [{"method": "自作AIだけ（改良前）", "lo": None, "hi": None, "gemini_calls": 0,
+                **score(y, (p_old >= 0.5).astype(int))},
+               {"method": "自作AIだけ", "lo": None, "hi": None, "gemini_calls": 0, **score(y, (p >= 0.5).astype(int))},
                {"method": "Geminiだけ", "lo": None, "hi": None, "gemini_calls": len(rows), **score(y, gem)}]
     for lo, hi in BANDS[1:-1]:
         ask = (p >= lo) & (p < hi)
@@ -109,7 +125,8 @@ def main():
     by_set = {}
     for name in DATASETS:
         idx = [i for i, r in enumerate(rows) if r["set"] == name]
-        by_set[name] = {"自作AIだけ": score([y[i] for i in idx], [int(p[i] >= 0.5) for i in idx]),
+        by_set[name] = {"自作AIだけ（改良前）": score([y[i] for i in idx], [int(p_old[i] >= 0.5) for i in idx]),
+                        "自作AIだけ": score([y[i] for i in idx], [int(p[i] >= 0.5) for i in idx]),
                         "Geminiだけ": score([y[i] for i in idx], [gem[i] for i in idx])}
 
     out_dir = ROOT / "results"
