@@ -10,7 +10,7 @@ d = json.loads((ROOT / "results" / "three.json").read_text(encoding="utf-8"))
 plt.rcParams["font.family"] = "Liberation Sans"
 methods = [("自作AIだけ", "Lightweight AI only", "#9aa5b1"),
            ("Geminiだけ", "Gemini only", "#e08a2c"),
-           ("二段構え", "Two-stage", "#1c3a6b")]
+           ("二段構え", "Two-stage", "#1a1a1a")]
 metrics = [("accuracy", "Accuracy"), ("phish_detected", "Phishing\ndetected"),
            ("legit_correct", "Legitimate sites\njudged correctly")]
 fig, ax = plt.subplots(figsize=(7.75, 4.6), dpi=250)
