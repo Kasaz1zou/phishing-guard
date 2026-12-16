@@ -1998,5 +1998,2171 @@
   ],
   "impersonated_brand": "JRE POINT",
   "batch_seconds": 5.01
+ },
+ "hxxps://86zr3[.]info/u/rcp8bhrz": {
+  "index": 1,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "URLに使われているドメインが特定の企業名と全く関係のない文字列です。",
+   "不審な無料または格安のドメインが使われています。"
+  ],
+  "batch_seconds": 4.93
+ },
+ "hxxps://hebjinpeng[.]com/login/update/mailmagazine/smbc-card/lndex[.]html/jsp": {
+  "index": 2,
+  "verdict": "phishing",
+  "confidence": 98,
+  "reasons": [
+   "三井住友カード（smbc-card）を名乗っていますが、公式ではない全く別のドメインが使われています。",
+   "URLのパスに不自然な文字列や偽装のための階層が含まれています。"
+  ],
+  "impersonated_brand": "三井住友カード",
+  "batch_seconds": 4.93
+ },
+ "hxxps://sxclim[.]com/login/smbc-card/lndex[.]html/entathl/jsp": {
+  "index": 3,
+  "verdict": "phishing",
+  "confidence": 98,
+  "reasons": [
+   "三井住友カードを装っていますが、関係のない海外の一般ドメインが使われています。",
+   "正規のサービスではない偽のログイン誘導ページの典型的なURLです。"
+  ],
+  "impersonated_brand": "三井住友カード",
+  "batch_seconds": 4.93
+ },
+ "hxxps://fhwjsm[.]cfd/pocketcard/#/index": {
+  "index": 4,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "ポケットカードを装っていますが、公式とは異なる怪しいドメインが使われています。",
+   "セキュリティリスクが高いとされる新種の大規模トップレベルドメイン（.cfd）が悪用されています。"
+  ],
+  "impersonated_brand": "ポケットカード",
+  "batch_seconds": 4.93
+ },
+ "hxxps://zgbxtz[.]com/": {
+  "index": 5,
+  "verdict": "phishing",
+  "confidence": 90,
+  "reasons": [
+   "URLのドメインが完全にランダムな文字列で構成されており、企業サイトではありません。",
+   "利用者をだますためのフィッシングサイトの可能性が非常に高いです。"
+  ],
+  "batch_seconds": 4.93
+ },
+ "hxxps://ekinet-jrepointuwx[.]help/login_page": {
+  "index": 6,
+  "verdict": "phishing",
+  "confidence": 98,
+  "reasons": [
+   "「ekinet（えきねっと）」を騙っていますが、公式のドメインではありません。",
+   "「.help」という怪しいドメインを使用して個人情報を盗もうとしています。"
+  ],
+  "impersonated_brand": "えきねっと",
+  "batch_seconds": 4.93
+ },
+ "hxxps://jrepointoa-ekinet[.]help/jrepoint-update": {
+  "index": 7,
+  "verdict": "phishing",
+  "confidence": 98,
+  "reasons": [
+   "JR東日本のJRE POINTやえきねっとを偽装したURLです。",
+   "公式サービスとは無関係のドメインが使われており、偽サイトと断定できます。"
+  ],
+  "impersonated_brand": "JRE POINT",
+  "batch_seconds": 4.93
+ },
+ "hxxps://t-cat[.]tw[.]tcattt[.]shop/": {
+  "index": 8,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "海外の怪しいショッピング系サブドメインおよびショップドメインが使われています。",
+   "有名企業やブランドを騙るための詐欺サイトの可能性が高いです。"
+  ],
+  "batch_seconds": 4.93
+ },
+ "hxxps://guanmeifang[.]com/view/buvomL8PGr": {
+  "index": 9,
+  "verdict": "phishing",
+  "confidence": 90,
+  "reasons": [
+   "ドメイン名が中国語ピンインのような文字列で、企業の公式ドメインと一致しません。",
+   "ランダムなパスが設定されており、フィッシング詐欺に使われる典型的なURLです。"
+  ],
+  "batch_seconds": 4.93
+ },
+ "hxxps://yamato-life[.]com/ja": {
+  "index": 10,
+  "verdict": "suspicious",
+  "confidence": 85,
+  "reasons": [
+   "日本の大和ライフ関連を連想させますが、公式のドメイン構造と異なっています。",
+   "ブランドを偽装したフィッシングサイトの可能性があるため注意が必要です。"
+  ],
+  "impersonated_brand": "大和ライフ",
+  "batch_seconds": 4.93
+ },
+ "hxxps://motor-fan[.]jp/mf-car/car-item/": {
+  "index": 1,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "URLのドメインが正規の自動車情報メディア「motor-fan.jp」と一致しています。",
+   "不審な文字列や偽装の形跡が見当たれません。"
+  ],
+  "impersonated_brand": "Motor-Fan",
+  "batch_seconds": 3.04
+ },
+ "hxxps://www[.]axa[.]co[.]jp:443/favicon/android-chrome-192x192[.]png": {
+  "index": 2,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "正規の保険会社であるアクサ（axa.co.jp）のドメインを使用しています。",
+   "画像ファイルの読み込みパスであり、特に不自然な点はありません。"
+  ],
+  "impersonated_brand": "AXA",
+  "batch_seconds": 3.04
+ },
+ "hxxps://gamepedia[.]jp/wp-content/themes/wp-moko/dist_v2/styles/gamepedia-top-v2[.]css?ver=643[.]13": {
+  "index": 3,
+  "verdict": "legitimate",
+  "confidence": 90,
+  "reasons": [
+   "国内のゲーム関連サイト「gamepedia.jp」のドメインです。",
+   "スタイルシート（CSS）の読み込みURLであり、安全な構造をしています。"
+  ],
+  "impersonated_brand": "Gamepedia",
+  "batch_seconds": 3.04
+ },
+ "hxxps://www[.]jcb[.]co[.]jp/common_new/css/swiper-8[.]4[.]4[.]min[.]css": {
+  "index": 4,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "日本の大手カード会社JCBの正規ドメイン（jcb.co.jp）です。",
+   "公式サイトのスタイルシートファイルへのアクセスであり問題ありません。"
+  ],
+  "impersonated_brand": "JCB",
+  "batch_seconds": 3.04
+ },
+ "hxxps://appmedia[.]jp/pragmata": {
+  "index": 5,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "ゲーム攻略情報の正規サイト「appmedia.jp」のURLです。",
+   "不審なリダイレクトや偽装の兆候はありません。"
+  ],
+  "impersonated_brand": "AppMedia",
+  "batch_seconds": 3.04
+ },
+ "hxxps://autoc-one[.]jp/lease/top/": {
+  "index": 6,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "自動車関連サービスの正規ドメイン「autoc-one.jp」を使用しています。",
+   "URLの構造に不自然な点はありません。"
+  ],
+  "impersonated_brand": "MOTA",
+  "batch_seconds": 3.04
+ },
+ "hxxps://www[.]akindo-sushiro[.]co[.]jp/gift/?b": {
+  "index": 7,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "回転寿司チェーン「スシロー」の正規ドメイン（akindo-sushiro.co.jp）です。",
+   "ギフト情報のページであり、偽装の形跡はありません。"
+  ],
+  "impersonated_brand": "スシロー",
+  "batch_seconds": 3.04
+ },
+ "hxxps://www[.]smbcnikko[.]co[.]jp/service/group/dendaigyo[.]html": {
+  "index": 8,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "SMBC日興証券の正規ドメイン（smbcnikko.co.jp）です。",
+   "金融機関の公式なサービスページであり、安全です。"
+  ],
+  "impersonated_brand": "SMBC日興証券",
+  "batch_seconds": 3.04
+ },
+ "hxxps://maidonanews[.]jp/tag/かんさい": {
+  "index": 9,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "ニュースサイト「まいどなニュース」の正規ドメイン（maidonanews.jp）です。",
+   "タグページのURLであり、特に怪しい点は見当たりません。"
+  ],
+  "impersonated_brand": "まいどなニュース",
+  "batch_seconds": 3.04
+ },
+ "hxxps://www[.]nic[.]ad[.]jp/en/topics/2011-index[.]html": {
+  "index": 10,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "日本ネットワークインフォメーションセンター（JPNIC）の正規ドメイン（nic.ad.jp）です。",
+   "公的・組織的な公式サイトのトピックスページであり安全です。"
+  ],
+  "impersonated_brand": "JPNIC",
+  "batch_seconds": 3.04
+ },
+ "hxxps://www[.]kyounoryouri[.]jp:443/recipe/44183_大根と豚バラのねぎマスタードソース[.]html": {
+  "index": 1,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "URLのドメインが正規のNHK「今日の料理」のものです。",
+   "不審な文字列や偽装の兆候が見られません。"
+  ],
+  "impersonated_brand": "きょうの料理",
+  "batch_seconds": 2.77
+ },
+ "hxxps://suzuri[.]jp/lp/large-order?ref=footer_nav": {
+  "index": 2,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "URLのドメインが正規のオリジナルグッズ作成サービスSUZURIのものです。",
+   "安全なHTTPS通信が使われています。"
+  ],
+  "impersonated_brand": "SUZURI",
+  "batch_seconds": 2.77
+ },
+ "hxxps://www[.]cr[.]mufg[.]jp/apply/lineup/mile/index[.]html": {
+  "index": 3,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "URLのドメインが三菱UFJニコス株式会社の正規のものです。",
+   "クレジットカードの案内ページとして矛盾がありません。"
+  ],
+  "impersonated_brand": "三菱UFJニコス",
+  "batch_seconds": 2.77
+ },
+ "hxxps://daimaru[.]co[.]jp/shimonoseki/": {
+  "index": 4,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "URLのドメインが大丸百貨店の公式ホームページのものです。",
+   "不自然なドメイン名や偽装工作はありません。"
+  ],
+  "impersonated_brand": "大丸",
+  "batch_seconds": 2.77
+ },
+ "hxxps://www[.]niigata-nippo[.]co[.]jp/category/news-original/%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E9%99%90%E5%AE%9A": {
+  "index": 5,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "URLのドメインが新潟日報社の正規のものです。",
+   "ニュースサイトとして自然なURL構造です。"
+  ],
+  "impersonated_brand": "新潟日報",
+  "batch_seconds": 2.77
+ },
+ "hxxps://smcb[.]jp/announcements": {
+  "index": 6,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "URLのドメインが趣味人倶楽部の正規のものです。",
+   "不審な点が見当たりません。"
+  ],
+  "impersonated_brand": "趣味人倶楽部",
+  "batch_seconds": 2.77
+ },
+ "hxxps://couples[.]jp/prefectures/2/reservations": {
+  "index": 7,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "URLのドメインがカップルズの公式サービスのものであることが確認できます。",
+   "安全なURL構造です。"
+  ],
+  "impersonated_brand": "Couples",
+  "batch_seconds": 2.77
+ },
+ "hxxps://www[.]dreammail[.]jp/medals/special/124": {
+  "index": 8,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "URLのドメインが懸賞サイト「ドリームメール」の正規のものです。",
+   "不審なリダイレクトや偽装はありません。"
+  ],
+  "impersonated_brand": "ドリームメール",
+  "batch_seconds": 2.77
+ },
+ "hxxps://www[.]kuronekoyamato[.]co[.]jp/": {
+  "index": 9,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "URLのドメインがヤマト運輸の公式サイトのものです。",
+   "本物を装った偽サイトの特徴はありません。"
+  ],
+  "impersonated_brand": "ヤマト運輸",
+  "batch_seconds": 2.77
+ },
+ "hxxps://nikkan-spa[.]jp/2192764": {
+  "index": 10,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "URLのドメインが週刊SPA!の正規のニュースサイトのものです。",
+   "問題のある文字列などは含まれていません。"
+  ],
+  "impersonated_brand": "日刊SPA!",
+  "batch_seconds": 2.77
+ },
+ "hxxps://fun[.]myjcom[.]jp/region[.]html?sc_pid=my_funtop_globalnavi_region": {
+  "index": 1,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "JCOMの公式ドメインである myjcom.jp が使われています。",
+   "URLの構造やパスが企業の公式ウェブサイトとして自然です。"
+  ],
+  "impersonated_brand": "JCOM",
+  "batch_seconds": 2.69
+ },
+ "hxxps://www[.]as-web[.]jp/[.]/bike": {
+  "index": 2,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "オートスポーツの公式ドメインである as-web.jp が使われています。",
+   "怪しい文字列や偽装の痕跡が見当たりません。"
+  ],
+  "impersonated_brand": "ASweb",
+  "batch_seconds": 2.69
+ },
+ "hxxps://video[.]unext[.]jp/genre/golf": {
+  "index": 3,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "U-NEXTの公式ドメインである unext.jp が使われています。",
+   "正規の動画配信サービスのURL構造と一致しています。"
+  ],
+  "impersonated_brand": "U-NEXT",
+  "batch_seconds": 2.69
+ },
+ "hxxps://zenmarket[.]jp/en/search[.]aspx?browse=68&category%5b68%5d=75910": {
+  "index": 4,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "海外代行サービスの公式ドメインである zenmarket.jp が使われています。",
+   "ドメインとサービス名が一致しており安全です。"
+  ],
+  "impersonated_brand": "ZenMarket",
+  "batch_seconds": 2.69
+ },
+ "hxxps://4travel[.]jp/dm_area_todofuken-nagano[.]html": {
+  "index": 5,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "旅行口コミサイトの公式ドメインである 4travel.jp が使われています。",
+   "URLに不自然な点はありません。"
+  ],
+  "impersonated_brand": "フォートラベル",
+  "batch_seconds": 2.69
+ },
+ "hxxps://happymail[.]co[.]jp/price/?Log=newpc": {
+  "index": 6,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "マッチングサービスの公式ドメインである happymail.co.jp が使われています。",
+   "正規のサービス運営元ドメインです。"
+  ],
+  "impersonated_brand": "ハッピーメール",
+  "batch_seconds": 2.69
+ },
+ "hxxps://www[.]izumi[.]jp/info/20260730-604128": {
+  "index": 7,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "ゆめタウン等を運営する企業の公式ドメイン izumi.jp が使われています。",
+   "企業名とドメインが正しく一致しています。"
+  ],
+  "impersonated_brand": "イズミ",
+  "batch_seconds": 2.69
+ },
+ "hxxps://gihyo[.]jp/article/2026/12/qwen4-35b-a3b?summary": {
+  "index": 8,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "技術情報サイトの公式ドメイン gihyo.jp が使われています。",
+   "技術評論社の正規のURL構造をしています。"
+  ],
+  "impersonated_brand": "技術評論社",
+  "batch_seconds": 2.69
+ },
+ "hxxps://ascii[.]jp/archive/top/199802/": {
+  "index": 9,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "ITニュースサイトの公式ドメイン ascii.jp が使われています。",
+   "アスキーの正規の過去記事ページです。"
+  ],
+  "impersonated_brand": "ASCII",
+  "batch_seconds": 2.69
+ },
+ "hxxps://www[.]aitai[.]ne[.]jp/info/ct34193/": {
+  "index": 10,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "ケーブルテレビ会社の公式ドメイン aitai.ne.jp が使われています。",
+   "地域プロバイダの正規ドメインであり問題ありません。"
+  ],
+  "impersonated_brand": "エクスネット",
+  "batch_seconds": 2.69
+ },
+ "hxxps://tixplus[.]jp/feature/dticket/": {
+  "index": 1,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "URLのドメインが正規のTixplusのサービスと一致しています。",
+   "不審な文字列やサブドメインの悪用は見当たりません。"
+  ],
+  "impersonated_brand": "Tixplus",
+  "batch_seconds": 2.7
+ },
+ "hxxps://www[.]enhance[.]co[.]jp:443/company/": {
+  "index": 2,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "URLのドメインが正規のエンハンスの会社公式サイトと一致しています。",
+   "安全なHTTPS通信が使われており、不審な点はありません。"
+  ],
+  "impersonated_brand": "Enhance",
+  "batch_seconds": 2.7
+ },
+ "hxxps://ecnavi[.]jp/_next/static/css/9330129c588e1098[.]css": {
+  "index": 3,
+  "verdict": "legitimate",
+  "confidence": 90,
+  "reasons": [
+   "URLのドメインがポイントサイトのECナビのものです。",
+   "サイト内で使われるスタイルシートのパスであり、特に危険性はありません。"
+  ],
+  "impersonated_brand": "ECナビ",
+  "batch_seconds": 2.7
+ },
+ "hxxps://ranking-deli[.]jp/saitama/area52/style3/": {
+  "index": 4,
+  "verdict": "legitimate",
+  "confidence": 90,
+  "reasons": [
+   "URLのドメインが正規のランキングデリのものと一致しています。",
+   "地域情報や店舗紹介の一般的なURL構造をしています。"
+  ],
+  "impersonated_brand": "ランキングデリ",
+  "batch_seconds": 2.7
+ },
+ "hxxps://www[.]sagawa-exp[.]co[.]jp/img/icon-button-play-play[.]svg": {
+  "index": 5,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "URLのドメインが佐川急便の正規のものです。",
+   "サイト内で使われているアイコン画像のファイルパスを示しています。"
+  ],
+  "impersonated_brand": "佐川急便",
+  "batch_seconds": 2.7
+ },
+ "hxxps://www[.]kantei[.]go[.]jp/jp/105/statement/index[.]html": {
+  "index": 6,
+  "verdict": "legitimate",
+  "confidence": 99,
+  "reasons": [
+   "URLのドメインが日本の首相官邸の公式ドメイン（go.jp）です。",
+   "政府機関の正式なページであり安全です。"
+  ],
+  "impersonated_brand": "首相官邸",
+  "batch_seconds": 2.7
+ },
+ "hxxps://www[.]global-style[.]jp/shop/hiroshima": {
+  "index": 7,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "URLのドメインがオーダースーツのグローバルスタイルの公式のものと一致しています。",
+   "店舗情報のページであり、不審な点は見当たりません。"
+  ],
+  "impersonated_brand": "Global Style",
+  "batch_seconds": 2.7
+ },
+ "hxxps://bsp-prize[.]jp/title/IP00003006/": {
+  "index": 8,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "URLのドメインがバンプレストのプライズ商品の公式ページと一致しています。",
+   "安全な公式のURL構造をしています。"
+  ],
+  "impersonated_brand": "バンプレスト",
+  "batch_seconds": 2.7
+ },
+ "hxxps://tenki[.]jp/s-cs[.]send[.]microad[.]jp": {
+  "index": 9,
+  "verdict": "suspicious",
+  "confidence": 80,
+  "reasons": [
+   "天気予報の有名サイトである「tenki.jp」のドメインの後に、別の広告配信サービスのドメインが繋がっています。",
+   "正規のページ構造とは異なり、リダイレクトや外部サービスを偽装した不審なアクセスの可能性があります。"
+  ],
+  "impersonated_brand": "tenki.jp",
+  "batch_seconds": 2.7
+ },
+ "hxxps://www[.]kura-vie[.]jp/sp/article/?article_id=30005515&media_id=": {
+  "index": 10,
+  "verdict": "legitimate",
+  "confidence": 90,
+  "reasons": [
+   "URLのドメインが住宅・不動産関連のクラヴィエの公式のものと一致しています。",
+   "記事ページのURLであり、特に怪しい点はありません。"
+  ],
+  "impersonated_brand": "クラヴィエ",
+  "batch_seconds": 2.7
+ },
+ "hxxps://www[.]iwate-np[.]co[.]jp/article/2026/12/8/199202": {
+  "index": 1,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "岩手日報の公式ドメインを使用しています",
+   "URLの構造が一般的なニュースサイトのもので不審な点がありません"
+  ],
+  "impersonated_brand": "岩手日報",
+  "batch_seconds": 3.12
+ },
+ "hxxps://www[.]sega[.]jp:443/liveprogram/": {
+  "index": 2,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "セガの公式ドメインを使用しています",
+   "通常のポート番号とパスの構成です"
+  ],
+  "impersonated_brand": "セガ",
+  "batch_seconds": 3.12
+ },
+ "hxxps://www[.]thefirsttimes[.]jp/admin/wp-content/themes/thefirsttimes/assets/img/global/icons/favicon-16x16[.]png": {
+  "index": 3,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "ザ・ファーストタイムズの公式ドメインです",
+   "サイトのファビコン画像への正規のパスです"
+  ],
+  "impersonated_brand": "THE FIRST TIMES",
+  "batch_seconds": 3.12
+ },
+ "hxxps://www[.]jrc[.]or[.]jp/about/gallery/": {
+  "index": 4,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "日本赤十字社の公式ドメインを使用しています",
+   "信頼できる組織のURL構造です"
+  ],
+  "impersonated_brand": "日本赤十字社",
+  "batch_seconds": 3.12
+ },
+ "hxxps://jobtalk[.]jp/jobs/prefs/36": {
+  "index": 5,
+  "verdict": "legitimate",
+  "confidence": 90,
+  "reasons": [
+   "求人情報サイトの正規ドメインを使用しています",
+   "パスの内容が通常の求人ページと一致しています"
+  ],
+  "impersonated_brand": "JOBTALK",
+  "batch_seconds": 3.12
+ },
+ "hxxps://ngk[.]yoshimoto[.]co[.]jp/": {
+  "index": 6,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "吉本興業の劇場公式ドメインを使用しています",
+   "不審な文字列や偽装は見当たりません"
+  ],
+  "impersonated_brand": "なんばグランド花月",
+  "batch_seconds": 3.12
+ },
+ "hxxps://kamigame[.]jp/death-stranding-2/index[.]html": {
+  "index": 7,
+  "verdict": "legitimate",
+  "confidence": 90,
+  "reasons": [
+   "ゲーム攻略情報の正規ドメインです",
+   "特定のゲームタイトルに関する通常の攻略ページです"
+  ],
+  "impersonated_brand": "神ゲー攻略",
+  "batch_seconds": 3.12
+ },
+ "hxxps://www[.]kyoto-np[.]co[.]jp/ud/pressrelease/6b1f88651262173773000000": {
+  "index": 8,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "京都新聞の公式ドメインを使用しています",
+   "プレスリリース用の正しいURL構造です"
+  ],
+  "impersonated_brand": "京都新聞",
+  "batch_seconds": 3.12
+ },
+ "hxxps://www[.]travel[.]co[.]jp:443/dom/okinawa[.]html": {
+  "index": 9,
+  "verdict": "legitimate",
+  "confidence": 90,
+  "reasons": [
+   "旅行情報の正規ドメインを使用しています",
+   "明示的なポート番号が含まれていますが公式のものです"
+  ],
+  "impersonated_brand": "トラベルjp",
+  "batch_seconds": 3.12
+ },
+ "hxxps://www[.]rebates[.]jp/pal-closet?l-id=top_entity_1964": {
+  "index": 10,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "楽天リーベイツの公式ドメインを使用しています",
+   "キャンペーンや提携先ページを示す正しいパラメーターが含まれています"
+  ],
+  "impersonated_brand": "Rakuten Rebates",
+  "batch_seconds": 3.12
+ },
+ "hxxps://www[.]sanin-chuo[.]co[.]jp/articles/-/1122303": {
+  "index": 1,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "山陰中央新報社の公式ドメイン（sanin-chuo.co.jp）を使用しているため",
+   "URLの構造が正規のニュース記事の形式と一致しているため"
+  ],
+  "impersonated_brand": "山陰中央新報",
+  "batch_seconds": 4.34
+ },
+ "hxxps://www[.]bookoff[.]co[.]jp:443/site/informationsecurity[.]html": {
+  "index": 2,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "ブックオフの公式ドメイン（bookoff.co.jp）を使用しているため",
+   "セキュリティに関する正規の情報ページであるため"
+  ],
+  "impersonated_brand": "ブックオフ",
+  "batch_seconds": 4.34
+ },
+ "hxxps://www[.]sekisuihouse[.]co[.]jp/liaison/11/modelhouse[.]html": {
+  "index": 3,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "積水ハウスの公式ドメイン（sekisuihouse.co.jp）を使用しているため",
+   "モデルハウス情報の正規のパスになっているため"
+  ],
+  "impersonated_brand": "積水ハウス",
+  "batch_seconds": 4.34
+ },
+ "hxxps://www[.]excite[.]co[.]jp:443/news/article/SportsHochi_20261214_OHT1T51113/": {
+  "index": 4,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "エキサイトの公式ドメイン（excite.co.jp）を使用しているため",
+   "ニュース記事の正規のURL構造であるため"
+  ],
+  "impersonated_brand": "エキサイト",
+  "batch_seconds": 4.34
+ },
+ "hxxps://www[.]gungho[.]jp/netcafe/": {
+  "index": 5,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "ガンホーの公式ドメイン（gungho.jp）を使用しているため",
+   "サービス案内の正規のページであるため"
+  ],
+  "impersonated_brand": "ガンホー",
+  "batch_seconds": 4.34
+ },
+ "hxxps://www[.]sakura[.]ad[.]jp/corporate/external/": {
+  "index": 6,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "さくらインターネットの公式ドメイン（sakura.ad.jp）を使用しているため",
+   "企業情報の正規のページであるため"
+  ],
+  "impersonated_brand": "さくらインターネット",
+  "batch_seconds": 4.34
+ },
+ "hxxps://www[.]gov-online[.]go[.]jp/article/20110602/entry-8196[.]html": {
+  "index": 7,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "政府広報オンラインの公式ドメイン（gov-online.go.jp）を使用しているため",
+   "日本の政府機関が運営する正規のURLであるため"
+  ],
+  "impersonated_brand": "政府広報オンライン",
+  "batch_seconds": 4.34
+ },
+ "hxxps://www[.]gettyimages[.]co[.]jp/components/global-nav/static/css/Footer[.]340b49c6d4629cbb[.]css": {
+  "index": 8,
+  "verdict": "legitimate",
+  "confidence": 90,
+  "reasons": [
+   "ゲッティイメージズの公式ドメイン（gettyimages.co.jp）を使用しているため",
+   "サイトのスタイルシート（CSS）ファイルを読み込むための正規のパスであるため"
+  ],
+  "impersonated_brand": "ゲッティイメージズ",
+  "batch_seconds": 4.34
+ },
+ "hxxps://www[.]doorkeeper[.]jp/topics/education": {
+  "index": 9,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "ドールキーパーの公式ドメイン（doorkeeper.jp）を使用しているため",
+   "イベント・コミュニティサービスの正規のトピックスページであるため"
+  ],
+  "impersonated_brand": "Doorkeeper",
+  "batch_seconds": 4.34
+ },
+ "hxxps://syukatsu-kaigi[.]jp/articles/category/9": {
+  "index": 10,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "就活会議の公式ドメイン（syukatsu-kaigi.jp）を使用しているため",
+   "就職活動情報の正規の記事カテゴリページであるため"
+  ],
+  "impersonated_brand": "就活会議",
+  "batch_seconds": 4.34
+ },
+ "hxxps://hint-pot[.]jp/sitepolicy/": {
+  "index": 1,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "正規のメディア運営サイトのドメインを使用しています。",
+   "URLの構造やパスが一般的な企業の利用形態と一致しています。"
+  ],
+  "batch_seconds": 2.3
+ },
+ "hxxps://www[.]kyodonews[.]jp/english/": {
+  "index": 2,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "大手通信社の正規ドメインです。",
+   "不審な文字列や偽装の形跡が見当たりません。"
+  ],
+  "batch_seconds": 2.3
+ },
+ "hxxps://airregi[.]jp/jp/case/034/?ref=airregi_top_caseDetail01": {
+  "index": 3,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "提供されているサービスの公式ドメインです。",
+   "正規の紹介ページを示す自然なパス構成になっています。"
+  ],
+  "batch_seconds": 2.3
+ },
+ "hxxps://www[.]jleague[.]jp/j1/match/": {
+  "index": 4,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "日本プロサッカーリーグの公式ドメインです。",
+   "試合情報を示す妥当なURL構造です。"
+  ],
+  "batch_seconds": 2.3
+ },
+ "hxxps://papy[.]co[.]jp/writer_recruit/sc/index/spianovels/award_01_result[.]html": {
+  "index": 5,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "電子書籍関連企業の公式ドメインです。",
+   "特設ページのパスが正しい形式で使用されています。"
+  ],
+  "batch_seconds": 2.3
+ },
+ "hxxps://support[.]nec-lavie[.]jp/products/": {
+  "index": 6,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "大手パソコンメーカーのサポート公式ドメインです。",
+   "サポートページとして適切なURL構造を持っています。"
+  ],
+  "batch_seconds": 2.3
+ },
+ "hxxps://www[.]bandainamcoent[.]co[.]jp/img/common/apple-touch-icon[.]png": {
+  "index": 7,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "有名ゲーム会社の公式ドメインです。",
+   "画像ファイルのパスを示しているため安全です。"
+  ],
+  "batch_seconds": 2.3
+ },
+ "hxxps://webftp[.]heteml[.]jp/": {
+  "index": 8,
+  "verdict": "legitimate",
+  "confidence": 90,
+  "reasons": [
+   "国内の老舗レンタルサーバー事業者の管理画面用ドメインです。",
+   "サービス名が正しくドメインに含まれています。"
+  ],
+  "batch_seconds": 2.3
+ },
+ "hxxps://company[.]jr-central[.]co[.]jp/chuoshinkansen/": {
+  "index": 9,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "鉄道会社の公式企業サイトのドメインです。",
+   "プロジェクトの紹介ページとして正しい構造をしています。"
+  ],
+  "batch_seconds": 2.3
+ },
+ "hxxps://skyticket[.]jp/hotel/": {
+  "index": 10,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "旅行予約サービスの公式ドメインです。",
+   "ホテル予約のカテゴリを示す正規のURLです。"
+  ],
+  "batch_seconds": 2.3
+ },
+ "hxxps://www[.]ana[.]co[.]jp/ja/jp/share/travelint/": {
+  "index": 1,
+  "verdict": "legitimate",
+  "confidence": 100,
+  "reasons": [
+   "ANAの公式ドメインであるana.co.jpを使用しています。"
+  ],
+  "batch_seconds": 3.55
+ },
+ "hxxps://aumo[.]jp/?page=2": {
+  "index": 2,
+  "verdict": "legitimate",
+  "confidence": 100,
+  "reasons": [
+   "おでかけメディア「aumo」の公式ドメインであるaumo.jpを使用しています。"
+  ],
+  "batch_seconds": 3.55
+ },
+ "hxxps://app[.]hnext[.]jp/img/apple-touch-icon[.]png": {
+  "index": 3,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "サービスの公式ドメインであるhnext.jpを使用しており、安全な画像ファイルのパスです。"
+  ],
+  "batch_seconds": 3.55
+ },
+ "hxxps://megalodon[.]jp/pc/page/policy": {
+  "index": 4,
+  "verdict": "legitimate",
+  "confidence": 100,
+  "reasons": [
+   "ウェブアーカイブサービス「ウェブ魚拓」の公式ドメインmegalodon.jpを使用しています。"
+  ],
+  "batch_seconds": 3.55
+ },
+ "hxxps://andpad[.]jp/user_stories/2": {
+  "index": 5,
+  "verdict": "legitimate",
+  "confidence": 100,
+  "reasons": [
+   "建設・建築業界向けサービスの公式ドメインandpad.jpを使用しています。"
+  ],
+  "batch_seconds": 3.55
+ },
+ "hxxps://buy[.]dorasuta[.]jp/pokemon-card": {
+  "index": 6,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "トレカ通販等の公式ドメインdorasuta.jpのサブドメインを使用しています。"
+  ],
+  "batch_seconds": 3.55
+ },
+ "hxxps://www[.]zaikei[.]co[.]jp/news/topics/379/": {
+  "index": 7,
+  "verdict": "legitimate",
+  "confidence": 100,
+  "reasons": [
+   "財経新聞の公式ドメインzaikei.co.jpを使用しています。"
+  ],
+  "batch_seconds": 3.55
+ },
+ "hxxps://point-news[.]jp/sp/article/?article_id=18818&media_id=": {
+  "index": 8,
+  "verdict": "suspicious",
+  "confidence": 70,
+  "reasons": [
+   "一般的なニュースやポイント関連の汎用的なドメイン名であり、運営元が特定しづらいです。"
+  ],
+  "batch_seconds": 3.55
+ },
+ "hxxps://www[.]asahibeer[.]co[.]jp/sustainability/drinking/": {
+  "index": 9,
+  "verdict": "legitimate",
+  "confidence": 100,
+  "reasons": [
+   "アサヒビールの公式ドメインasahibeer.co.jpを使用しています。"
+  ],
+  "batch_seconds": 3.55
+ },
+ "hxxps://www[.]softbank[.]jp/mysoftbank/": {
+  "index": 10,
+  "verdict": "legitimate",
+  "confidence": 100,
+  "reasons": [
+   "ソフトバンクの公式ドメインsoftbank.jpを使用しています。"
+  ],
+  "batch_seconds": 3.55
+ },
+ "hxxps://povo[.]jp/procedure/au/caution/": {
+  "index": 1,
+  "verdict": "legitimate",
+  "confidence": 100,
+  "reasons": [
+   "povoの公式ドメインを使用しています。",
+   "URLの構造が正規の手続き案内ページと一致しています。"
+  ],
+  "impersonated_brand": "povo",
+  "batch_seconds": 2.24
+ },
+ "hxxps://go[.]brainpad[.]co[.]jp/rtoaster/document/function_02": {
+  "index": 2,
+  "verdict": "legitimate",
+  "confidence": 100,
+  "reasons": [
+   "BrainPadの公式ドメインを使用しています。",
+   "企業のサービス紹介に関する正常なURL構造です。"
+  ],
+  "impersonated_brand": "BrainPad",
+  "batch_seconds": 2.24
+ },
+ "hxxps://www[.]ptengine[.]jp/casestudies/tential/": {
+  "index": 3,
+  "verdict": "legitimate",
+  "confidence": 100,
+  "reasons": [
+   "Ptengineの公式ドメインを使用しています。",
+   "導入事例を紹介する正当なURLです。"
+  ],
+  "impersonated_brand": "Ptengine",
+  "batch_seconds": 2.24
+ },
+ "hxxps://kusuriyanohitorigoto[.]jp/streaming/": {
+  "index": 4,
+  "verdict": "legitimate",
+  "confidence": 80,
+  "reasons": [
+   "日本語の一般的なドメインを使用しています。",
+   "不審な文字列や偽装の兆候は見られません。"
+  ],
+  "batch_seconds": 2.24
+ },
+ "hxxps://www[.]orico[.]co[.]jp/creditcard/pointservice/": {
+  "index": 5,
+  "verdict": "legitimate",
+  "confidence": 100,
+  "reasons": [
+   "オリコの公式ドメインを使用しています。",
+   "クレジットカードのポイントサービスに関する正規のページです。"
+  ],
+  "impersonated_brand": "オリコ",
+  "batch_seconds": 2.24
+ },
+ "hxxps://yorozoonews[.]jp/tag/社会": {
+  "index": 6,
+  "verdict": "legitimate",
+  "confidence": 100,
+  "reasons": [
+   "よろず〜ニュースの公式ドメインを使用しています。",
+   "ニュース記事のタグページとして自然な構造です。"
+  ],
+  "impersonated_brand": "よろず〜ニュース",
+  "batch_seconds": 2.24
+ },
+ "hxxps://www[.]odakyu[.]jp:443/news/sqhj7l0000000srd-att/sqhj7l0000000srk[.]pdf": {
+  "index": 7,
+  "verdict": "legitimate",
+  "confidence": 100,
+  "reasons": [
+   "小田急電鉄の公式ドメインを使用しています。",
+   "PDFファイルへの正当なリンク構造です。"
+  ],
+  "impersonated_brand": "小田急電鉄",
+  "batch_seconds": 2.24
+ },
+ "hxxps://hjweb[.]jp/event?date=20261202": {
+  "index": 8,
+  "verdict": "legitimate",
+  "confidence": 100,
+  "reasons": [
+   "ホビージャパンの公式ドメインを使用しています。",
+   "イベント情報を掲載する通常のURLです。"
+  ],
+  "impersonated_brand": "ホビージャパン",
+  "batch_seconds": 2.24
+ },
+ "hxxps://fujinkoron[.]jp/articles/-/24796": {
+  "index": 9,
+  "verdict": "legitimate",
+  "confidence": 100,
+  "reasons": [
+   "婦人公論の公式ドメインを使用しています。",
+   "記事ページを示す正規のURL構造です。"
+  ],
+  "impersonated_brand": "婦人公論",
+  "batch_seconds": 2.24
+ },
+ "hxxps://www[.]linemo[.]jp:443/guide/tips/article001/": {
+  "index": 10,
+  "verdict": "legitimate",
+  "confidence": 100,
+  "reasons": [
+   "LINEMOの公式ドメインを使用しています。",
+   "ガイド記事を掲載する正規のURLです。"
+  ],
+  "impersonated_brand": "LINEMO",
+  "batch_seconds": 2.24
+ },
+ "hxxps://studysapuri[.]jp/info/important/": {
+  "index": 1,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "URLのドメインがスタディサプリの公式サイトのものです。",
+   "不審な文字列や偽装の形跡が見当たらないため。"
+  ],
+  "impersonated_brand": "スタディサプリ",
+  "batch_seconds": 4.17
+ },
+ "hxxps://efight[.]jp/booker_k/": {
+  "index": 2,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "格闘技情報の正規ニュースサイトのドメインです。",
+   "URLの構造に不自然な点はありません。"
+  ],
+  "batch_seconds": 4.17
+ },
+ "hxxps://kid[.]exfamily[.]jp/": {
+  "index": 3,
+  "verdict": "legitimate",
+  "confidence": 90,
+  "reasons": [
+   "公式のファンクラブ等で使用される正規のサブドメインです。"
+  ],
+  "batch_seconds": 4.17
+ },
+ "hxxps://www[.]admatrix[.]jp/dsp/common/css/colorbox[.]css": {
+  "index": 4,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "広告配信サービスの正規ドメインにあるCSSファイルを指しています。"
+  ],
+  "batch_seconds": 4.17
+ },
+ "hxxps://deli-fuzoku[.]jp/hitodumact/": {
+  "index": 5,
+  "verdict": "legitimate",
+  "confidence": 90,
+  "reasons": [
+   "国内のサービス情報サイトのドメインです。"
+  ],
+  "batch_seconds": 4.17
+ },
+ "hxxps://kuruma-ex[.]jp/usedcar/search/result/option_oneowner/option_oneowner": {
+  "index": 6,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "大手中古車情報サイトの正規の検索ページです。"
+  ],
+  "batch_seconds": 4.17
+ },
+ "hxxps://www[.]kanaloco[.]jp/sports/soccer/jleague": {
+  "index": 7,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "神奈川新聞のニュースサイト「カナロコ」の正規URLです。"
+  ],
+  "batch_seconds": 4.17
+ },
+ "hxxps://columbia[.]jp/popsnnid/": {
+  "index": 8,
+  "verdict": "legitimate",
+  "confidence": 90,
+  "reasons": [
+   "レコード会社の日本コロムビアの正規ドメインです。"
+  ],
+  "impersonated_brand": "日本コロムビア",
+  "batch_seconds": 4.17
+ },
+ "hxxps://gumpla[.]jp/mg/25706096": {
+  "index": 9,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "ガンプラ等の投稿コミュニティサイトの正規URLです。"
+  ],
+  "batch_seconds": 4.17
+ },
+ "hxxps://assets[.]trilltrill[.]jp/assets/trill-icons-62e5e4e246f8caed5b536791fcee104b8557b67703dfbcb6426d4c7970381f26[.]ttf?hkqf4s": {
+  "index": 10,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "ライフスタイルメディアの正規のアセット（フォント）ファイルを指しています。"
+  ],
+  "batch_seconds": 4.17
+ },
+ "hxxps://www[.]immersivelabs[.]com/resources/data-sheets": {
+  "index": 1,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "正規のドメイン名を使用している",
+   "URLの構造が一般的な企業の公式ページと一致している"
+  ],
+  "batch_seconds": 2.57
+ },
+ "hxxps://www[.]easemytrip[.]com/railways/howrah-to-asansol-train-tickets/": {
+  "index": 2,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "旅行会社の正規のドメイン名である",
+   "安全なサービス名が含まれている"
+  ],
+  "batch_seconds": 2.57
+ },
+ "hxxps://support[.]strava[.]com/hc/en-us/articles/19685360245005-Best-Efforts-Overview": {
+  "index": 3,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "スポーツアプリの公式サポートドメインである",
+   "サブドメインの使い方が適切である"
+  ],
+  "batch_seconds": 2.57
+ },
+ "hxxps://jitsu[.]com/compare/segment-alternatives": {
+  "index": 4,
+  "verdict": "legitimate",
+  "confidence": 90,
+  "reasons": [
+   "公式のドメイン名である",
+   "不審な文字列が含まれていない"
+  ],
+  "batch_seconds": 2.57
+ },
+ "hxxps://spotify[.]okta[.]com/privacy": {
+  "index": 5,
+  "verdict": "legitimate",
+  "confidence": 90,
+  "reasons": [
+   "公式の認証サービス（Okta）を利用した正規のログイン・プライバシーページである",
+   "ブランド名とドメインの関係が自然である"
+  ],
+  "impersonated_brand": "Spotify",
+  "batch_seconds": 2.57
+ },
+ "hxxps://www[.]hetzner[.]com/dedicated-rootserver/": {
+  "index": 6,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "有名なホスティング会社の公式ドメインである",
+   "URLに異常な文字がない"
+  ],
+  "batch_seconds": 2.57
+ },
+ "hxxps://gaijinent[.]com/job/cyber-security-officer": {
+  "index": 7,
+  "verdict": "legitimate",
+  "confidence": 90,
+  "reasons": [
+   "企業の採用ページとして適切なURLである",
+   "公式のドメインを使用している"
+  ],
+  "batch_seconds": 2.57
+ },
+ "hxxps://archives-ouvertes[.]fr/[.]within[.]website/x/xess/xess[.]css?cachebuster=devel": {
+  "index": 8,
+  "verdict": "suspicious",
+  "confidence": 75,
+  "reasons": [
+   "正規のドメインのあとに別のドメイン名が繋がる変なURLである",
+   "フィッシングや不正なリダイレクトに使われる構造に似ている"
+  ],
+  "batch_seconds": 2.57
+ },
+ "hxxps://www[.]juicyads[.]com/abuse/": {
+  "index": 9,
+  "verdict": "legitimate",
+  "confidence": 90,
+  "reasons": [
+   "広告サービスの公式ページである",
+   "規約やabuse窓口の一般的なURL構造である"
+  ],
+  "batch_seconds": 2.57
+ },
+ "hxxps://www[.]mydw[.]cloud/static/css/main[.]4634d377[.]css": {
+  "index": 10,
+  "verdict": "suspicious",
+  "confidence": 70,
+  "reasons": [
+   "聞き慣れないクラウドサービスのドメインである",
+   "静ファイルへのリンクだが全体像が分かりにくく注意が必要である"
+  ],
+  "batch_seconds": 2.57
+ },
+ "hxxps://nmsu[.]edu/search[.]html": {
+  "index": 1,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "米国の正規の大学ドメイン（.edu）を使用しているため。",
+   "不審な文字列や偽装の形跡が見当たらないため。"
+  ],
+  "batch_seconds": 2.91
+ },
+ "hxxps://www[.]investor[.]gov/node/15056": {
+  "index": 2,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "米国政府機関の公式ドメイン（.gov）を使用しているため。",
+   "信頼できる組織の正式なURL構造であるため。"
+  ],
+  "batch_seconds": 2.91
+ },
+ "hxxps://languagetool[.]org/?source=upload": {
+  "index": 3,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "有名な翻訳・校正ツールの公式ドメインを使用しているため。",
+   "URLに不審な点や偽装の兆候がないため。"
+  ],
+  "batch_seconds": 2.91
+ },
+ "hxxps://hotpic3[.]cc/contact/": {
+  "index": 4,
+  "verdict": "suspicious",
+  "confidence": 75,
+  "reasons": [
+   "信頼性の低い、または聞きなれないトップレベルドメイン（.cc）を使用しているため。",
+   "ドメイン名がブランド名やサービス名と一致せず、フィッシング等に使われやすい形式のため。"
+  ],
+  "batch_seconds": 2.91
+ },
+ "hxxps://www[.]joyclub[.]com/pl/": {
+  "index": 5,
+  "verdict": "legitimate",
+  "confidence": 90,
+  "reasons": [
+   "正規の企業やサービスの公式ドメインとして広く認知されているため。",
+   "URLの構成が自然であり、詐欺サイト特有の偽装が見られないため。"
+  ],
+  "batch_seconds": 2.91
+ },
+ "hxxps://www[.]pt[.]pt/temas/dnspt2018/images/favicon/apple-touch-icon-114x114[.]png": {
+  "index": 6,
+  "verdict": "legitimate",
+  "confidence": 90,
+  "reasons": [
+   "ポルトガルの国別コードトップレベルドメイン（.pt）を利用した公式な組織のサイトの画像ファイルであるため。",
+   "URL構造に不自然な偽装の形跡がないため。"
+  ],
+  "batch_seconds": 2.91
+ },
+ "hxxps://www[.]piano[.]io/product/audience/customer-data-integration": {
+  "index": 7,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "実在する有名企業の公式ドメインを使用しているため。",
+   "パスワードを詐取するような不審なパラメータが含まれていないため。"
+  ],
+  "batch_seconds": 2.91
+ },
+ "hxxps://www[.]volvo[.]com/clientlibs-edge/production/20261126153048/shared/components/content/teaser[.]css": {
+  "index": 8,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "自動車メーカーの公式ドメインを使用した正規のリソースファイル（CSS）へのリンクであるため。",
+   "悪意ある誘導の形跡が見当たらないため。"
+  ],
+  "batch_seconds": 2.91
+ },
+ "hxxps://www[.]bitcoin[.]com/pt/": {
+  "index": 9,
+  "verdict": "legitimate",
+  "confidence": 90,
+  "reasons": [
+   "仮想通貨関連の有名な情報サイトの公式ドメインであるため。",
+   "言語別のパスが正常な構成になっているため。"
+  ],
+  "batch_seconds": 2.91
+ },
+ "hxxps://media[.]bip[.]com/apps/bc/assets/pop/bip-icon-kamera[.]png": {
+  "index": 10,
+  "verdict": "legitimate",
+  "confidence": 85,
+  "reasons": [
+   "企業のCDNやメディア配信用の正規サブドメインとみられるため。",
+   "画像ファイルへのパスであり、直接的な詐取目的のページではないため。"
+  ],
+  "batch_seconds": 2.91
+ },
+ "hxxps://docs[.]controld[.]com/docs/industry-airbnb-hosts": {
+  "index": 1,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "URLのドメイン（controld.com）と公式の構造が一致しています。",
+   "不審な文字列や偽装の形跡は見られません。",
+   "正規のサービス内にあるドキュメントページです。"
+  ],
+  "impersonated_brand": "ControlD",
+  "batch_seconds": 2.72
+ },
+ "hxxps://www[.]refersion[.]com/wp-content/uploads/salient/menu-dynamic[.]css?ver=6851": {
+  "index": 2,
+  "verdict": "legitimate",
+  "confidence": 90,
+  "reasons": [
+   "正規企業のドメイン（refersion.com）が使われています。",
+   "サイト内で使われる静的なCSSファイルのパスであり安全です。"
+  ],
+  "impersonated_brand": "Refersion",
+  "batch_seconds": 2.72
+ },
+ "hxxps://www[.]mollie[.]com/se/": {
+  "index": 3,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "実在する決済サービスの本物のドメイン（mollie.com）です。",
+   "地域別の正しいパスが指定されています。"
+  ],
+  "impersonated_brand": "Mollie",
+  "batch_seconds": 2.72
+ },
+ "hxxps://www[.]bpb[.]de/mediathek/fluter-videos/583295/wie-kann-ein-festival-ohne-eintritt-funktionieren/": {
+  "index": 4,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "公的機関やメディアで使われる信頼性の高いドメイン（bpb.de）です。",
+   "動画コンテンツの正常なURL構造をしています。"
+  ],
+  "impersonated_brand": "bpb",
+  "batch_seconds": 2.72
+ },
+ "hxxps://surfshark[.]com/website/_next/static/media/cf0b9ca3797ca3ed-s[.]p[.]woff2": {
+  "index": 5,
+  "verdict": "legitimate",
+  "confidence": 90,
+  "reasons": [
+   "有名なVPNサービスの公式ドメイン（surfshark.com）です。",
+   "フォントファイルへアクセスするための通常のパスです。"
+  ],
+  "impersonated_brand": "Surfshark",
+  "batch_seconds": 2.72
+ },
+ "hxxps://www[.]tistory[.]com/info/policy": {
+  "index": 6,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "韓国の有名なブログサービスの公式ドメイン（tistory.com）です。",
+   "利用規約を示す正しいページ構造です。"
+  ],
+  "impersonated_brand": "Tistory",
+  "batch_seconds": 2.72
+ },
+ "hxxps://allporncomic[.]com/artists/indiane/": {
+  "index": 7,
+  "verdict": "suspicious",
+  "confidence": 60,
+  "reasons": [
+   "成人向けコンテンツを扱うドメインであり、セキュリティ上のリスクがあります。",
+   "ブランドを装うものではありませんが閲覧に注意が必要です。"
+  ],
+  "impersonated_brand": "none",
+  "batch_seconds": 2.72
+ },
+ "hxxps://techaro[.]lol/products": {
+  "index": 8,
+  "verdict": "suspicious",
+  "confidence": 70,
+  "reasons": [
+   "聞き慣れない拡張子（.lol）を使用しており、個人情報の入力には注意が必要です。",
+   "企業を偽装している可能性があります。"
+  ],
+  "impersonated_brand": "unknown",
+  "batch_seconds": 2.72
+ },
+ "hxxps://www[.]nationstates[.]net/page=dispatches/category=8": {
+  "index": 9,
+  "verdict": "legitimate",
+  "confidence": 90,
+  "reasons": [
+   "長く運営されているオンラインゲーム兼シミュレーションの公式ドメインです。",
+   "ゲーム内の掲示板機能にアクセスする正常なURLです。"
+  ],
+  "impersonated_brand": "NationStates",
+  "batch_seconds": 2.72
+ },
+ "hxxps://www[.]talentlms[.]com:443/solutions/employee-training-software": {
+  "index": 10,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "eラーニングサービスの公式ドメイン（talentlms.com）です。",
+   "通常のポート指定とソリューション紹介ページです。"
+  ],
+  "impersonated_brand": "TalentLMS",
+  "batch_seconds": 2.72
+ },
+ "hxxps://bitly[.]com/pages/trust/": {
+  "index": 1,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "URLは正規の短縮URLサービス「bit.ly」のドメインを使用しています。",
+   "不審な文字列や偽装の形跡は見られません。"
+  ],
+  "impersonated_brand": "Bitly",
+  "batch_seconds": 4.24
+ },
+ "hxxps://www[.]ilsole24ore[.]com/static/favicon[.]ico": {
+  "index": 2,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "URLはイタリアの有名な経済紙「Il Sole 24 Ore」の公式ドメインです。",
+   "ファビコンのパスであり、安全なURLです。"
+  ],
+  "impersonated_brand": "Il Sole 24 Ore",
+  "batch_seconds": 4.24
+ },
+ "hxxps://dstillery[.]com/success-stories/tombras/": {
+  "index": 3,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "AIとマーケティングの企業「Dstillery」の公式ドメインを使用しています。",
+   "通常の企業サイトのブログや事例紹介のページです。"
+  ],
+  "impersonated_brand": "Dstillery",
+  "batch_seconds": 4.24
+ },
+ "hxxps://sefan[.]ru/zadolbali/?lan=ru&amp;style=2": {
+  "index": 4,
+  "verdict": "suspicious",
+  "confidence": 70,
+  "reasons": [
+   "ドメイン「sefan.ru」はロシアの国別コードTLDを使用しており、身元がはっきりしません。",
+   "不審なパラメータが含まれており、注意が必要です。"
+  ],
+  "impersonated_brand": "不明",
+  "batch_seconds": 4.24
+ },
+ "hxxps://www[.]stanley1913[.]com/products/the-all-day-slim-bottle-34-oz?variant=44559901589631": {
+  "index": 5,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "人気ボトルブランド「スタンレー」の公式オンラインショップのURLです。",
+   "正しいブランドのドメインを使用しており安全です。"
+  ],
+  "impersonated_brand": "Stanley",
+  "batch_seconds": 4.24
+ },
+ "hxxps://juga-bet[.]com/services/slots/game/kendoo-cash-volcano-xxl": {
+  "index": 6,
+  "verdict": "suspicious",
+  "confidence": 80,
+  "reasons": [
+   "オンラインカジノやスロットに関連する怪しいサービス名のドメインです。",
+   "個人情報を入力させられる詐欺サイトの可能性があります。"
+  ],
+  "impersonated_brand": "不明",
+  "batch_seconds": 4.24
+ },
+ "hxxps://browser-update[.]org/static/drecksie6[.]css": {
+  "index": 7,
+  "verdict": "legitimate",
+  "confidence": 90,
+  "reasons": [
+   "ブラウザのアップデートを促す有名なプロジェクトのドメインです。",
+   "スタイルシート（CSS）へのリンクであり、悪質なものではありません。"
+  ],
+  "impersonated_brand": "Browser-Update",
+  "batch_seconds": 4.24
+ },
+ "hxxps://seeding-alliance[.]de/blog/": {
+  "index": 8,
+  "verdict": "legitimate",
+  "confidence": 90,
+  "reasons": [
+   "ドイツのマーケティング関連企業「seeding-alliance」の公式ドメインです。",
+   "通常のブログ記事のURLです。"
+  ],
+  "impersonated_brand": "seeding-alliance",
+  "batch_seconds": 4.24
+ },
+ "hxxps://metacoregames[.]com/favicon[.]png": {
+  "index": 9,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "ゲーム開発会社「Metacore」の公式ドメインです。",
+   "画像のアイコンファイルを示しており問題ありません。"
+  ],
+  "impersonated_brand": "Metacore",
+  "batch_seconds": 4.24
+ },
+ "hxxps://www[.]qnap[.]com/en-us/app-center": {
+  "index": 10,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "ネットワーク機器で有名な「QNAP」の公式アプリセンターのURLです。",
+   "正規のメーカーサイトであり安全です。"
+  ],
+  "impersonated_brand": "QNAP",
+  "batch_seconds": 4.24
+ },
+ "hxxps://www[.]americanexpress[.]com/us/customer-service/?inav=en_us_menu_help": {
+  "index": 1,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "アメリカン・エキスプレスの公式ドメインが使われています。",
+   "URLの構造が正規のカスタマーサービスページと一致しています。"
+  ],
+  "impersonated_brand": "American Express",
+  "batch_seconds": 2.47
+ },
+ "hxxps://legal[.]skyeng[.]ru/upload/document-version-pdf/eRy-_sJz/_AyguvNa/KywmoFDR/h5P1cMQo/original/4039[.]pdf": {
+  "index": 2,
+  "verdict": "suspicious",
+  "confidence": 70,
+  "reasons": [
+   "ロシアのドメイン（.ru）が使われていますが、大手企業や教育機関の公式サイトではありません。",
+   "PDFファイルをアップロードする複雑なパスが含まれており、フィッシングやマルウェア配布に悪用されやすい形をしています。"
+  ],
+  "impersonated_brand": "Unknown",
+  "batch_seconds": 2.47
+ },
+ "hxxps://www[.]romarg[.]com/el": {
+  "index": 3,
+  "verdict": "legitimate",
+  "confidence": 90,
+  "reasons": [
+   "ホスティング会社・ドメイン登録業者であるRomargの公式ドメインです。"
+  ],
+  "impersonated_brand": "Romarg",
+  "batch_seconds": 2.47
+ },
+ "hxxps://rule34[.]us/index[.]php?r=posts/index": {
+  "index": 4,
+  "verdict": "legitimate",
+  "confidence": 80,
+  "reasons": [
+   "広く知られている特定のコミュニティサイトのURL構造と一致しています。"
+  ],
+  "impersonated_brand": "Rule34",
+  "batch_seconds": 2.47
+ },
+ "hxxps://www[.]cmu[.]edu/about/rankings-and-awards": {
+  "index": 5,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "カーネギーメロン大学の公式ドメイン（cmu.edu）が使われています。"
+  ],
+  "impersonated_brand": "Carnegie Mellon University",
+  "batch_seconds": 2.47
+ },
+ "hxxps://www[.]colorado[.]edu/admissions/process/first-year": {
+  "index": 6,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "コロラド大学ボルダー校の公式ドメイン（colorado.edu）が使われています。"
+  ],
+  "impersonated_brand": "University of Colorado",
+  "batch_seconds": 2.47
+ },
+ "hxxps://www[.]abnamro[.]nl/nl/prive/internet-en-mobiel/internet-bankieren/inloggen/security-key/index[.]html?pos=nav_topnav_im_ib_securitykey": {
+  "index": 7,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "オランダの主要銀行であるABNアムロ銀行の公式ドメインが使われています。"
+  ],
+  "impersonated_brand": "ABN AMRO",
+  "batch_seconds": 2.47
+ },
+ "hxxps://www[.]nutaku[.]net/": {
+  "index": 8,
+  "verdict": "legitimate",
+  "confidence": 85,
+  "reasons": [
+   "オンラインゲームプラットフォームの公式ドメインです。"
+  ],
+  "impersonated_brand": "Nutaku",
+  "batch_seconds": 2.47
+ },
+ "hxxps://rcsb[.]org/search/chemical-similarity": {
+  "index": 9,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "タンパク質などの構造データバンクであるRCSB PDBの公式ドメインです。"
+  ],
+  "impersonated_brand": "RCSB PDB",
+  "batch_seconds": 2.47
+ },
+ "hxxps://www[.]thesun[.]co[.]uk/": {
+  "index": 10,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "イギリスの主要なニュースメディア「ザ・サン」の公式ドメインです。"
+  ],
+  "impersonated_brand": "The Sun",
+  "batch_seconds": 2.47
+ },
+ "hxxps://www[.]flashscore[.]gr/football/turkey/": {
+  "index": 1,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "正規のスポーツ速報サイトのドメインが使われています。",
+   "不審な文字列や偽装の痕跡が見当たりません。"
+  ],
+  "batch_seconds": 4.73
+ },
+ "hxxps://skift[.]com/insights/": {
+  "index": 2,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "旅行業界ニュースの正規のニュースサイトのドメインです。",
+   "URLの構造やドメインが一致しています。"
+  ],
+  "batch_seconds": 4.73
+ },
+ "hxxps://www[.]qt[.]io/hubfs/hub_generated/module_assets/1/84190938022/1796820776002/module_Columns[.]min[.]css": {
+  "index": 3,
+  "verdict": "legitimate",
+  "confidence": 90,
+  "reasons": [
+   "開発プラットフォーム企業の公式ドメイン内の静的ファイルパスです。",
+   "外部サービスを装う不審な点はありません。"
+  ],
+  "batch_seconds": 4.73
+ },
+ "hxxps://www[.]theiet[.]org/membership/professionalism-and-ethics/": {
+  "index": 4,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "イギリスの歴史ある技術学会の正規ドメインです。",
+   "組織名とドメインが一致しています。"
+  ],
+  "batch_seconds": 4.73
+ },
+ "hxxps://mountain[.]com/about/press-announcements/": {
+  "index": 5,
+  "verdict": "legitimate",
+  "confidence": 90,
+  "reasons": [
+   "公式の企業サイトのプレスリリース用ページです。",
+   "フィッシング詐欺を疑う要素はありません。"
+  ],
+  "batch_seconds": 4.73
+ },
+ "hxxps://lmco[.]com/cgi-bin/ext_redir[.]pl": {
+  "index": 6,
+  "verdict": "suspicious",
+  "confidence": 60,
+  "reasons": [
+   "URLにリダイレクト用のスクリプトが含まれています。",
+   "別のサイトに誘導される危険性があるため注意が必要です。"
+  ],
+  "batch_seconds": 4.73
+ },
+ "hxxps://www[.]omni-dex[.]io/service-list": {
+  "index": 7,
+  "verdict": "legitimate",
+  "confidence": 85,
+  "reasons": [
+   "分散型取引所関連のサービス用ドメインとみられます。",
+   "ドメイン自体に不自然な偽装は見られません。"
+  ],
+  "batch_seconds": 4.73
+ },
+ "hxxps://www[.]lansweeper[.]com/solutions/use-cases/network-inventory-management/": {
+  "index": 8,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "IT資産管理ツールの公式な正規サイトです。",
+   "安全なドメインとパスの構造をしています。"
+  ],
+  "batch_seconds": 4.73
+ },
+ "hxxps://weebcentral[.]com/favicon[.]ico": {
+  "index": 9,
+  "verdict": "legitimate",
+  "confidence": 90,
+  "reasons": [
+   "ウェブサイトのアイコン画像ファイルを直接指しているURLです。",
+   "フィッシングサイトの特徴はありません。"
+  ],
+  "batch_seconds": 4.73
+ },
+ "hxxps://yadro[.]ru/corp/main[.]html": {
+  "index": 10,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "ロシアのテクノロジー企業の公式ドメインです。",
+   "ブランド名とドメインが一致しています。"
+  ],
+  "batch_seconds": 4.73
+ },
+ "hxxps://www[.]ametsoc[.]org/AMS/meetings-events/upcoming-meetings/": {
+  "index": 1,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "URLのドメインがアメリカ気象学会の公式組織名と一致しています。",
+   "学術会議やイベントに関する正当な情報ページです。"
+  ],
+  "batch_seconds": 3.8
+ },
+ "hxxps://rees46[.]ru/industries/pets/": {
+  "index": 2,
+  "verdict": "legitimate",
+  "confidence": 90,
+  "reasons": [
+   "ロシアの正規のマーケティングや小売向けサービス企業のドメインです。",
+   "不審なブランド偽装や個人情報を盗むような特徴は見られません。"
+  ],
+  "batch_seconds": 3.8
+ },
+ "hxxps://www[.]maturetube[.]com/ja/category/caught-jerking-off": {
+  "index": 3,
+  "verdict": "legitimate",
+  "confidence": 85,
+  "reasons": [
+   "一般的なエンターテインメント関連の動画共有サイトのURL構造です。",
+   "特定の金融機関やサービスを装ったフィッシングの兆候はありません。"
+  ],
+  "batch_seconds": 3.8
+ },
+ "hxxps://base44[.]com/ai-website-builder": {
+  "index": 4,
+  "verdict": "legitimate",
+  "confidence": 90,
+  "reasons": [
+   "AIを活用したウェブサイトビルダーを提供する企業の正規のドメインです。",
+   "怪しい偽装サイトを示すような文字列は含まれていません。"
+  ],
+  "batch_seconds": 3.8
+ },
+ "hxxps://tradingeconomics[.]com/spain/gdp": {
+  "index": 5,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "世界中の経済指標を提供する有名な統計・経済情報サイトです。",
+   "URLと提供されているコンテンツの内容に矛盾はありません。"
+  ],
+  "batch_seconds": 3.8
+ },
+ "hxxps://readwrite[.]com/gambling/guides/poker-strategy/": {
+  "index": 6,
+  "verdict": "legitimate",
+  "confidence": 90,
+  "reasons": [
+   "テクノロジーやデジタル社会に関する著名なニュースメディアのURLです。",
+   "特定の企業を騙ってパスワード等を盗むページではありません。"
+  ],
+  "batch_seconds": 3.8
+ },
+ "hxxps://www[.]politika[.]rs/scc/clanak/776261/dunhuang-u-provinciji-gansu-pametno-upravljanje-turistickim-tokovima-tokom-letnje-sezone": {
+  "index": 7,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "セルビアの歴史ある大手日刊新聞の公式ウェブサイトです。",
+   "ニュース記事の公開アドレスであり、安全なサイトと判断できます。"
+  ],
+  "batch_seconds": 3.8
+ },
+ "hxxps://www[.]pocket-lint[.]com/how-i-watch-over-300-live-tv-channels-on-my-google-tv/": {
+  "index": 8,
+  "verdict": "legitimate",
+  "confidence": 90,
+  "reasons": [
+   "ガジェットやテクノロジー製品をレビューする有名な情報サイトです。",
+   "記事やハウツーを紹介する通常のURLです。"
+  ],
+  "batch_seconds": 3.8
+ },
+ "hxxps://www[.]easybell[.]de/_assets/e809f40fc7cdd705d4ba2ef1866bb130/Css/FeaturedLogos/slick-theme[.]css?1796807665": {
+  "index": 9,
+  "verdict": "legitimate",
+  "confidence": 90,
+  "reasons": [
+   "ドイツの通信・回線事業者の公式サーバー内にあるCSSファイルです。",
+   "デザイン用のスタイルシートであり、フィッシング詐欺のページではありません。"
+  ],
+  "batch_seconds": 3.8
+ },
+ "hxxps://www[.]addevent[.]com/llms[.]txt": {
+  "index": 10,
+  "verdict": "legitimate",
+  "confidence": 90,
+  "reasons": [
+   "イベント追加ツールを提供する正規のサービスプラットフォームです。",
+   "AI向けの情報ファイル（llms.txt）を配置した正当なアドレスです。"
+  ],
+  "batch_seconds": 3.8
+ },
+ "hxxps://www[.]cpanel[.]net/extensions/": {
+  "index": 1,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "URLのドメインがcpanel.netであり、公式のcPanel公式サイトと一致しています。",
+   "パスに含まれる拡張機能の紹介ページであり、不審な点はありません。"
+  ],
+  "batch_seconds": 3.18
+ },
+ "hxxps://corporatefinanceinstitute[.]com/cfi-for-teams/pricing-plans/": {
+  "index": 2,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "URLのドメインがcorporatefinanceinstitute.comであり、正規の金融教育プラットフォームのものです。",
+   "企業の料金プランを案内する通常のページ構造をしています。"
+  ],
+  "batch_seconds": 3.18
+ },
+ "hxxps://xxxbfvideo[.]net/monster-cock/": {
+  "index": 3,
+  "verdict": "suspicious",
+  "confidence": 60,
+  "reasons": [
+   "ドメイン名が不審な成人向けサイトのものであり、予期せぬ誘導に注意が必要です。",
+   "URLのパスに含まれる表現が過激であり、悪質な広告や詐欺サイトへ繋がるリスクがあります。"
+  ],
+  "batch_seconds": 3.18
+ },
+ "hxxps://xorgasmo[.]com/esposa-infiel-habla-con-su-marido-mientras-un-negro-se-la-coge/": {
+  "index": 4,
+  "verdict": "suspicious",
+  "confidence": 60,
+  "reasons": [
+   "未知の成人向け動画サイトのドメインであり、セキュリティ上のリスクが懸念されます。",
+   "クリック詐欺やウイルスのダウンロードを促すページに飛ばされる可能性があります。"
+  ],
+  "batch_seconds": 3.18
+ },
+ "hxxps://mobilefuse[.]com/nextjs-build/_next/static/css/fc498f34a2a23e65[.]css": {
+  "index": 5,
+  "verdict": "legitimate",
+  "confidence": 90,
+  "reasons": [
+   "URLのドメインはモバイル広告会社の公式なものです。",
+   "サイトのスタイルシートファイルを読み込むための通常のパス構造です。"
+  ],
+  "batch_seconds": 3.18
+ },
+ "hxxps://www[.]bfmtv[.]com:443/police-justice/faits-divers/": {
+  "index": 6,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "フランスの著名なニュースメディア「BFMTV」の公式ドメインを使用しています。",
+   "警察や司法に関するニュース記事の正規のURL構造です。"
+  ],
+  "batch_seconds": 3.18
+ },
+ "hxxps://www[.]dream-singles[.]com/google": {
+  "index": 7,
+  "verdict": "suspicious",
+  "confidence": 70,
+  "reasons": [
+   "マッチングサイトのドメインを使用していますが、末尾に「google」という不自然なパスがついています。",
+   "Googleを装った偽のログイン画面に誘導されるフィッシングの可能性があります。"
+  ],
+  "impersonated_brand": "Google",
+  "batch_seconds": 3.18
+ },
+ "hxxps://komonews[.]com/_next/static/css/5ec801c9bf44bb4e[.]css": {
+  "index": 8,
+  "verdict": "legitimate",
+  "confidence": 90,
+  "reasons": [
+   "アメリカのニュースメディア「KOMO News」の公式ドメインです。",
+   "ウェブサイトの表示に必要なデザインファイルを読み込むための正当なパスです。"
+  ],
+  "batch_seconds": 3.18
+ },
+ "hxxps://www[.]everpuredata[.]com/fr/": {
+  "index": 9,
+  "verdict": "legitimate",
+  "confidence": 85,
+  "reasons": [
+   "企業のデータ管理や関連サービスを提供する正規のドメインのようです。",
+   "フランス語のページを表示する通常のURL構造となっています。"
+  ],
+  "batch_seconds": 3.18
+ },
+ "hxxps://www[.]unibas[.]ch/de/Studium/Im-Studium/Mobilitaet/Mobilitaet-Schweiz/Belegen-FHNW-Studierende[.]html": {
+  "index": 10,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "バーゼル大学（スイス）の公式ドメイン（unibas.ch）を使用しています。",
+   "大学の学生向けモビリティプログラムに関する公式の案内ページです。"
+  ],
+  "batch_seconds": 3.18
+ },
+ "hxxps://xn--mgbkt9eckr[.]net/members/thecrazyboy[.]351237/": {
+  "index": 1,
+  "verdict": "legitimate",
+  "confidence": 80,
+  "reasons": [
+   "URLの構造が一般的なフォーラムサイトのものであり、不審な点はありません。"
+  ],
+  "batch_seconds": 1.95
+ },
+ "hxxps://2k[.]com/games/bioshock/news/the-game-awards-reveals/": {
+  "index": 2,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "ゲーム会社の公式ドメインである2k.comを使用しており、信頼性が高いです。"
+  ],
+  "batch_seconds": 1.95
+ },
+ "hxxps://cantamen[.]de/_astro/datenschutz-bewerbungen[.]B7y06or3[.]css": {
+  "index": 3,
+  "verdict": "legitimate",
+  "confidence": 90,
+  "reasons": [
+   "通常のウェブサイトのスタイルシートファイルを指しているため、問題ありません。"
+  ],
+  "batch_seconds": 1.95
+ },
+ "hxxps://www[.]tvguia[.]es/television/tv-serie-cine/6/1/12/14/22/50/82": {
+  "index": 4,
+  "verdict": "legitimate",
+  "confidence": 85,
+  "reasons": [
+   "スペインのテレビ番組ガイドサイトの正規のURL構造をしています。"
+  ],
+  "batch_seconds": 1.95
+ },
+ "hxxps://www[.]vijesti[.]me/bbc/840992/sta-je-stanje-toka-i-zasto-moze-da-bude-kljucno-za-srecu": {
+  "index": 5,
+  "verdict": "legitimate",
+  "confidence": 90,
+  "reasons": [
+   "モンテネグロの主要メディアであるvijesti.meの正規の記事ページです。"
+  ],
+  "batch_seconds": 1.95
+ },
+ "hxxps://www[.]telefonica[.]com/es/sala-comunicacion/prensa/telefonica-integra-la-accion-climatica-en-todas-las-areas-de-negocio-para-acelerar-su-camino-hacia-las-cero-emisiones-netas-en-2040/": {
+  "index": 6,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "通信大手企業の公式ドメインであり、プレスリリースを正しく配信しています。"
+  ],
+  "impersonated_brand": "Telefonica",
+  "batch_seconds": 1.95
+ },
+ "hxxps://www[.]aws[.]eu/fr/": {
+  "index": 7,
+  "verdict": "legitimate",
+  "confidence": 90,
+  "reasons": [
+   "アマゾンウェブサービスの公式ドメイン名と一致しています。"
+  ],
+  "impersonated_brand": "AWS",
+  "batch_seconds": 1.95
+ },
+ "hxxps://myspringfield[.]com/on/demandware[.]static/Sites-SPF-Site/-/es_ES/v1797220997194/icons/tndm-sprite[.]css": {
+  "index": 8,
+  "verdict": "legitimate",
+  "confidence": 90,
+  "reasons": [
+   "アパレルブランドの公式通販サイトの静的ファイルパスです。"
+  ],
+  "batch_seconds": 1.95
+ },
+ "hxxps://www[.]friv[.]com/z/assets/fonts/frivFont[.]woff": {
+  "index": 9,
+  "verdict": "legitimate",
+  "confidence": 90,
+  "reasons": [
+   "有名なゲームサイトの公式ドメインであり、フォントファイルを読み込んでいます。"
+  ],
+  "batch_seconds": 1.95
+ },
+ "hxxps://sports[.]caliente[.]mx/es_MX/Basquetbol": {
+  "index": 10,
+  "verdict": "legitimate",
+  "confidence": 90,
+  "reasons": [
+   "メキシコの正規のスポーツ賭け・エンターテインメントサイトです。"
+  ],
+  "batch_seconds": 1.95
+ },
+ "hxxps://www[.]homegate[.]ch/rent/house/canton-bern/matching-list": {
+  "index": 1,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "URLはスイスの不動産サイトの公式ドメインであるため。"
+  ],
+  "batch_seconds": 5.17
+ },
+ "hxxps://www[.]ecomdata[.]de/managed-shopware-hosting": {
+  "index": 2,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "ドイツのホスティングサービスの正当なURL構造であるため。"
+  ],
+  "batch_seconds": 5.17
+ },
+ "hxxps://www[.]keralalotterytoday[.]com/2024/08/kerala-lottery-3-number-guessing-tips[.]html": {
+  "index": 3,
+  "verdict": "suspicious",
+  "confidence": 60,
+  "reasons": [
+   "宝くじの予想や情報を提供するブログであり、過度な個人情報の入力を求める可能性があるため。"
+  ],
+  "batch_seconds": 5.17
+ },
+ "hxxps://www[.]barnesandnoble[.]com/collections/books/50off": {
+  "index": 4,
+  "verdict": "legitimate",
+  "confidence": 100,
+  "reasons": [
+   "アメリカの大手書店バーンズ・アンド・ノーブルの公式ドメインであるため。"
+  ],
+  "batch_seconds": 5.17
+ },
+ "hxxps://huggingface[.]co/models": {
+  "index": 5,
+  "verdict": "legitimate",
+  "confidence": 100,
+  "reasons": [
+   "AIモデルの共有プラットフォームとして広く知られる公式ドメインであるため。"
+  ],
+  "batch_seconds": 5.17
+ },
+ "hxxps://www[.]yesky[.]com/topics/": {
+  "index": 6,
+  "verdict": "legitimate",
+  "confidence": 90,
+  "reasons": [
+   "中国の有名なIT・テクノロジー系メディアの公式ドメインであるため。"
+  ],
+  "batch_seconds": 5.17
+ },
+ "hxxps://cdn-www[.]dataroid[.]com/wp-content/plugins/country-phone-field-contact-form-7/assets/css/countrySelect[.]min[.]css?ver=7[.]2": {
+  "index": 7,
+  "verdict": "legitimate",
+  "confidence": 90,
+  "reasons": [
+   "正規のウェブサイトが使用する静的ファイル用のCDNドメインであるため。"
+  ],
+  "batch_seconds": 5.17
+ },
+ "hxxps://tunein[.]com/podcasters/": {
+  "index": 8,
+  "verdict": "legitimate",
+  "confidence": 100,
+  "reasons": [
+   "世界的なラジオ・ポッドキャスト配信サービスの公式ドメインであるため。"
+  ],
+  "batch_seconds": 5.17
+ },
+ "hxxps://cdn-o[.]suno[.]com/splash-page/logo-cloud/Forbes_logo[.]svg": {
+  "index": 9,
+  "verdict": "legitimate",
+  "confidence": 90,
+  "reasons": [
+   "画像などの静的コンテンツを配信するための正規のCDNドメインであるため。"
+  ],
+  "batch_seconds": 5.17
+ },
+ "hxxps://dearrow[.]ajay[.]app": {
+  "index": 10,
+  "verdict": "legitimate",
+  "confidence": 95,
+  "reasons": [
+   "YouTubeの動画タイトル改善ツールなどのオープンソースプロジェクトの公式サブドメインであるため。"
+  ],
+  "batch_seconds": 5.17
  }
 }

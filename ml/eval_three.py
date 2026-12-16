@@ -4,7 +4,8 @@
   フィッシング … 海外100（PhishTank に 2026-12-15〜16 に報告された新しいもの）・日本100（JPCERT/CC 2026年9月）
   正規サイト   … 日本100（.jp）・海外100
   ※ 以前の評価データ（dataset.csv / dataset-jp.csv）と同じドメインは使っていない。1ドメイン1件。
-Gemini の答え: results/gemini-proxy-cache.json（ml/ask_gemini.py で、本番と同じ中継サーバー経由で取得）
+Gemini の答え: results/gemini-batch-cache.json（ml/ask_gemini_batch.py で10件ずつまとめて取得）
+  1件ずつ聞いた結果（results/gemini-proxy-cache.json）と重なるURLで、判定の一致率も出す。
 
 自作AIは、評価データと同じホスト・ドメインのURLを除いて学習し直したもの（ml/cascade_eval.py の train_fair）。
 二段構えは、スマホ用ページと同じ「自作AIの危険度が 10〜89% のときだけ Gemini に聞く」。
@@ -22,7 +23,8 @@ from model import predict  # noqa: E402
 
 ROOT = ce.ROOT
 DATA = ROOT / "data" / "dataset-2026-12-16.csv"
-CACHE = ROOT / "results" / "gemini-proxy-cache.json"
+CACHE = ROOT / "results" / "gemini-batch-cache.json"        # 10件ずつまとめて聞いた結果（全400件）
+SINGLE = ROOT / "results" / "gemini-proxy-cache.json"       # 1件ずつ聞いた結果（一部）。一致率の確認に使う
 LO, HI = 0.10, 0.90
 SWEEP = [(0.4, 0.6), (0.3, 0.7), (0.2, 0.8), (0.1, 0.9), (0.05, 0.95), (0.02, 0.98)]
 ce.TEST_DAY = "2026-12-15T04"  # これより前に報告された PhishTank のURLだけを学習に使う
@@ -52,7 +54,7 @@ def main():
         if g is None or "verdict" not in g:
             continue
         rows.append({"url": ce.refang(r["url"]), "y": int(r["label"] == "phishing"), "region": r["region"],
-                     "gemini": int(g["verdict"] in ("phishing", "suspicious")), "sec": g.get("seconds")})
+                     "gemini": int(g["verdict"] in ("phishing", "suspicious")), "sec": None, "raw": r["url"]})
     print(f"評価データ: {len(rows)} 件（Gemini の答えがあるもの）")
     model = ce.train_fair(rows)
     urls = [r["url"] for r in rows]
@@ -62,7 +64,11 @@ def main():
     y = [r["y"] for r in rows]
     region = [r["region"] for r in rows]
     gem = np.array([r["gemini"] for r in rows])
-    secs = [r["sec"] for r in rows if r["sec"]]
+    single = json.loads(SINGLE.read_text(encoding="utf-8")) if SINGLE.exists() else {}
+    both = [(r["gemini"], int(single[r["raw"]]["verdict"] in ("phishing", "suspicious"))) for r in rows if r["raw"] in single]
+    agree = round(100 * np.mean([a == b for a, b in both]), 1) if both else None
+    print(f"1件ずつ聞いた結果との一致率: {agree}%（{len(both)} 件）")
+    secs = [v["seconds"] for v in single.values() if "seconds" in v]  # 1件あたりの時間は、1件ずつ聞いたときの実測
     gem_sec = float(np.mean(secs))
     regions = ["日本", "海外"]
 
@@ -76,7 +82,8 @@ def main():
     }
     result = {"date": time.strftime("%Y-%m-%d"), "n": len(rows), "band": [LO, HI],
               "own_ms_per_url": round(own_ms, 3), "gemini_sec_per_url": round(gem_sec, 2),
-              "gemini_sec_median": round(float(np.median(secs)), 2), "methods": {}, "sweep": []}
+              "gemini_sec_median": round(float(np.median(secs)), 2), "agreement_single_vs_batch": agree,
+              "n_agreement": len(both), "methods": {}, "sweep": []}
     for name, m in methods.items():
         avg_sec = own_ms / 1000 + m["share"] / 100 * gem_sec if name != "Geminiだけ" else gem_sec
         result["methods"][name] = {"gemini_share": m["share"], "avg_sec_per_url": round(avg_sec, 3),
