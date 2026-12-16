@@ -24,15 +24,15 @@ for i, (key, label, color) in enumerate(methods):
     ax.bar(xs, vals, w * 0.92, color=color, label=label, zorder=2)
     ax.errorbar(xs, vals, yerr=[lo, hi], fmt="none", ecolor="black", capsize=4, lw=1.2, zorder=3)
     for x, v, h in zip(xs, vals, hi):
-        ax.text(x, v + h + 0.25, f"{v:.1f}", ha="center", va="bottom", fontsize=11)
-ax.set_xticks(range(len(metrics)), [m[1] for m in metrics], fontsize=14)
-ax.set_ylim(85, 101.5)
-ax.set_ylabel("%", fontsize=14)
-ax.tick_params(axis="y", labelsize=12)
+        ax.text(x, v + h + 0.2, f"{v:.1f}", ha="center", va="bottom", fontsize=17)
+ax.set_xticks(range(len(metrics)), [m[1] for m in metrics], fontsize=21)
+ax.set_ylim(85, 101.8)
+ax.set_ylabel("%", fontsize=20)
+ax.tick_params(axis="y", labelsize=18)
 ax.grid(axis="y", color="#dddddd", zorder=0)
 for s in ("top", "right"):
     ax.spines[s].set_visible(False)
-ax.legend(loc="upper center", bbox_to_anchor=(0.5, 1.13), ncol=3, frameon=False, fontsize=13)
+ax.legend(loc="upper center", bbox_to_anchor=(0.5, 1.16), ncol=3, frameon=False, fontsize=20, handlelength=1.2, columnspacing=1.2)
 fig.tight_layout()
 out = ROOT / "docs" / "images" / "three.png"
 fig.savefig(out)
