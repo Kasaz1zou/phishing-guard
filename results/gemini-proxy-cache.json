@@ -211,5 +211,112 @@
   ],
   "impersonated_brand": "Aramex",
   "seconds": 3.46
+ },
+ "hxxps://www[.]rentalcars[.]com/": {
+  "verdict": "legitimate",
+  "confidence": 90,
+  "reasons": [
+   "URLのドメインが「rentalcars.com」であり、有名なレンタカー予約サービスの正式なドメインと一致しています。",
+   "怪しい文字列や不審なサブドメインが含まれておらず、URLの構造が自然です。"
+  ],
+  "impersonated_brand": "Rentalcars.com",
+  "seconds": 2.98
+ },
+ "hxxp://allegrolokalnie[.]aimwj4sw5[.]sbs/t2e29hv3i6": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "URLのドメインが正規のサービスの名前とまったく関係のない文字列になっています",
+   "怪しい無料のドメインサービスが使われています",
+   "ポーランドの有名なサービスであるallegrolokalnieを騙っている可能性が高いです"
+  ],
+  "impersonated_brand": "Allegro Lokalnie",
+  "seconds": 3.54
+ },
+ "hxxps://dpd[.]adrea[.]us[.]cc/it/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "URLのドメイン部分が正規の宅配業者や企業の名前と全く関係のない文字列になっています。",
+   "無料で作れるサブドメインが使われており、公式のサイトではありません。",
+   "怪しいアドレスへ誘導して個人情報を盗み取ろうとする典型的な手口です。"
+  ],
+  "impersonated_brand": "DPD",
+  "seconds": 0.94
+ },
+ "hxxps://www[.]regularize-agora[.]casa/login/index[.]html": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "正規の企業のドメインとは似ても似つかない不審な文字列が使われています。",
+   "「.casa」というマイナーなトップレベルドメインが悪用されている可能性が高いです。",
+   "ログイン画面への誘導を装いつつ、実際には無関係な外部サイトの構造になっています。"
+  ],
+  "impersonated_brand": "Unknown",
+  "seconds": 1.03
+ },
+ "hxxps://espace-fr04[.]com//5tynbei": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "reasons": [
+   "正規の企業のドメイン名とは全く関係のない不審な文字列が使われています。",
+   "URLの構造がよくある詐欺サイトの特徴に一致しています。"
+  ],
+  "impersonated_brand": "Unknown",
+  "seconds": 2.95
+ },
+ "hxxps://blusolicitudece[.]z20[.]web[.]core[.]windows[.]net/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "URLのドメインが正規サービスの公式ドメインとは全く異なります。",
+   "無料のクラウドストレージやホスティングサービスが悪用されています。",
+   "有名企業をかたって個人情報を入力させる典型的な手口です。"
+  ],
+  "impersonated_brand": "不明",
+  "seconds": 1.34
+ },
+ "hxxps://allegro[.]smar9392012091[.]skin": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "有名なブランド名が含まれていますが、公式のドメインとまったく関係のない怪しい文字列のURLです。",
+   "「.skin」という見慣れないドメインが使われており、詐欺サイトでよく見られる特徴です。",
+   "URLの構造が複雑で、正規の企業が運営しているようには見えません。"
+  ],
+  "impersonated_brand": "Allegro",
+  "seconds": 2.76
+ },
+ "hxxps://ff[.]garena[.]skin": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "有名なゲーム「Free Fire」の公式ドメインはgarena.comですが、このURLは全く関係のない「garena.skin」を使っています。",
+   "無料スキンを配るなどと言ってユーザーを油断させ、アカウント情報を盗み取る手口によく使われるアドレスです。",
+   "公式サイトではないため、入力したパスワードや個人情報が盗まれる危険性が非常に高いです。"
+  ],
+  "impersonated_brand": "Garena Free Fire",
+  "seconds": 3.0
+ },
+ "hxxps://allegrolokalnie[.]lokalna-2382[.]sbs": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "有名なオークションサイト「Allegro Lokalnie」の名前が含まれていますが、ドメインが全く関係のない文字列になっています。",
+   "「sbs」という見慣れないドメインが使われており、公式のドメインではありません。",
+   "URLの構造が正規のサイトの仕組みとは異なり、個人情報を盗むための偽サイトの特徴に一致しています。"
+  ],
+  "impersonated_brand": "Allegro Lokalnie",
+  "seconds": 1.88
+ },
+ "hxxps://mmw-mmmwullimnt[.]cfd/review/yaWndKcw": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "不審で怪しいドメイン名が使われています。",
+   "正規の企業やサービスの公式サイトではありません。"
+  ],
+  "impersonated_brand": "不明",
+  "seconds": 2.79
  }
 }
