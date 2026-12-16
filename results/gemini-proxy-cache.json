@@ -664,5 +664,84 @@
   ],
   "impersonated_brand": "Unknown",
   "seconds": 0.12
+ },
+ "hxxps://yangyubiji[.]com/?email=phish@phishing[.]com&amp;token=GoKcKzp4PZxfV5vZG6no1fTOWI29ybKE": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "reasons": [
+   "URLのドメインが怪しく、一般的な企業の公式サイトの形をしていません。",
+   "メールアドレスやトークンがURLに含まれており、個人情報をだまし取るための偽サイトの可能性があります。"
+  ],
+  "seconds": 0.1
+ },
+ "hxxps://a2bwr5[.]roomforge[.]shop/TDlHK/aXdiYg==/d2h1enFicXg=/bm5kc2pxYw==/?r=b2Q9MWV4ZzZiMWFkZWYxNzZjYjZfdmxfaW5ib3h2bF8xcXQ1LjJjc2JvaC5DMDAwMHJmdm15eDA3cHMwaWtfeGMyMjYxLmZ2bXl4&t=a2lzYmpxYW0=c29sbW4=cmlycmY=Z2t4cmFra3Y=MXl6Zm4tMm0wMDAwMQ==Aw6t3k": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "URLのドメインが怪しく、有名な会社のものではありません。",
+   "意味不明な長い文字列が含まれており、個人情報を盗むための偽サイトの特徴に当てはまります。"
+  ],
+  "seconds": 0.11
+ },
+ "hxxps://aranciocollection[.]com/review/FfKbBg7M": {
+  "verdict": "suspicious",
+  "confidence": 75,
+  "reasons": [
+   "URLのドメインが有名な企業やブランドの公式のものと一致していません。",
+   "パスの文字列がランダムな英数字になっており、不審な誘導リンクの可能性があります。"
+  ],
+  "impersonated_brand": "不明",
+  "seconds": 0.27
+ },
+ "hxxps://o9013[.]sbs": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "reasons": [
+   "企業の公式ドメインではなく、見慣れない不審な文字列のドメインが使われています。",
+   "URLから特定の正規サービスを特定できません。"
+  ],
+  "impersonated_brand": "不明",
+  "seconds": 0.1
+ },
+ "hxxps://cbx[.]okv[.]mybluehost[.]me/bvrli/hgbox/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "企業の公式サイトではない無料のレンタルサーバーのドメインが使われています。",
+   "正規のサービス名とは全く関係のない怪しい文字列が含まれています。"
+  ],
+  "impersonated_brand": "不明",
+  "seconds": 0.09
+ },
+ "hxxps://investclub[.]otiohuli[.]com[.]br/wp-admin/css/colors/blue/65/wait/as/captcha[.]php": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "企業の正式なドメイン名と、URLのドメイン名がまったく一致していません。",
+   "無料のブログ作成ツールなどの裏側にある隠れたフォルダパスが使われています。",
+   "セキュリティ確認（captcha）を装って個人情報を入力させようとする典型的な手口です。"
+  ],
+  "impersonated_brand": "投資クラブ・金融サービス",
+  "seconds": 0.12
+ },
+ "hxxps://mostcarreview[.]com/lsmmehfojv[.]html": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "URLのドメインが怪しく、一般的な企業やサービスの公式ドメインではありません。",
+   "URLにランダムな文字列が含まれており、正規のログインページとは異なる特徴を持っています。"
+  ],
+  "impersonated_brand": "不明",
+  "seconds": 0.09
+ },
+ "hxxps://aviatrorsgame[.]com": {
+  "verdict": "suspicious",
+  "confidence": 70,
+  "reasons": [
+   "ドメイン名が有名なゲームやサービスの名前を不自然に綴っているため注意が必要です。",
+   "公式の公式サイトとは異なるドメインが使われている可能性があります。"
+  ],
+  "impersonated_brand": "Aviator Game",
+  "seconds": 0.16
  }
 }
