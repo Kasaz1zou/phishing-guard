@@ -425,5 +425,111 @@
   ],
   "impersonated_brand": "Allegro Lokalnie",
   "seconds": 1.42
+ },
+ "hxxps://rbiddeals[.]com/?email=phish@phishing[.]com&amp;token=lvZBrRSl6h0eTrcKyheqqGnktgr3QG7R": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "reasons": [
+   "ドメイン名（rbiddeals.com）が正規のサービス名と全く一致していません。",
+   "URLに怪しいメールアドレスやトークンが含まれており、個人情報を盗む目的の可能性があります。"
+  ],
+  "impersonated_brand": "不明",
+  "seconds": 0.17
+ },
+ "hxxp://allegro[.]cooltrade[.]sbs": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "URLに含まれるドメインが公式のものとは全く異なっています。",
+   "怪しい文字列が含まれており、有名なサービスを装っている可能性が高いです。"
+  ],
+  "impersonated_brand": "Allegro",
+  "seconds": 0.1
+ },
+ "hxxps://allegro[.]id-lnfj4jf9gz[.]rest": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "ドメイン名が有名サービスの名称を含みつつも、全く関係のない文字列や怪しい拡張子（.rest）で構成されています。",
+   "正規の企業の公式サイトとは異なる、不審な無料サーバーやダイナミックDNSのようなアドレスが使われています。",
+   "個人情報やパスワードを盗み取るために、実在する企業を偽装した典型的なフィッシングURLの形式をしています。"
+  ],
+  "impersonated_brand": "Allegro",
+  "seconds": 0.23
+ },
+ "hxxps://sadrugpolicyweek[.]com/9tD4yP0Hil[.]jp": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "企業の公式サイトではない不審なドメイン名が使われています。",
+   "日本のサービスを装っているのに、海外向けの怪しいドメインが含まれています。"
+  ],
+  "impersonated_brand": "Unknown",
+  "seconds": 0.11
+ },
+ "hxxp://allegro[.]auth-1028602958171292612832[.]sbs": {
+  "verdict": "phishing",
+  "confidence": 99,
+  "reasons": [
+   "有名なサービス名である「allegro」が含まれていますが、公式のドメイン名ではありません。",
+   "ドメインの部分に「auth」という文字と関係のない長い数字が含まれており、典型的な詐欺サイトの手口です。",
+   "正規の企業のサイトとは全く違う怪しいドメイン（.sbs）が使われています。"
+  ],
+  "impersonated_brand": "Allegro",
+  "seconds": 0.1
+ },
+ "hxxps://pay[.]hub[.]la/rf7auoQ3VdMcKMNSaGnx": {
+  "verdict": "suspicious",
+  "confidence": 70,
+  "reasons": [
+   "正規の有名企業やサービスのドメイン名が含まれておらず、見慣れないドメインが使われています。",
+   "URLの構造がランダムな文字列になっており、公式のサービスページとは異なる特徴があります。",
+   "ページ内容が取得できておらず安全性が確認できないため、個人情報の入力を控えるべきです。"
+  ],
+  "impersonated_brand": "不明",
+  "seconds": 0.11
+ },
+ "hxxp://allegrolokalnie[.]xcab[.]sbs": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "有名なフリマサービスである「Allegro Lokalnie」の名前が含まれていますが、ドメインが全く関係のない文字列になっています。",
+   "正規の公式サイトとは異なる怪しいサブドメインやトップレベルドメインが使われています。",
+   "個人情報を盗み取るための偽サイトである可能性が非常に高いです。"
+  ],
+  "impersonated_brand": "Allegro Lokalnie",
+  "seconds": 2.0
+ },
+ "hxxp://allegro[.]oferta10932j12[.]cfd": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "URLのドメインが意味不明な文字列で構成されており、正規のサービスのものではありません。",
+   "有名企業のブランド名と無関係な無料ドメイン（.cfd）が悪用されています。"
+  ],
+  "impersonated_brand": "Allegro",
+  "seconds": 1.79
+ },
+ "hxxps://id1265[.]com/verify/4065820159": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "reasons": [
+   "企業の正式なドメイン名が使われておらず、不審な数字や文字列が含まれたドメインになっています。",
+   "「verify（確認）」という言葉を使い、利用者を焦らせて個人情報を入力させようとする典型的な手口です。",
+   "URLからはどの企業やサービスのページなのか全く分からないため、詐欺の可能性が非常に高いです。"
+  ],
+  "impersonated_brand": "不明",
+  "seconds": 1.15
+ },
+ "hxxps://desembolsos[.]clientesclara-pe[.]click": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "企業の正式なドメイン名と、URLのドメイン名が全く一致していません。",
+   "信頼性の低い「.click」というトップレベルドメインが悪用されています。",
+   "無関係な第三者が取得した無料のドメイン名を使用している可能性が非常に高いです。"
+  ],
+  "impersonated_brand": "Clara",
+  "seconds": 3.1
  }
 }
