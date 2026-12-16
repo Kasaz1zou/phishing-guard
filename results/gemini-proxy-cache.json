@@ -105,5 +105,111 @@
   ],
   "impersonated_brand": "不明",
   "seconds": 2.96
+ },
+ "hxxps://espace-fr01[.]com/5tynbei": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "reasons": [
+   "ドメイン名が正規の企業やサービスの名前と全く関係ない不審な文字列です。",
+   "よくあるランダムな文字列や海外のマイナーなドメインが使われており、信頼できません。"
+  ],
+  "impersonated_brand": "不明",
+  "seconds": 1.69
+ },
+ "hxxps://chencsir[.]cfd/review/5gSA8cBK": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "ドメイン名（chencsir.cfd）が怪しく、有名な企業やサービスの名前が含まれていません。",
+   "無料のトップレベルドメイン「.cfd」が悪用されている可能性が高いです。",
+   "URLがランダムな文字列を含んでおり、正規のログインページとは異なる特徴を持っています。"
+  ],
+  "impersonated_brand": "不明",
+  "seconds": 3.55
+ },
+ "hxxps://support-konto-netflix[.]com/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "正規のNetflixのドメインとは全く異なる怪しいアドレスが使われています。",
+   "「konto」というドイツ語のような不自然な単語が含まれており、公式を装った偽サイトの典型的な特徴です。",
+   "サポートページを装って個人情報やパスワードを入力させようとする目的で作られている可能性が非常に高いです。"
+  ],
+  "impersonated_brand": "Netflix",
+  "seconds": 1.31
+ },
+ "hxxps://everesztcleanup[.]com/main[.]html": {
+  "verdict": "suspicious",
+  "confidence": 75,
+  "reasons": [
+   "URLのドメイン名が有名な企業やサービスの公式ドメインと一致していません。",
+   "怪しい文字列や意味不明な単語がドメインに含まれているため注意が必要です。",
+   "ページの正確な内容が確認できないため、個人情報の入力を控えるべきです。"
+  ],
+  "impersonated_brand": "不明",
+  "seconds": 3.53
+ },
+ "hxxps://www[.]brt-oen[.]eu[.]cc/it/": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "reasons": [
+   "企業の公式サイトで使われることが多い正式なドメインではありません。",
+   "無料のサブドメインサービスが使われており、信頼性が低いです。",
+   "URLの文字列が有名企業やブランドの名前と一致せず、詐欺サイトの典型的な特徴を持っています。"
+  ],
+  "impersonated_brand": "不明",
+  "seconds": 4.02
+ },
+ "hxxps://verifynow-64d937[.]webflow[.]io/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "公式サービスのドメインではなく、無料のWeb制作サービスであるwebflow.ioのサブドメインが使われています。",
+   "URLに含まれるverifynowという単語から、ユーザーの不安をあおって個人情報を入力させようとする意図が強く疑われます。"
+  ],
+  "impersonated_brand": "不明（セキュリティ確認サービス全般）",
+  "seconds": 2.2
+ },
+ "hxxps://chpost-suivi[.]com/index[.]php": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "reasons": [
+   "正規の郵便・配送サービスではない不審なドメイン名が使われています。",
+   "フランスの郵便局「La Poste」の追跡サービスを偽装している可能性が高いです。"
+  ],
+  "impersonated_brand": "La Poste",
+  "seconds": 4.88
+ },
+ "hxxps://reactivation-pass-securite-espace[.]bolt[.]host/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "正規の企業のドメイン名が含まれておらず、無関係な無料のホスティングサービスが使われています。",
+   "「reactivation（再有効化）」や「securite（セキュリティ）」という言葉で不安をあおり、個人情報を入力させようとしています。",
+   "URLが不自然に長く、よく知られたサービスをかたる偽サイトの特徴に一致しています。"
+  ],
+  "impersonated_brand": "不明",
+  "seconds": 1.17
+ },
+ "hxxps://bci[.]lat/personas": {
+  "verdict": "suspicious",
+  "confidence": 70,
+  "reasons": [
+   "URLのドメインがbci.latであり、有名な企業の正規ドメインと一致するか確認が必要です。",
+   "チリの銀行であるBCIを装っている可能性がありますが、ラテンアメリカ向けのドメイン(.lat)が使われており警戒が必要です。"
+  ],
+  "impersonated_brand": "BCI",
+  "seconds": 1.63
+ },
+ "hxxps://aramex[.]track-qw[.]com/": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "reasons": [
+   "正規のAramex社とは全く関係のない不審なドメイン名が使われています。",
+   "宅配便の追跡サービスを装って個人情報やパスワードを盗み取る手口の典型例です。",
+   "URLの構造が公式のものとは異なっており、偽サイトである可能性が非常に高いです。"
+  ],
+  "impersonated_brand": "Aramex",
+  "seconds": 3.46
  }
 }
