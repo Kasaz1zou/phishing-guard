@@ -10,7 +10,7 @@ APIキーは Cloudflare の中にだけ保存され、ページや GitHub には
 3. 「コードを編集」を押し、中身を全部消して [gemini-proxy.js](gemini-proxy.js) の中身を貼り付け →「デプロイ」
 4. Worker の画面に戻り「設定」→「変数とシークレット」→「追加」
    - 種類：**シークレット**
-   - 名前：`GEMINI_API_KEY`
+   - 名前：`GEMINI_API_KEY`（小文字の `gemini_api_key` でも可）
    - 値：Gemini の APIキー
    - 「デプロイ」を押して保存
 5. 表示される URL（`https://phishing-guard-gemini.kasaz1zou.workers.dev/`）を `index.html` の `PROXY_URL` に書く（設定済み）

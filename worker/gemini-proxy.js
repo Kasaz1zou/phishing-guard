@@ -89,7 +89,7 @@ export default {
     const res = await fetch(
       `https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent`, {
         method: "POST",
-        headers: { "Content-Type": "application/json", "x-goog-api-key": env.GEMINI_API_KEY },
+        headers: { "Content-Type": "application/json", "x-goog-api-key": env.GEMINI_API_KEY || env.gemini_api_key },
         body: JSON.stringify({
           systemInstruction: { parts: [{ text: SYSTEM_PROMPT }] },
           contents: [{ role: "user", parts: [{ text: `URL: ${url}\n<page>\n（ページ内容は未取得。URLだけで判定してください）\n</page>` }] }],
