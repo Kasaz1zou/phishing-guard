@@ -41,6 +41,8 @@ def ask_retry(u):
             print(f"  HTTP {e.code} {body}", flush=True)
             if e.code == 400:
                 return None
+            if e.code == 429 and "無料枠" in body:
+                raise SystemExit("Gemini の1日の無料枠を使い切りました。明日続きから実行してください。")
             time.sleep(5 if "503" in body else 20)
         except Exception as e:
             print(f"  {type(e).__name__}: {e}", flush=True)
@@ -64,7 +66,7 @@ def main():
             if ai:
                 cache[futs[f]] = ai
             done += 1
-            if done % 20 == 0 or done == len(todo):
+            if ai or done == len(todo):  # 1件ごとに保存（途中で止まっても失わない）
                 CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=1), encoding="utf-8")
                 print(f"{done}/{len(todo)}", flush=True)
 
