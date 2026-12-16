@@ -318,5 +318,112 @@
   ],
   "impersonated_brand": "不明",
   "seconds": 2.79
+ },
+ "hxxp://allegro[.]premiumnow26[.]sbs/3tb7lhs33en": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "有名なネット通販サイトの名前が含まれていますが、公式のドメインとまったく違います。",
+   "怪しい文字列のドメインが使われており、正規の企業とは関係のないサイトです。",
+   "個人情報やパスワードを盗み取るための偽サイトの可能性が非常に高いです。"
+  ],
+  "impersonated_brand": "Allegro",
+  "seconds": 3.33
+ },
+ "hxxps://myaccntfxremb[.]com/": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "reasons": [
+   "正規の企業の名前が含まれていない、怪しい文字列のドメインが使われています。",
+   "大手サービスを装って個人情報を盗み出す典型的な手口のURLです。",
+   "公式サイトとは全く異なるドメイン名のため、詐欺サイトの可能性が非常に高いです。"
+  ],
+  "impersonated_brand": "Unknown",
+  "seconds": 1.18
+ },
+ "hxxps://encenadasuites[.]com/gjwsakgman[.]php": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "URLのドメインが有名な企業のものと一致していません。",
+   "怪しい文字列や意味のないファイル名が含まれています。"
+  ],
+  "impersonated_brand": "Unknown",
+  "seconds": 1.99
+ },
+ "hxxp://allegrolokalnie[.]goodflame7[.]sbs": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "正規のAllegro Lokalnieのドメインとは全く異なる不審な文字列が使われています。",
+   "無料で作られたような信頼性の低いサブドメインやトップレベルドメインが使用されています。",
+   "有名なサービスの名前を悪用して個人情報を盗み取ろうとする典型的な手口です。"
+  ],
+  "impersonated_brand": "Allegro Lokalnie",
+  "seconds": 3.52
+ },
+ "hxxps://jiangpudianji[.]cfd/review/VYT7k7Y6": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "怪しい文字列のドメインが使われており、公式のサービスとは全く関係がないため。",
+   "URLが特定の企業やブランドを装って個人情報を盗み出す手口に似ているため。"
+  ],
+  "impersonated_brand": "不明",
+  "seconds": 3.46
+ },
+ "hxxp://allegro[.]8576843[.]lol": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "有名なサービス名が使われていますが、公式のものではない不審なドメインが含まれています。",
+   "URLのドメイン部分が数字とランダムな文字列になっており、正規のサイトとは明らかに違います。",
+   "個人情報を不正に盗み取るための典型的な偽サイトのURLの形をしています。"
+  ],
+  "impersonated_brand": "Allegro",
+  "seconds": 1.85
+ },
+ "hxxps://www[.]bancointernacional[.]online/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "正規の銀行が使わないような「.online」というドメインを使用しています。",
+   "銀行の公式なドメイン名と、URLの文字列が一致していません。",
+   "利用者を信用させて個人情報を盗み取るための偽サイトの可能性が高いです。"
+  ],
+  "impersonated_brand": "bancointernacional",
+  "seconds": 1.33
+ },
+ "hxxps://www[.]contigoasistenteenline[.]online/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "公式企業とは全く関係のない怪しいドメイン名が使われています。",
+   "無料で作れるような不自然なオンラインサービス用のドメインです。",
+   "個人情報を入力させるために作られた偽サイトの可能性が高いです。"
+  ],
+  "impersonated_brand": "unknown",
+  "seconds": 2.59
+ },
+ "hxxp://schemas-portaledge[.]calendarmeetings[.]de": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "URLのドメインが「calendarmeetings.de」となっており、有名な企業やサービスの正式なドメインではありません。",
+   "「schemas-portaledge」という無関係そうな文字列が含まれており、ユーザーを騙そうとする偽サイトの特徴があります。",
+   "URL全体が不審であり、安全な公式サービスのものではありません。"
+  ],
+  "impersonated_brand": "Unknown",
+  "seconds": 1.42
+ },
+ "hxxps://allegrolokalnie[.]sbbsbs[.]sbs/oferta/ZOTAC-RTX-4070-Ti-Trinity-12GB-GDDR6X-100-sprawna-dowod-zakupu/683429062": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "URLのドメイン部分が不審な文字列になっており、正規のAllegro Lokalnieのドメインではありません。",
+   "有名なオークションサイトを装って個人情報やクレジットカード情報を盗み取ろうとする手口に酷似しています。"
+  ],
+  "impersonated_brand": "Allegro Lokalnie",
+  "seconds": 1.42
  }
 }
