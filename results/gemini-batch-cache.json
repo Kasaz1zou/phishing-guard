@@ -1785,5 +1785,115 @@
   ],
   "impersonated_brand": "Amazon",
   "batch_seconds": 5.51
+ },
+ "hxxps://qjvwp[.]info/product/pdbqcf": {
+  "index": 1,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "URLのドメインが意味のないランダムな文字列になっています。",
+   "正規の企業やサービスの公式サイトとは明らかに異なるドメインが使われています。"
+  ],
+  "impersonated_brand": "不明",
+  "batch_seconds": 7.03
+ },
+ "hxxps://dbohn[.]info/3hojirwmabi": {
+  "index": 2,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "ドメイン名が不審な文字列で作られています。",
+   "正規のサービスを装うための怪しいURL構造をしています。"
+  ],
+  "impersonated_brand": "不明",
+  "batch_seconds": 7.03
+ },
+ "hxxps://wosshf[.]asia/IQOPgNmX/": {
+  "index": 3,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "怪しい文字列のドメインが使われています。",
+   "信頼性の低い.asiaドメインが悪用されている可能性があります。"
+  ],
+  "impersonated_brand": "不明",
+  "batch_seconds": 7.03
+ },
+ "hxxps://xosidui[.]study/": {
+  "index": 4,
+  "verdict": "phishing",
+  "confidence": 90,
+  "reasons": [
+   "学習サイトを装うような不自然なドメイン名です。",
+   "URLの文字列に規則性がなく、フィッシング詐欺でよく使われる形式です。"
+  ],
+  "impersonated_brand": "不明",
+  "batch_seconds": 7.03
+ },
+ "hxxps://cuatrohuellasblog[.]com/visit/utadqcuuqn": {
+  "index": 5,
+  "verdict": "suspicious",
+  "confidence": 80,
+  "reasons": [
+   "個人のブログと関係のないリダイレクト先のパスが含まれています。",
+   "不審なサイトへ誘導されるおそれがあります。"
+  ],
+  "impersonated_brand": "不明",
+  "batch_seconds": 7.03
+ },
+ "hxxps://hzqsmy[.]com/content/nplqkcvzzp": {
+  "index": 6,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "意味不明なアルファベットの羅列がドメインに使用されています。",
+   "正規のブランド名が含まれておらず、偽サイトの可能性が高いです。"
+  ],
+  "impersonated_brand": "不明",
+  "batch_seconds": 7.03
+ },
+ "hxxps://tjanteng[.]com/fHweRuSl/": {
+  "index": 7,
+  "verdict": "phishing",
+  "confidence": 90,
+  "reasons": [
+   "不審なパス部分と怪しいドメイン名が組み合わされています。",
+   "一般的な企業やサービスの公式URLの特徴を持っていません。"
+  ],
+  "impersonated_brand": "不明",
+  "batch_seconds": 7.03
+ },
+ "hxxps://xfqear8f[.]boggbagstoreus[.]co/0825/zisw1_RWRzH-r024AWTAC6PsD_2Zm9EumujiVZ_4Q2IhL8qdAjbTIc4L9DwRTKbHYR71_lU5Jr9lbFvKmM-do9GQZe7IJXivdllx4mItmSBwNj4f6hYWp6-GWWcxqBhQsQtUPYp0sa8S7pwd6G9CMM5JqskPh-n8HgkebS85c8i2aix4gKVwsGcvKsSwj5PgShr5gMaAzGnW5PjgFwOj1Goq5hCm5Q5fP86dklhRFyi1NGVyvr3cIZ-tD-31L-NK/mail": {
+  "index": 8,
+  "verdict": "phishing",
+  "confidence": 99,
+  "reasons": [
+   "URLの長さが異常に長く、個人情報やパスワードを盗む仕組みが隠されている可能性が非常に高いです。",
+   "ブランド名とは無関係なドメインの下に、大量のランダムな文字列が続いています。"
+  ],
+  "impersonated_brand": "不明",
+  "batch_seconds": 7.03
+ },
+ "hxxps://eswlrpst[.]xyz/iFJordQO/": {
+  "index": 9,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "セキュリティ面でリスクの高い「.xyz」ドメインが使われています。",
+   "ドメイン名が不規則な文字列であり、詐欺サイトの典型例です。"
+  ],
+  "impersonated_brand": "不明",
+  "batch_seconds": 7.03
+ },
+ "hxxps://flipsidepark[.]com/eeee64": {
+  "index": 10,
+  "verdict": "suspicious",
+  "confidence": 85,
+  "reasons": [
+   "URLのパス部分に繰り返しの数字が含まれており、不自然です。",
+   "フィッシングやスパムサイトの誘導リンクによく見られる形をしています。"
+  ],
+  "impersonated_brand": "不明",
+  "batch_seconds": 7.03
  }
 }
