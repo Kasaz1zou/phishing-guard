@@ -98,6 +98,9 @@ export default {
       });
     if (!res.ok) {
       const status = res.status === 429 ? 429 : 502;
+      const detail = await res.text().catch(() => "");
+      const kind = /PerDay/.test(detail) ? "（1日の上限）" : /PerMinute/.test(detail) ? "（1分の上限）" : "";
+      if (status === 429) return json({ error: `Gemini の無料枠の上限です${kind}。時間をおいて試してください`, limit: kind.includes("1日") ? "day" : kind ? "minute" : "unknown" }, 429, origin);
       return json({ error: status === 429 ? "Gemini の無料枠の上限です。時間をおいて試してください" : `Gemini エラー ${res.status}` }, status, origin);
     }
     const data = await res.json();
