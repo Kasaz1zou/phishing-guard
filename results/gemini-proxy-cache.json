@@ -1,0 +1,109 @@
+{
+ "hxxps://regular-fatturadomin1100980[.]pyla[.]com[.]co/inv/?INV091CE09=FA098TU11R": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "URLのドメインが「pyla.com.co」であり、有名企業の公式ドメインではありません。",
+   "「fatturadomin」といった不審で関係のない文字列が含まれています。",
+   "請求書を装って個人情報を入力させようとする典型的な手口です。"
+  ],
+  "impersonated_brand": "Unknown Invoice Service",
+  "seconds": 1.32
+ },
+ "hxxps://magaluu[.]com/produto/micro-ondas-midea-20l-branco-mhp20b1/": {
+  "verdict": "suspicious",
+  "confidence": 70,
+  "reasons": [
+   "URLのドメインが有名ブランドの正規のものと異なっています",
+   "ブラウザのページ内容が取得できておらず、安全性が確認できません",
+   "見知らぬドメインで商品を販売しているため偽サイトの可能性があります"
+  ],
+  "impersonated_brand": "Magalu (Magazine Luiza)",
+  "seconds": 1.26
+ },
+ "hxxp://schemas-portaledge[.]calendarbridge[.]de": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "reasons": [
+   "不審な海外のドメインが使われており、有名な企業やサービスの正規アドレスと一致していません。",
+   "URLに複雑で意味不明な単語が含まれており、利用者をだますための偽サイトの可能性が高いです。"
+  ],
+  "impersonated_brand": "Unknown",
+  "seconds": 2.9
+ },
+ "hxxps://pec[.]aruba[.]it[.]bnwryjfdg[.]icu/auth/realms/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "URLのドメインが怪しい文字列を含んでおり、正規のAruba.itのものではありません。",
+   "「aruba.it」という有名企業の名前が、詐欺サイトのドメインの一部として悪用されています。",
+   "ログイン画面を装って個人情報を盗み取る典型的な手口です。"
+  ],
+  "impersonated_brand": "Aruba",
+  "seconds": 3.39
+ },
+ "hxxps://francelio[.]cloud/": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "reasons": [
+   "URLのドメインがフランスなどの有名企業とは全く関係のないクラウドサービスのものになっています。",
+   "正規の企業やサービスを騙るための偽サイトである可能性が高いです。"
+  ],
+  "impersonated_brand": "Unknown",
+  "seconds": 1.0
+ },
+ "hxxp://allegro[.]pl-ogloszenie318702982[.]sbs/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "URLのドメインが「allegro.pl」ではなく「sbs」という全く関係のないものになっています。",
+   "有名なショッピングサイトであるAllegroを装って個人情報を盗み取ろうとする手口です。",
+   "不審な文字列や数字がURLに含まれており、正規の公式サイトではありません。"
+  ],
+  "impersonated_brand": "Allegro",
+  "seconds": 2.39
+ },
+ "hxxps://qomirel[.]shop/ric/index[.]html": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "reasons": [
+   "有名な企業の公式ドメインとは全く異なる怪しい文字列のドメインが使われています。",
+   "「.shop」という一般のショップ向けドメインが悪用されることが多いです。",
+   "URLだけでは何のサービスを提供しているか分からず、個人情報を盗む目的の可能性が高いです。"
+  ],
+  "impersonated_brand": "不明",
+  "seconds": 1.73
+ },
+ "hxxps://perthfloodrestoration[.]com[.]au/wp-content/zostpfc/eibuvzp/iktypne/ap/index[.]php": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "URLのドメインが企業の公式サイトのような名前ではなく、個人や別の組織のものとみられます。",
+   "URLのパスに不自然な文字列やランダムなフォルダ名が含まれています。",
+   "正規のサービスを装って個人情報を盗み取るためのよくある偽サイトの構成をしています。"
+  ],
+  "impersonated_brand": "不明",
+  "seconds": 3.5
+ },
+ "hxxps://espace-fr02[.]com/5tynbei": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "ドメイン名が「espace-fr02.com」であり、一般的な有名企業の公式ドメインと全く一致しません。",
+   "ランダムな文字列（/5tynbei）が含まれており、正規のログイン画面ではない特徴を持っています。",
+   "URLからサービス名が推測できず、個人情報を盗み出すための不審なサイトの可能性が高いです。"
+  ],
+  "impersonated_brand": "Unknown",
+  "seconds": 1.07
+ },
+ "hxxps://espace-fr06[.]com/5tynbei": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "reasons": [
+   "企業の正式なドメイン名とURLのドメインが全く一致していません。",
+   "不審な文字列や数字が含まれており、正規のサービスに見えないURLです。"
+  ],
+  "impersonated_brand": "不明",
+  "seconds": 2.96
+ }
+}
