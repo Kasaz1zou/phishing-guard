@@ -743,5 +743,241 @@
   ],
   "impersonated_brand": "Aviator Game",
   "seconds": 0.16
+ },
+ "hxxps://zrdani899[.]wixsite[.]com/bccr-fi-cr-sitepages": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "企業の公式なURLではない無料のホームページ作成サービス（wixsite.com）が使われています。",
+   "URLに含まれる文字列が意味不明であり、正規のサービス名と一致していません。"
+  ],
+  "impersonated_brand": "不明",
+  "seconds": 0.23
+ },
+ "hxxps://teprestamos[.]ahoratucredito[.]click/bcprestamos/": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "reasons": [
+   "正規の金融機関やサービスではない不審なドメイン名が使われています。",
+   "見知らぬ無料のサブドメインや末尾の文字列が含まれており、公式のサイトとは明らかに異なります。",
+   "個人情報を入力させるための偽のローン申請ページである可能性が非常に高いです。"
+  ],
+  "impersonated_brand": "金融機関",
+  "seconds": 0.09
+ },
+ "hxxp://allegrolokalnie[.]towngriffin[.]sbs/letm2vy50": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "URLのドメイン（towngriffin.sbs）が、ポーランドの有名フリマサイト「Allegro Lokalnie」の公式ドメインと全く違います。",
+   "怪しい無料のドメインサービスが悪用されており、典型的な詐欺サイトの特徴に一致しています。",
+   "正規の会社名やサービス名に見せかけて個人情報を盗み出そうとする手口です。"
+  ],
+  "impersonated_brand": "Allegro Lokalnie",
+  "seconds": 0.12
+ },
+ "hxxp://olx[.]oferta89311[.]click/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "URLのドメインが正式なOLXのものではなく、怪しい文字列が含まれています。",
+   "「.click」という安価なドメインが使われており、詐欺サイトによく見られる特徴です。",
+   "ブランド名を利用してユーザーを信用させ、個人情報を盗み取る目的の可能性が非常に高いです。"
+  ],
+  "impersonated_brand": "OLX",
+  "seconds": 0.08
+ },
+ "hxxps://allegrolokalnie[.]oferta-9026[.]sbs": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "ポーランドの有名なオークションサイトであるAllegro Lokalnieの名前が含まれていますが、公式のドメインではありません。",
+   "「sbs」という見慣れないトップレベルドメインや、ランダムな数字が使われた怪しいサブドメインになっています。",
+   "正規の企業を装って個人情報を盗み取ろうとする典型的なフィッシング詐欺のURLの形をしています。"
+  ],
+  "impersonated_brand": "Allegro Lokalnie",
+  "seconds": 0.2
+ },
+ "hxxps://solicitud-prestamo[.]emprendedor-digital[.]sbs/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "ドメインの末尾である「.sbs」は、怪しいサイトでよく使われます。",
+   "「solicitud-prestamo（融資の申請）」という言葉が含まれており、金融機関を装った詐欺の可能性があります。",
+   "URLの文字列が正規の企業や銀行の公式ドメインとは全く関係ありません。"
+  ],
+  "impersonated_brand": "金融機関",
+  "seconds": 0.12
+ },
+ "hxxps://att-mail-108282[.]square[.]site": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "AT&Tの公式ドメインではなく、無関係な無料のホームページ作成サービス「square.site」が使われています。",
+   "URLに含まれる文字列が不自然で、正規の企業サイトに見せかけた典型的な手口です。"
+  ],
+  "impersonated_brand": "AT&T",
+  "seconds": 0.1
+ },
+ "hxxps://cshuazi[.]com/coupon/pmod": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "reasons": [
+   "怪しいドメイン名が使われており、有名な企業やサービスの名前が含まれていません。",
+   "クーポンやプレゼントを口実に、個人情報やパスワードを盗み取ろうとする手口に似ています。",
+   "URLが正規の公式サイトのドメインと完全に一致していません。"
+  ],
+  "impersonated_brand": "Unknown",
+  "seconds": 0.1
+ },
+ "hxxps://www[.]transpordeurfacturationa25[.]info/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "公式企業と関係のない不審なドメインが使われています。",
+   "一般的に使われない複雑な海外の無料ドメインの構成になっています。",
+   "正規のサービス名を無断で利用してユーザーをだまそうとしています。"
+  ],
+  "impersonated_brand": "A25",
+  "seconds": 0.12
+ },
+ "hxxp://allegro[.]digitalyield[.]sbs/ni0gtamp0": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "URLのドメインが正規のサービス名とは全く関係のない文字列になっています。",
+   "無料で作れるサブドメインが悪用されている可能性が高いです。",
+   "大手企業を装って個人情報を盗み取ろうとする典型的な不審なURLです。"
+  ],
+  "impersonated_brand": "Allegro",
+  "seconds": 0.24
+ },
+ "hxxp://schemas-portaledge[.]microsofts[.]us[.]com": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "マイクロソフトの正規ドメインは microsoft.com ですが、全く関係のない文字列が含まれています。",
+   "「microsofts」という偽りの名前を使って本物そっくりに見せかけています。",
+   "ドメインの末尾が「us.com」であり、公式のサービスではありません。"
+  ],
+  "impersonated_brand": "Microsoft",
+  "seconds": 0.15
+ },
+ "hxxp://allegrolokalnie[.]pl-oferta870478230[.]sbs": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "正規のドメイン名とは異なる怪しい拡張子（.sbs）が使われています。",
+   "URLの後半に意味不明な数字や文字の羅列が含まれています。",
+   "有名なサービスの名前を利用してユーザーを信用させようとする典型的な手口です。"
+  ],
+  "impersonated_brand": "Allegro",
+  "seconds": 0.09
+ },
+ "hxxp://eternaskilllab[.]com/": {
+  "verdict": "suspicious",
+  "confidence": 70,
+  "reasons": [
+   "企業の公式サイトとしては不自然なドメイン名が使われています。",
+   "URLからどの企業やサービスのページなのか全く分かりません。",
+   "ページの内容が確認できないため、注意が必要です。"
+  ],
+  "seconds": 0.07
+ },
+ "hxxps://bchile[.]webprivado[.]site/1f0e19cb8987303a9c/personas[.]html": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "チリの銀行を装っていますが、公式のドメインではありません。",
+   "怪しい無料のサブドメインサービスが使われています。",
+   "個人情報を不正に盗み取る目的の偽サイトの可能性が非常に高いです。"
+  ],
+  "impersonated_brand": "Banco de Chile",
+  "seconds": 0.09
+ },
+ "hxxps://vamosplas[.]skin/?gad_source=1&amp;gad_campaignid=24621692083&amp;gbraid=0AAAABFYopPRFCspQhiicHSflt7VYWblhv&amp;gclid=EAIaIQobChMI3eHVyNXVmAMVPSpECB2MNjMAEAMYASAAEgKT0PD_BwE": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "URLのドメインが不審であり、正規のサービスと関係のない文字列が使われています。",
+   "広告のリンクパラメータが含まれており、検索結果を悪用した詐欺サイトの可能性があります。"
+  ],
+  "seconds": 0.2
+ },
+ "hxxps://allegrolokalnie[.]zima-6830434-2026[.]sbs": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "ポーランドの有名通販サイト「Allegro Lokalnie」の名前が使われていますが、公式のドメインではありません。",
+   "ドメイン名が「zima-6830434-2026.sbs」となっており、企業名と全く関係のない文字列が含まれています。",
+   "怪しい無料のドメインサービスや新しく取得されたドメイン特有の構造をしています。"
+  ],
+  "impersonated_brand": "Allegro Lokalnie",
+  "seconds": 0.08
+ },
+ "hxxp://schemas-portaledge[.]microsofts[.]com[.]de": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "「microsoft」という有名な会社の名前が使われていますが、正規のドメインではありません。",
+   "「microsofts.com.de」のような不審で長いサブドメインが使われており、偽サイトの特徴に一致します。",
+   "URLの構造が複雑で、マイクロソフト社とは全く関係のない怪しいアドレスになっています。"
+  ],
+  "impersonated_brand": "Microsoft",
+  "seconds": 0.2
+ },
+ "hxxps://netfllx-help-inc[.]com/app": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "「netfllx」というドメイン名は、本物の「Netflix」のスペルを少し変えて似せた偽物です。",
+   "本物のNetflixは「netflix.com」というドメインを使いますが、まったく関係のない文字列が含まれています。",
+   "ヘルプページを装って個人情報を入力させようとする典型的な手口です。"
+  ],
+  "impersonated_brand": "Netflix",
+  "seconds": 0.15
+ },
+ "hxxps://allegrolokalnie[.]pl962182j761k91[.]rest/oferta/id-rlgp3-minelab-x-terra-elite--wykrywacz-metali--dodatkowa-cewka-i-sluchawki": {
+  "verdict": "phishing",
+  "confidence": 99,
+  "reasons": [
+   "正規のAllegro Lokalnieのドメイン（allegrolokalnie.pl）ではなく、見慣れない不審な文字列が含まれています。",
+   "URLの末尾にある「.rest」というドメインは詐欺サイトによく使われます。",
+   "本物のサービス名と関係のない複雑な文字列がドメインに組み込まれています。"
+  ],
+  "impersonated_brand": "Allegro Lokalnie",
+  "seconds": 0.1
+ },
+ "hxxps://sonidosvivos[.]com/review/1SClW4pl": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "企業の公式ドメインとは全く関係のない文字列が使われています",
+   "よくある意味のないランダムな文字列のパスが含まれています"
+  ],
+  "impersonated_brand": "Unknown",
+  "seconds": 0.1
+ },
+ "hxxps://allegrolokalnie[.]o90321[.]sbs": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "正規のフリマサイト「Allegro Lokalnie」の名前を悪用していますが、ドメインが全く関係のない文字列になっています。",
+   "「.sbs」という見慣れないドメインが使われており、怪しいサイトによく見られる特徴です。",
+   "URLの構造が不自然で、個人情報を盗み取るための偽サイトである可能性が非常に高いです。"
+  ],
+  "impersonated_brand": "Allegro Lokalnie",
+  "seconds": 0.11
+ },
+ "hxxp://allegrolokalnie[.]rockkeen[.]sbs": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "ポーランドの有名なオークションサイト「Allegro Lokalnie」の名前がURLに含まれていますが、ドメインは全く関係のない「rockkeen.sbs」になっています。",
+   "信頼性の低い「.sbs」というトップレベルドメインが悪用されています。",
+   "正規のサービスを装って個人情報を盗み出す典型的なフィッシング詐欺のURLの形をしています。"
+  ],
+  "impersonated_brand": "Allegro Lokalnie",
+  "seconds": 0.23
  }
 }

@@ -61,6 +61,44 @@ function tooMany(ip) {
   return h.n > RATE_PER_MIN;
 }
 
+// 研究用：最大10件のURLをまとめて1回で聞く（無料枠の回数を節約する）
+async function askBatch(urls, env, origin, request) {
+  if (urls.length < 1 || urls.length > 10 || urls.some((u) => typeof u !== "string" || u.length > 2000 || !/^https?:\/\//.test(u))) {
+    return json({ error: "urls は http(s) のURLを1〜10件" }, 400, origin);
+  }
+  if (tooMany(request.headers.get("CF-Connecting-IP") || "unknown")) {
+    return json({ error: "回数が多すぎます。1分ほど待ってください" }, 429, origin);
+  }
+  const list = urls.map((u, i) => `${i + 1}. ${u}`).join("\n");
+  const res = await fetch(
+    `https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "x-goog-api-key": env.GEMINI_API_KEY || env.gemini_api_key },
+      body: JSON.stringify({
+        systemInstruction: { parts: [{ text: SYSTEM_PROMPT }] },
+        contents: [{ role: "user", parts: [{ text:
+          `次の${urls.length}件のURLを、それぞれ独立に判定してください（ページ内容は未取得。URLだけで判定）。` +
+          `結果は入力と同じ順番で、index に番号を入れて返してください。\n<page>\n${list}\n</page>` }] }],
+        generationConfig: { temperature: 0, responseMimeType: "application/json", responseSchema: {
+          type: "ARRAY", items: { ...RESPONSE_SCHEMA,
+            properties: { index: { type: "INTEGER" }, ...RESPONSE_SCHEMA.properties },
+            required: ["index", ...RESPONSE_SCHEMA.required] } } },
+      }),
+    });
+  if (!res.ok) {
+    const detail = await res.text().catch(() => "");
+    const kind = /PerDay/.test(detail) ? "（1日の上限）" : /PerMinute/.test(detail) ? "（1分の上限）" : "";
+    return json({ error: res.status === 429 ? `Gemini の無料枠の上限です${kind}` : `Gemini エラー ${res.status}` }, res.status === 429 ? 429 : 502, origin);
+  }
+  const data = await res.json();
+  try {
+    const arr = JSON.parse(data.candidates[0].content.parts.map((p) => p.text || "").join(""));
+    return json({ results: arr }, 200, origin);
+  } catch {
+    return json({ error: "Gemini の答えを読み取れませんでした" }, 502, origin);
+  }
+}
+
 export default {
   async fetch(request, env, ctx) {
     const origin = request.headers.get("Origin") || "";
@@ -70,7 +108,9 @@ export default {
 
     let url;
     try {
-      ({ url } = await request.json());
+      const body = await request.json();
+      if (Array.isArray(body.urls)) return await askBatch(body.urls, env, origin, request);
+      ({ url } = body);
       const u = new URL(url);
       if (!/^https?:$/.test(u.protocol) || url.length > 2000) throw new Error();
     } catch {

@@ -1,0 +1,1789 @@
+{
+ "hxxps://regular-fatturadomin1100980[.]pyla[.]com[.]co/inv/?INV091CE09=FA098TU11R": {
+  "index": 1,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "URLのドメインが正規企業の公式サイトと全く関係のない文字列になっています。",
+   "請求書を装って個人情報やパスワードを盗み取ろうとする典型的なURLの形をしています。"
+  ],
+  "batch_seconds": 3.5
+ },
+ "hxxps://magaluu[.]com/produto/micro-ondas-midea-20l-branco-mhp20b1/": {
+  "index": 2,
+  "verdict": "legitimate",
+  "confidence": 75,
+  "reasons": [
+   "ブラジルの有名な通販サイト（Magalu）の商品ページらしいURL構造をしています。",
+   "不自然な文字の付け足しが見られないため、安全なページの可能性が高いです。"
+  ],
+  "batch_seconds": 3.5
+ },
+ "hxxp://schemas-portaledge[.]calendarbridge[.]de": {
+  "index": 3,
+  "verdict": "suspicious",
+  "confidence": 80,
+  "reasons": [
+   "ドメイン名に「schemas」や「calendarbridge」といった関係のない単語が組み合わされています。",
+   "暗号化されていない「http」で始まっており、信頼性が低いです。"
+  ],
+  "batch_seconds": 3.5
+ },
+ "hxxps://pec[.]aruba[.]it[.]bnwryjfdg[.]icu/auth/realms/": {
+  "index": 4,
+  "verdict": "phishing",
+  "confidence": 99,
+  "reasons": [
+   "イタリアの有名サービス「aruba.it」の名前が使われていますが、実際のドメインは末尾の「icu」です。",
+   "本物を装ってログイン情報を盗むための偽サイトです。"
+  ],
+  "batch_seconds": 3.5
+ },
+ "hxxps://francelio[.]cloud/": {
+  "index": 5,
+  "verdict": "suspicious",
+  "confidence": 70,
+  "reasons": [
+   "個人名のような文字列のあとに「cloud」が続いていますが、誰が何のためのページか分かりません。",
+   "有名なサービスを騙っている可能性があります。"
+  ],
+  "batch_seconds": 3.5
+ },
+ "hxxp://allegro[.]pl-ogloszenie318702982[.]sbs/": {
+  "index": 6,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "ポーランドの有名通販サイト「allegro」の名前が含まれていますが、ドメインは全く別の怪しいものです。",
+   "知名度を悪用した偽のショッピングサイトや詐欺サイトの可能性が高いです。"
+  ],
+  "batch_seconds": 3.5
+ },
+ "hxxps://qomirel[.]shop/ric/index[.]html": {
+  "index": 7,
+  "verdict": "suspicious",
+  "confidence": 80,
+  "reasons": [
+   "聞いたことのないアルファベットの並びのドメインが使われています。",
+   "「shop」というドメインですが、何を売っているのか分からず警戒が必要です。"
+  ],
+  "batch_seconds": 3.5
+ },
+ "hxxps://perthfloodrestoration[.]com[.]au/wp-content/zostpfc/eibuvzp/iktypne/ap/index[.]php": {
+  "index": 8,
+  "verdict": "suspicious",
+  "confidence": 85,
+  "reasons": [
+   "海外の企業のブログなどの仕組み（WordPress）が悪用されている可能性があります。",
+   "URLの後半に意味不明な文字列が長く続いており、安全とは言い切れません。"
+  ],
+  "batch_seconds": 3.5
+ },
+ "hxxps://espace-fr02[.]com/5tynbei": {
+  "index": 9,
+  "verdict": "phishing",
+  "confidence": 90,
+  "reasons": [
+   "フランスの企業やサービスを連想させる名前が含まれていますが、公式のドメインではありません。",
+   "ユーザーを信用させてログイン情報などを入力させるための偽サイトの疑いがあります。"
+  ],
+  "batch_seconds": 3.5
+ },
+ "hxxps://espace-fr06[.]com/5tynbei": {
+  "index": 10,
+  "verdict": "phishing",
+  "confidence": 90,
+  "reasons": [
+   "9番目のURLと非常によく似た仕組みで作られた怪しいサイトです。",
+   "正規のサービスを装って個人情報を盗み出す目的で作られた可能性があります。"
+  ],
+  "batch_seconds": 3.5
+ },
+ "hxxps://espace-fr01[.]com/5tynbei": {
+  "index": 1,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "正規のサービス名が含まれておらず、不審なランダムな文字列が使われています",
+   "企業名と全く関係のないドメイン名が使われています"
+  ],
+  "impersonated_brand": "不明",
+  "batch_seconds": 3.23
+ },
+ "hxxps://chencsir[.]cfd/review/5gSA8cBK": {
+  "index": 2,
+  "verdict": "phishing",
+  "confidence": 90,
+  "reasons": [
+   "怪しいトップレベルドメイン（.cfd）が使用されています",
+   "URLのパス部分がランダムな文字列で構成されています"
+  ],
+  "impersonated_brand": "不明",
+  "batch_seconds": 3.23
+ },
+ "hxxps://support-konto-netflix[.]com/": {
+  "index": 3,
+  "verdict": "phishing",
+  "confidence": 98,
+  "reasons": [
+   "「netflix」という有名ブランド名が含まれていますが、公式ドメインではありません",
+   "偽サイトでよく使われる「support」や「konto」という単語が組み合わされています"
+  ],
+  "impersonated_brand": "Netflix",
+  "batch_seconds": 3.23
+ },
+ "hxxps://everesztcleanup[.]com/main[.]html": {
+  "index": 4,
+  "verdict": "phishing",
+  "confidence": 90,
+  "reasons": [
+   "ブランド名を偽装したような不自然なスペルのドメイン名です",
+   "正規の企業サイトとは異なるドメインを使用しています"
+  ],
+  "impersonated_brand": "不明",
+  "batch_seconds": 3.23
+ },
+ "hxxps://www[.]brt-oen[.]eu[.]cc/it/": {
+  "index": 5,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "無料のサブドメインサービス（.eu.cc）が悪用されています",
+   "正規のサービス名が確認できず怪しい構造をしています"
+  ],
+  "impersonated_brand": "不明",
+  "batch_seconds": 3.23
+ },
+ "hxxps://verifynow-64d937[.]webflow[.]io/": {
+  "index": 6,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "無料のウェブ制作プラットフォーム（webflow.io）がフィッシングに悪用されています",
+   "「verifynow」という言葉でユーザーの不安を煽り、個人情報を盗もうとしています"
+  ],
+  "impersonated_brand": "不明",
+  "batch_seconds": 3.23
+ },
+ "hxxps://chpost-suivi[.]com/index[.]php": {
+  "index": 7,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "「chpost」という名前からスイスポスト（郵便局）を装っている可能性があります",
+   "公式サイトとは異なる怪しいドメイン名が使われています"
+  ],
+  "impersonated_brand": "Swiss Post",
+  "batch_seconds": 3.23
+ },
+ "hxxps://reactivation-pass-securite-espace[.]bolt[.]host/": {
+  "index": 8,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "無料のホスティングサービス（bolt.host）が悪用されています",
+   "セキュリティ確認を装ってパスワード等を盗む典型的な手口のURLです"
+  ],
+  "impersonated_brand": "不明",
+  "batch_seconds": 3.23
+ },
+ "hxxps://bci[.]lat/personas": {
+  "index": 9,
+  "verdict": "suspicious",
+  "confidence": 80,
+  "reasons": [
+   "中南米の銀行（BCIなど）を装っている可能性があります",
+   "ドメインが銀行の公式のものか判断がつきません"
+  ],
+  "impersonated_brand": "BCI",
+  "batch_seconds": 3.23
+ },
+ "hxxps://aramex[.]track-qw[.]com/": {
+  "index": 10,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "大手配送業者「Aramex」の名前が含まれていますが、公式ドメインではありません",
+   "荷物の追跡を装って個人情報を入力させる偽サイトの典型的なURLです"
+  ],
+  "impersonated_brand": "Aramex",
+  "batch_seconds": 3.23
+ },
+ "hxxps://www[.]rentalcars[.]com/": {
+  "index": 1,
+  "verdict": "legitimate",
+  "confidence": 100,
+  "reasons": [
+   "正規のレンタカー予約サイトの公式ドメインであるため。"
+  ],
+  "batch_seconds": 3.52
+ },
+ "hxxp://allegrolokalnie[.]aimwj4sw5[.]sbs/t2e29hv3i6": {
+  "index": 2,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "有名なポーランドのフリマサービスの名前が含まれているが、ドメインが全く関係のない文字列であるため。",
+   "怪しい無料のドメインを使っているため。"
+  ],
+  "impersonated_brand": "Allegro Lokalnie",
+  "batch_seconds": 3.52
+ },
+ "hxxps://dpd[.]adrea[.]us[.]cc/it/": {
+  "index": 3,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "大手配送会社の名を騙っているが、公式のドメインではないため。",
+   "怪しいサブドメインや海外の無料ドメインが使われているため。"
+  ],
+  "impersonated_brand": "DPD",
+  "batch_seconds": 3.52
+ },
+ "hxxps://www[.]regularize-agora[.]casa/login/index[.]html": {
+  "index": 4,
+  "verdict": "phishing",
+  "confidence": 90,
+  "reasons": [
+   "不審なドメイン名でログイン画面へ誘導しているため。"
+  ],
+  "impersonated_brand": "不明",
+  "batch_seconds": 3.52
+ },
+ "hxxps://espace-fr04[.]com//5tynbei": {
+  "index": 5,
+  "verdict": "phishing",
+  "confidence": 90,
+  "reasons": [
+   "フランスの企業やサービスを連想させるが、正規とは異なる怪しいドメインであるため。"
+  ],
+  "impersonated_brand": "不明",
+  "batch_seconds": 3.52
+ },
+ "hxxps://blusolicitudece[.]z20[.]web[.]core[.]windows[.]net/": {
+  "index": 6,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "マイクロソフトのクラウドストレージのURLを利用して、偽のログイン画面などを隠そうとしているため。"
+  ],
+  "impersonated_brand": "不明",
+  "batch_seconds": 3.52
+ },
+ "hxxps://allegro[.]smar9392012091[.]skin": {
+  "index": 7,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "有名なショッピングサイトの名前が含まれているが、ドメインが全く関係のないものであるため。"
+  ],
+  "impersonated_brand": "Allegro",
+  "batch_seconds": 3.52
+ },
+ "hxxps://ff[.]garena[.]skin": {
+  "index": 8,
+  "verdict": "suspicious",
+  "confidence": 80,
+  "reasons": [
+   "人気ゲームの公式サービスのように見せかけているが、見慣れないドメインが使われているため。"
+  ],
+  "impersonated_brand": "Garena Free Fire",
+  "batch_seconds": 3.52
+ },
+ "hxxps://allegrolokalnie[.]lokalna-2382[.]sbs": {
+  "index": 9,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "有名なフリマサービスの名前が使われているが、ドメインが公式のものではなく危険なため。"
+  ],
+  "impersonated_brand": "Allegro Lokalnie",
+  "batch_seconds": 3.52
+ },
+ "hxxps://mmw-mmmwullimnt[.]cfd/review/yaWndKcw": {
+  "index": 10,
+  "verdict": "phishing",
+  "confidence": 90,
+  "reasons": [
+   "意味不明で不自然な文字列のドメインが使われており、詐欺サイトの可能性が非常に高いため。"
+  ],
+  "impersonated_brand": "不明",
+  "batch_seconds": 3.52
+ },
+ "hxxp://allegro[.]premiumnow26[.]sbs/3tb7lhs33en": {
+  "index": 1,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "正規のAllegroのドメイン名が含まれておらず、怪しいドメインが使われています。",
+   "URLの構造が不自然で、個人情報を盗むための偽サイトの特徴と一致しています。"
+  ],
+  "impersonated_brand": "Allegro",
+  "batch_seconds": 3.58
+ },
+ "hxxps://myaccntfxremb[.]com/": {
+  "index": 2,
+  "verdict": "suspicious",
+  "confidence": 80,
+  "reasons": [
+   "サービス名が不明瞭な綴りで含まれており、どこのサービスを装っているか分かりにくいです。",
+   "一般的な企業のものではない不審なドメインが使われています。"
+  ],
+  "impersonated_brand": "不明",
+  "batch_seconds": 3.58
+ },
+ "hxxps://encenadasuites[.]com/gjwsakgman[.]php": {
+  "index": 3,
+  "verdict": "suspicious",
+  "confidence": 75,
+  "reasons": [
+   "ホテルや宿泊施設の名前のようなドメイン名ですが、関係のないPHPファイルが指定されています。",
+   "セキュリティ対策が十分にされているか怪しいURLです。"
+  ],
+  "impersonated_brand": "不明",
+  "batch_seconds": 3.58
+ },
+ "hxxp://allegrolokalnie[.]goodflame7[.]sbs": {
+  "index": 4,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "ポーランドの有名な通販サイトの名前が含まれていますが、公式のドメインではありません。",
+   "全く関係のない怪しいドメインで運用されています。"
+  ],
+  "impersonated_brand": "Allegro Lokalnie",
+  "batch_seconds": 3.58
+ },
+ "hxxps://jiangpudianji[.]cfd/review/VYT7k7Y6": {
+  "index": 5,
+  "verdict": "suspicious",
+  "confidence": 85,
+  "reasons": [
+   "意味不明な文字列のドメインが使われています。",
+   "レビューページを装って個人情報を入力させようとする可能性があります。"
+  ],
+  "impersonated_brand": "不明",
+  "batch_seconds": 3.58
+ },
+ "hxxp://allegro[.]8576843[.]lol": {
+  "index": 6,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "Allegroという有名企業の名前を悪用した偽サイトの可能性が非常に高いです。",
+   "公式ではない数字の羅列を含む怪しいドメインが使われています。"
+  ],
+  "impersonated_brand": "Allegro",
+  "batch_seconds": 3.58
+ },
+ "hxxps://www[.]bancointernacional[.]online/": {
+  "index": 7,
+  "verdict": "suspicious",
+  "confidence": 75,
+  "reasons": [
+   "銀行を連想させる名前が含まれていますが、公式の銀行ドメインとは一致しません。",
+   "フィッシング詐欺でよく使われるオンライン専用のドメインが使われています。"
+  ],
+  "impersonated_brand": "Banco Internacional",
+  "batch_seconds": 3.58
+ },
+ "hxxps://www[.]contigoasistenteenline[.]online/": {
+  "index": 8,
+  "verdict": "suspicious",
+  "confidence": 80,
+  "reasons": [
+   "サポート窓口のような名前を装っていますが、公式の企業ドメインではありません。",
+   "不審なオンライン用ドメインが使われており、偽のサポート画面に誘導される危険があります。"
+  ],
+  "impersonated_brand": "不明",
+  "batch_seconds": 3.58
+ },
+ "hxxp://schemas-portaledge[.]calendarmeetings[.]de": {
+  "index": 9,
+  "verdict": "suspicious",
+  "confidence": 80,
+  "reasons": [
+   "システムのファイル名のような名前が使われており、一般のサービスを装っています。",
+   "カレンダー関連のサービスを装った不審なドメインです。"
+  ],
+  "impersonated_brand": "不明",
+  "batch_seconds": 3.58
+ },
+ "hxxps://allegrolokalnie[.]sbbsbs[.]sbs/oferta/ZOTAC-RTX-4070-Ti-Trinity-12GB-GDDR6X-100-sprawna-dowod-zakupu/683429062": {
+  "index": 10,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "本物そっくりの商品ページURLを作っていますが、ドメインが全く異なります。",
+   "ユーザーを安心させて偽のログイン画面に誘導する手口です。"
+  ],
+  "impersonated_brand": "Allegro Lokalnie",
+  "batch_seconds": 3.58
+ },
+ "hxxps://rbiddeals[.]com/?email=phish@phishing[.]com&amp;token=lvZBrRSl6h0eTrcKyheqqGnktgr3QG7R": {
+  "index": 1,
+  "verdict": "suspicious",
+  "confidence": 70,
+  "reasons": [
+   "URLにメールアドレスやトークンが含まれており、自動生成された不審なリンクに見えます。",
+   "正規のサービス名が確認できません。"
+  ],
+  "batch_seconds": 5.63
+ },
+ "hxxp://allegro[.]cooltrade[.]sbs": {
+  "index": 2,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "有名な通販サイト「Allegro」の名称が含まれていますが、ドメインが全く関係のない文字列です。",
+   "公式ではない怪しいドメインを使ってユーザーをだまそうとしています。"
+  ],
+  "impersonated_brand": "Allegro",
+  "batch_seconds": 5.63
+ },
+ "hxxps://allegro[.]id-lnfj4jf9gz[.]rest": {
+  "index": 3,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "「Allegro」の名前が使われていますが、ドメインが不審な文字列の組み合わせです。",
+   "偽サイトの典型的な特徴が見られます。"
+  ],
+  "impersonated_brand": "Allegro",
+  "batch_seconds": 5.63
+ },
+ "hxxps://sadrugpolicyweek[.]com/9tD4yP0Hil[.]jp": {
+  "index": 4,
+  "verdict": "suspicious",
+  "confidence": 60,
+  "reasons": [
+   "ドメインの文字列がランダムで、正規の組織の公式ウェブサイトに見えません。"
+  ],
+  "batch_seconds": 5.63
+ },
+ "hxxp://allegro[.]auth-1028602958171292612832[.]sbs": {
+  "index": 5,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "「Allegro」の名前を悪用したフィッシングサイトの疑いが非常に高いです。",
+   "ドメインに長い数字や意味不明な文字列が含まれています。"
+  ],
+  "impersonated_brand": "Allegro",
+  "batch_seconds": 5.63
+ },
+ "hxxps://pay[.]hub[.]la/rf7auoQ3VdMcKMNSaGnx": {
+  "index": 6,
+  "verdict": "suspicious",
+  "confidence": 75,
+  "reasons": [
+   "決済を連想させる「pay」という言葉がありますが、ドメインが公式のものではありません。",
+   "個人情報やカード情報を入力させる罠の可能性があります。"
+  ],
+  "batch_seconds": 5.63
+ },
+ "hxxp://allegrolokalnie[.]xcab[.]sbs": {
+  "index": 7,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "「Allegro Lokalnie」という有名サービスの名前を悪用しています。",
+   "正規のドメインとは全く異なる怪しいアドレスが使われています。"
+  ],
+  "impersonated_brand": "Allegro Lokalnie",
+  "batch_seconds": 5.63
+ },
+ "hxxp://allegro[.]oferta10932j12[.]cfd": {
+  "index": 8,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "「Allegro」のブランド名が含まれていますが、ドメインが個人や第三者が作ったような偽物です。",
+   "ログイン情報などを盗み取る目的で作られた可能性が高いです。"
+  ],
+  "impersonated_brand": "Allegro",
+  "batch_seconds": 5.63
+ },
+ "hxxps://id1265[.]com/verify/4065820159": {
+  "index": 9,
+  "verdict": "suspicious",
+  "confidence": 80,
+  "reasons": [
+   "URLに「verify（確認）」という言葉が含まれており、アカウント情報を入力させようとする典型的な手口です。",
+   "ドメイン名が数字中心で怪しいです。"
+  ],
+  "batch_seconds": 5.63
+ },
+ "hxxps://desembolsos[.]clientesclara-pe[.]click": {
+  "index": 10,
+  "verdict": "suspicious",
+  "confidence": 85,
+  "reasons": [
+   "特定の顧客向けページを装っていますが、ドメインが公式のものと一致していません。",
+   "個人情報を入力させるフィッシングの可能性があります。"
+  ],
+  "batch_seconds": 5.63
+ },
+ "hxxps://sjltwy[.]com/?email=phish@phishing[.]com&amp;token=gcJiUbIGI3war6FcD0kxlbZdtE8NOc2o": {
+  "index": 1,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "URLのドメインが怪しく、正規のサービスと関係のない文字列です。",
+   "メールアドレスとトークンがURLに含まれており、個人情報をだまし取る典型的な手口です。"
+  ],
+  "batch_seconds": 2.46
+ },
+ "hxxps://szdiaosudaoju[.]cfd/review/oXrfd8Zt": {
+  "index": 2,
+  "verdict": "phishing",
+  "confidence": 90,
+  "reasons": [
+   "見慣れない不審なトップレベルドメイン（.cfd）が使われています。",
+   "URLの構造が一般的なレビューページを装った詐欺サイトのものです。"
+  ],
+  "batch_seconds": 2.46
+ },
+ "hxxps://mondial-transports[.]com/": {
+  "index": 3,
+  "verdict": "legitimate",
+  "confidence": 60,
+  "reasons": [
+   "ドメイン名が企業名やサービス名と一致しており、不審な点は見当たりません。"
+  ],
+  "batch_seconds": 2.46
+ },
+ "hxxps://9-160-34-35[.]cprapid[.]com/it/update[.]php?38rd7dr54jqf3fc9wx55": {
+  "index": 4,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "IPアドレスのような数字の羅列が含まれるドメインが使われています。",
+   "アップデートを促す不審なパス名になっており、偽サイトの可能性が高いです。"
+  ],
+  "batch_seconds": 2.46
+ },
+ "hxxps://zxhled[.]cfd/review/EoLDRls4": {
+  "index": 5,
+  "verdict": "phishing",
+  "confidence": 90,
+  "reasons": [
+   "信頼性の低い無料または格安のドメイン（.cfd）が使われています。",
+   "URLの形式がよくあるフィッシングサイトの特徴に一致しています。"
+  ],
+  "batch_seconds": 2.46
+ },
+ "hxxps://click[.]millionify[.]com/semrush": {
+  "index": 6,
+  "verdict": "suspicious",
+  "confidence": 75,
+  "reasons": [
+   "広告やマーケティング用のリダイレクトドメインの可能性があります。",
+   "目的のサービスに直接つながるか分かりにくいため注意が必要です。"
+  ],
+  "batch_seconds": 2.46
+ },
+ "hxxps://ctwyue[.]cfd/review/GackiKss": {
+  "index": 7,
+  "verdict": "phishing",
+  "confidence": 90,
+  "reasons": [
+   "怪しい文字列のドメイン名と、不審な拡張子（.cfd）が使用されています。"
+  ],
+  "batch_seconds": 2.46
+ },
+ "hxxps://cadunico[.]duckdns[.]org/": {
+  "index": 8,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "無料のダイナミックDNSサービス（duckdns.org）が使われており、詐欺によく悪用されます。",
+   "正規の企業が公式に使うドメインではありません。"
+  ],
+  "batch_seconds": 2.46
+ },
+ "hxxps://cultureandtrade[.]com/review/euOsberH": {
+  "index": 9,
+  "verdict": "suspicious",
+  "confidence": 70,
+  "reasons": [
+   "ドメイン名とパスの組み合わせがやや不自然で、詳細な確認が必要です。"
+  ],
+  "batch_seconds": 2.46
+ },
+ "hxxps://yangyubiji[.]com/?email=phish@phishing[.]com&amp;token=GoKcKzp4PZxfV5vZG6no1fTOWI29ybKE": {
+  "index": 10,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "不審なドメインにメールアドレスやトークンが直接渡されています。",
+   "ログイン情報などを盗み出すためのフィッシングリンクの特徴を持っています。"
+  ],
+  "batch_seconds": 2.46
+ },
+ "hxxps://a2bwr5[.]roomforge[.]shop/TDlHK/aXdiYg==/d2h1enFicXg=/bm5kc2pxYw==/?r=b2Q9MWV4ZzZiMWFkZWYxNzZjYjZfdmxfaW5ib3h2bF8xcXQ1LjJjc2JvaC5DMDAwMHJmdm15eDA3cHMwaWtfeGMyMjYxLmZ2bXl4&t=a2lzYmpxYW0=c29sbW4=cmlycmY=Z2t4cmFra3Y=MXl6Zm4tMm0wMDAwMQ==Aw6t3k": {
+  "index": 1,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "URLが無関係な無料ショップのドメインを使っているため",
+   "長く複雑な暗号化されたようなパラメータが含まれており典型的なフィッシングの手口であるため"
+  ],
+  "impersonated_brand": "不明",
+  "batch_seconds": 6.19
+ },
+ "hxxps://aranciocollection[.]com/review/FfKbBg7M": {
+  "index": 2,
+  "verdict": "suspicious",
+  "confidence": 60,
+  "reasons": [
+   "正規のブランド名に似せている可能性があるが、詳細が不明であるため",
+   "レビューページを装った不審なパスが含まれているため"
+  ],
+  "impersonated_brand": "Arancio Collection",
+  "batch_seconds": 6.19
+ },
+ "hxxps://o9013[.]sbs": {
+  "index": 3,
+  "verdict": "suspicious",
+  "confidence": 70,
+  "reasons": [
+   "ドメインがランダムな英数字で構成されており、通常の企業サイトらしくないため",
+   "運営元やサービスの内容が一切判断できないため"
+  ],
+  "impersonated_brand": "不明",
+  "batch_seconds": 6.19
+ },
+ "hxxps://cbx[.]okv[.]mybluehost[.]me/bvrli/hgbox/": {
+  "index": 4,
+  "verdict": "phishing",
+  "confidence": 90,
+  "reasons": [
+   "レンタルサーバーのサブドメインが悪用されているため",
+   "企業を偽装したログインページや詐欺ページによく見られるパス構造をしているため"
+  ],
+  "impersonated_brand": "不明",
+  "batch_seconds": 6.19
+ },
+ "hxxps://investclub[.]otiohuli[.]com[.]br/wp-admin/css/colors/blue/65/wait/as/captcha[.]php": {
+  "index": 5,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "WordPressのシステムフォルダを装った偽のキャプチャ画面への誘導であるため",
+   "投資クラブを名乗っているが、ドメインが公式のものではないため"
+  ],
+  "impersonated_brand": "Invest Club",
+  "batch_seconds": 6.19
+ },
+ "hxxps://mostcarreview[.]com/lsmmehfojv[.]html": {
+  "index": 6,
+  "verdict": "suspicious",
+  "confidence": 65,
+  "reasons": [
+   "車に関するブログやレビューサイトを装ったスパムサイトの可能性があるため",
+   "URLのファイル名部分がランダムな文字列になっているため"
+  ],
+  "impersonated_brand": "不明",
+  "batch_seconds": 6.19
+ },
+ "hxxps://aviatrorsgame[.]com": {
+  "index": 7,
+  "verdict": "phishing",
+  "confidence": 85,
+  "reasons": [
+   "人気のあるゲームのスペルを少し変えた偽ドメインを使用しているため",
+   "個人情報を盗むための詐欺ゲームサイトの可能性が非常に高いため"
+  ],
+  "impersonated_brand": "Aviator Game",
+  "batch_seconds": 6.19
+ },
+ "hxxps://zrdani899[.]wixsite[.]com/bccr-fi-cr-sitepages": {
+  "index": 8,
+  "verdict": "phishing",
+  "confidence": 90,
+  "reasons": [
+   "無料のホームページ作成サービス（Wix）が詐欺に悪用されているため",
+   "金融機関や公的機関を装ったフィッシングページの典型例であるため"
+  ],
+  "impersonated_brand": "金融機関または公的機関",
+  "batch_seconds": 6.19
+ },
+ "hxxps://teprestamos[.]ahoratucredito[.]click/bcprestamos/": {
+  "index": 9,
+  "verdict": "phishing",
+  "confidence": 90,
+  "reasons": [
+   "融資を意味する言葉が含まれているが、怪しいドメインを使用しているため",
+   "個人情報やクレジットカード情報をだまし取るためのローン詐欺サイトであるため"
+  ],
+  "impersonated_brand": "Ahora Tu Credito",
+  "batch_seconds": 6.19
+ },
+ "hxxp://allegrolokalnie[.]towngriffin[.]sbs/letm2vy50": {
+  "index": 10,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "有名フリマサービスのブランド名が含まれているが、全く関係ないドメインを使っているため",
+   "ユーザーをだましてログイン情報を盗み取るための偽サイトであるため"
+  ],
+  "impersonated_brand": "Allegro Lokalnie",
+  "batch_seconds": 6.19
+ },
+ "hxxp://olx[.]oferta89311[.]click/": {
+  "index": 1,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "URLのドメインがブランド名とは全く関係のない怪しい文字列です。",
+   "「click」という見慣れないドメインが使われており、詐欺サイトによく見られます。"
+  ],
+  "impersonated_brand": "OLX",
+  "batch_seconds": 3.76
+ },
+ "hxxps://allegrolokalnie[.]oferta-9026[.]sbs": {
+  "index": 2,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "公式のドメイン名とは異なる不審な文字列が使われています。",
+   "「.sbs」というドメインはフィッシングサイトによく悪用されます。"
+  ],
+  "impersonated_brand": "Allegro Lokalnie",
+  "batch_seconds": 3.76
+ },
+ "hxxps://solicitud-prestamo[.]emprendedor-digital[.]sbs/": {
+  "index": 3,
+  "verdict": "suspicious",
+  "confidence": 80,
+  "reasons": [
+   "「借入申請」を意味するスペイン語が含まれていますが、ドメインが全く関係のないものです。"
+  ],
+  "impersonated_brand": "金融・ローンサービス",
+  "batch_seconds": 3.76
+ },
+ "hxxps://att-mail-108282[.]square[.]site": {
+  "index": 4,
+  "verdict": "phishing",
+  "confidence": 90,
+  "reasons": [
+   "通信会社を装っていますが、実際のドメインは無料のホームページ作成サービス（square.site）です。"
+  ],
+  "impersonated_brand": "AT&T",
+  "batch_seconds": 3.76
+ },
+ "hxxps://cshuazi[.]com/coupon/pmod": {
+  "index": 5,
+  "verdict": "suspicious",
+  "confidence": 70,
+  "reasons": [
+   "URLの構造が複雑で、クーポン等を装ったフィッシングの可能性があります。"
+  ],
+  "impersonated_brand": "不明",
+  "batch_seconds": 3.76
+ },
+ "hxxps://www[.]transpordeurfacturationa25[.]info/": {
+  "index": 6,
+  "verdict": "suspicious",
+  "confidence": 75,
+  "reasons": [
+   "非常に長く複雑なドメイン名が使われており、正規のサービス名に見せかけています。"
+  ],
+  "impersonated_brand": "請求関連サービス",
+  "batch_seconds": 3.76
+ },
+ "hxxp://allegro[.]digitalyield[.]sbs/ni0gtamp0": {
+  "index": 7,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "有名なオークションサイト名を悪用していますが、全く関係のないドメインが使われています。"
+  ],
+  "impersonated_brand": "Allegro",
+  "batch_seconds": 3.76
+ },
+ "hxxp://schemas-portaledge[.]microsofts[.]us[.]com": {
+  "index": 8,
+  "verdict": "phishing",
+  "confidence": 98,
+  "reasons": [
+   "マイクロソフトの名称が含まれていますが、公式のドメインではありません。",
+   "偽サイトでよく使われる構造をしています。"
+  ],
+  "impersonated_brand": "Microsoft",
+  "batch_seconds": 3.76
+ },
+ "hxxp://allegrolokalnie[.]pl-oferta870478230[.]sbs": {
+  "index": 9,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "有名サービスの名前と似せていますが、怪しいサブドメインと拡張子が使われています。"
+  ],
+  "impersonated_brand": "Allegro Lokalnie",
+  "batch_seconds": 3.76
+ },
+ "hxxp://eternaskilllab[.]com/": {
+  "index": 10,
+  "verdict": "suspicious",
+  "confidence": 60,
+  "reasons": [
+   "一般的な単語の組み合わせですが、目的がはっきりしない怪しいドメインです。"
+  ],
+  "impersonated_brand": "不明",
+  "batch_seconds": 3.76
+ },
+ "hxxps://bchile[.]webprivado[.]site/1f0e19cb8987303a9c/personas[.]html": {
+  "index": 1,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "正規のチリ銀行（Banco de Chile）のドメイン名とまったく異なっています。",
+   "「webprivado.site」という怪しい無料系ドメインが使われています。"
+  ],
+  "impersonated_brand": "Banco de Chile",
+  "batch_seconds": 2.84
+ },
+ "hxxps://vamosplas[.]skin/?gad_source=1&amp;gad_campaignid=24621692083&amp;gbraid=0AAAABFYopPRFCspQhiicHSflt7VYWblhv&amp;gclid=EAIaIQobChMI3eHVyNXVmAMVPSpECB2MNjMAEAMYASAAEgKT0PD_BwE": {
+  "index": 2,
+  "verdict": "suspicious",
+  "confidence": 80,
+  "reasons": [
+   "見慣れない不審なトップレベルドメイン（.skin）が使われています。",
+   "URLに長い広告パラメータが付いており、誘導用ページの可能性があります。"
+  ],
+  "batch_seconds": 2.84
+ },
+ "hxxps://allegrolokalnie[.]zima-6830434-2026[.]sbs": {
+  "index": 3,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "ポーランドの有名フリマサイト「Allegro Lokalnie」の名前を悪用しています。",
+   "正規のドメインではなく、怪しい文字列が含まれる「.sbs」ドメインが使われています。"
+  ],
+  "impersonated_brand": "Allegro Lokalnie",
+  "batch_seconds": 2.84
+ },
+ "hxxp://schemas-portaledge[.]microsofts[.]com[.]de": {
+  "index": 4,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "マイクロソフト（Microsoft）の名前を悪用していますが、公式ドメインではありません。",
+   "ドメイン名が不自然につなぎ合わされており、詐欺サイトの特徴に一致しています。"
+  ],
+  "impersonated_brand": "Microsoft",
+  "batch_seconds": 2.84
+ },
+ "hxxps://netfllx-help-inc[.]com/app": {
+  "index": 5,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "動画配信サービス「Netflix」のスペルを「netfllx」のように似せた偽ドメインを使っています。",
+   "正規の公式サイトとは全く異なるドメイン名でユーザーをだまそうとしています。"
+  ],
+  "impersonated_brand": "Netflix",
+  "batch_seconds": 2.84
+ },
+ "hxxps://allegrolokalnie[.]pl962182j761k91[.]rest/oferta/id-rlgp3-minelab-x-terra-elite--wykrywacz-metali--dodatkowa-cewka-i-sluchawki": {
+  "index": 6,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "ポーランドの「Allegro Lokalnie」を装った偽サイトです。",
+   "正規のURLではない怪しいドメインで商品ページを再現し、情報を盗もうとしています。"
+  ],
+  "impersonated_brand": "Allegro Lokalnie",
+  "batch_seconds": 2.84
+ },
+ "hxxps://sonidosvivos[.]com/review/1SClW4pl": {
+  "index": 7,
+  "verdict": "suspicious",
+  "confidence": 75,
+  "reasons": [
+   "個人ブログや無関係なサイトのドメインが使われています。",
+   "「review/」というパスの後にランダムな文字列があり、フィッシングの誘導に使われる可能性があります。"
+  ],
+  "batch_seconds": 2.84
+ },
+ "hxxps://allegrolokalnie[.]o90321[.]sbs": {
+  "index": 8,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "「Allegro Lokalnie」を騙る偽のURLです。",
+   "正規サービスとは無関係の怪しいドメインが使用されています。"
+  ],
+  "impersonated_brand": "Allegro Lokalnie",
+  "batch_seconds": 2.84
+ },
+ "hxxp://allegrolokalnie[.]rockkeen[.]sbs": {
+  "index": 9,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "「Allegro Lokalnie」の名前を悪用した詐欺サイトです。",
+   "安全ではない無料系の怪しいドメインが使われています。"
+  ],
+  "impersonated_brand": "Allegro Lokalnie",
+  "batch_seconds": 2.84
+ },
+ "hxxps://jinggongdq[.]cfd/review/dab9KHiB": {
+  "index": 10,
+  "verdict": "suspicious",
+  "confidence": 75,
+  "reasons": [
+   "ドメイン名が企業の名前と一致していません。",
+   "不審な「.cfd」ドメインが使われており、注意が必要です。"
+  ],
+  "batch_seconds": 2.84
+ },
+ "hxxps://bootsbase[.]com/XXQENCdRlD[.]xyz": {
+  "index": 1,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "正規のブランド名と関係のないドメイン名が使われています。",
+   "不審な文字列や怪しいトップレベルドメイン（.xyz）が使われています。"
+  ],
+  "impersonated_brand": "Unknown",
+  "batch_seconds": 4.23
+ },
+ "hxxps://allegro-lokalnie[.]267-65[.]top/": {
+  "index": 2,
+  "verdict": "phishing",
+  "confidence": 98,
+  "reasons": [
+   "有名なオークションサイトの名前が含まれていますが、公式ドメインではありません。",
+   "怪しいトップレベルドメイン（.top）が使われています。"
+  ],
+  "impersonated_brand": "Allegro",
+  "batch_seconds": 4.23
+ },
+ "hxxps://espace-fr03[.]com/5tynbei": {
+  "index": 3,
+  "verdict": "suspicious",
+  "confidence": 80,
+  "reasons": [
+   "意味不明なパスが含まれており、正規のサービス名と結びつきません。",
+   "ドメインが不審で、安全性が確認できません。"
+  ],
+  "impersonated_brand": "Unknown",
+  "batch_seconds": 4.23
+ },
+ "hxxps://yongzhiqi[.]com/?email=phish@phishing[.]com&amp;token=uE6h1EutVRFtHsgID6sRuz8nvXfOKWML": {
+  "index": 4,
+  "verdict": "phishing",
+  "confidence": 90,
+  "reasons": [
+   "メールアドレスやトークンがパラメータとして含まれており、個人情報を狙う典型的な形です。",
+   "ドメイン名が個人名のような文字列で、企業公式のページではありません。"
+  ],
+  "impersonated_brand": "Unknown",
+  "batch_seconds": 4.23
+ },
+ "hxxp://schemas-portaledge[.]calendar[.]microsoftsolutions[.]hccspead[.]com": {
+  "index": 5,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "マイクロソフトの社名が含まれていますが、無関係な長いサブドメインが悪用されています。",
+   "公式のドメイン構造になっていません。"
+  ],
+  "impersonated_brand": "Microsoft",
+  "batch_seconds": 4.23
+ },
+ "hxxps://www[.]zinsmehrmorketse[.]net/": {
+  "index": 6,
+  "verdict": "phishing",
+  "confidence": 90,
+  "reasons": [
+   "ランダムな文字列のような不審なドメイン名が使われています。",
+   "怪しいトップレベルドメイン（.net）の変種が使われています。"
+  ],
+  "impersonated_brand": "Unknown",
+  "batch_seconds": 4.23
+ },
+ "hxxps://cdn[.]ampproject[.]org/c/s/lien-desouscription[.]com?campaign=svpjusteunpeuinbox": {
+  "index": 7,
+  "verdict": "suspicious",
+  "confidence": 85,
+  "reasons": [
+   "AMPプロジェクトの転送サービスを利用して別の怪しいサイトへ誘導しようとしています。",
+   "遷移先のドメインが不審です。"
+  ],
+  "impersonated_brand": "Unknown",
+  "batch_seconds": 4.23
+ },
+ "hxxp://allegrolokalnie[.]un3[.]sbs/oait8fsaw4": {
+  "index": 8,
+  "verdict": "phishing",
+  "confidence": 98,
+  "reasons": [
+   "アレグロというサービス名に似せた偽サイトです。",
+   "怪しいトップレベルドメイン（.sbs）が使われています。"
+  ],
+  "impersonated_brand": "Allegro",
+  "batch_seconds": 4.23
+ },
+ "hxxps://servicepassist-online[.]com/": {
+  "index": 9,
+  "verdict": "suspicious",
+  "confidence": 80,
+  "reasons": [
+   "サポートアシストを装った名前ですが、公式のドメインではありません。",
+   "スペルが不自然で、フィッシングサイトの可能性があります。"
+  ],
+  "impersonated_brand": "Unknown",
+  "batch_seconds": 4.23
+ },
+ "hxxps://pianochn[.]cfd/review/guJSsK1o": {
+  "index": 10,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "怪しいトップレベルドメイン（.cfd）が使われています。",
+   "URLの構造が不自然で、個人情報を盗む目的の可能性があります。"
+  ],
+  "impersonated_brand": "Unknown",
+  "batch_seconds": 4.23
+ },
+ "hxxps://www[.]hainakangran[.]com/MyJCB/Webmasters/UP_apps/Login": {
+  "index": 1,
+  "verdict": "phishing",
+  "confidence": 100,
+  "reasons": [
+   "JCBのログイン画面を装っていますが、公式ドメインではありません。",
+   "全く関係のない外国の個人ドメインが使われています。"
+  ],
+  "impersonated_brand": "JCB",
+  "batch_seconds": 3.31
+ },
+ "hxxps://saisota[.]top-thai[.]com/aqfko-poinat-login/": {
+  "index": 2,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "URLの文字列にログインを意味する言葉が含まれていますが、ドメインが不審です。",
+   "正規のサービスとは無関係の怪しいサブドメインが使われています。"
+  ],
+  "impersonated_brand": "不明",
+  "batch_seconds": 3.31
+ },
+ "hxxps://pairs[.]lvbykui[.]com/": {
+  "index": 3,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "マッチングアプリの名称が含まれていますが、公式のドメインではありません。",
+   "見知らぬ文字列のサブドメインとドメインが使われています。"
+  ],
+  "impersonated_brand": "Pairs",
+  "batch_seconds": 3.31
+ },
+ "hxxps://www[.]cpygl[.]com/Primes/Login/Singin/APP/servers/openid/return_to=3A2F/?__eat=1751c1f1ddc27ecd#/index": {
+  "index": 4,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "ログインページを装った複雑なパスになっていますが、ドメインが全く異なります。",
+   "企業を偽装するための偽のURL構造です。"
+  ],
+  "impersonated_brand": "不明",
+  "batch_seconds": 3.31
+ },
+ "hxxps://ijabkabul[.]com/": {
+  "index": 5,
+  "verdict": "suspicious",
+  "confidence": 80,
+  "reasons": [
+   "ドメイン名がブランド名や一般的なサービス名と一致しません。",
+   "どのような目的のサイトかURLからは判断できません。"
+  ],
+  "batch_seconds": 3.31
+ },
+ "hxxps://wpspeech[.]com/go/0PL8ZLMLm4": {
+  "index": 6,
+  "verdict": "suspicious",
+  "confidence": 75,
+  "reasons": [
+   "リダイレクト用のパスが含まれており、外部のサイトへ誘導される可能性があります。",
+   "通常の企業サイトではない怪しい構成をしています。"
+  ],
+  "batch_seconds": 3.31
+ },
+ "hxxps://login[.]acc[.]rak[.]uten-ssoid[.]com/sso/login/authorize": {
+  "index": 7,
+  "verdict": "phishing",
+  "confidence": 100,
+  "reasons": [
+   "「rakuten」の文字に不自然なハイフンが含まれています。",
+   "楽天を装った巧妙なフィッシング用のドメインです。"
+  ],
+  "impersonated_brand": "楽天",
+  "batch_seconds": 3.31
+ },
+ "hxxps://www[.]primes[.]01lan[.]com/Primes/Login/Singin/APP/servers/openid/return_to=3A2F": {
+  "index": 8,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "特定のサービスを装ったログイン用のパスが含まれていますが、ドメインが怪しいです。",
+   "公式ではない第三者のサーバーが使われています。"
+  ],
+  "impersonated_brand": "不明",
+  "batch_seconds": 3.31
+ },
+ "hxxps://dmyks[.]xevuqan[.]com/poinntot/": {
+  "index": 9,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "ポイントなどを意味する単語が含まれていますが、ドメインが不審です。",
+   "個人情報を入力させるための偽サイトの可能性が高いです。"
+  ],
+  "batch_seconds": 3.31
+ },
+ "hxxps://www[.]visioncollegenbd[.]com/": {
+  "index": 10,
+  "verdict": "suspicious",
+  "confidence": 80,
+  "reasons": [
+   "学校名を思わせる文字列ですが、正規のドメインかどうか確認できません。",
+   "信頼性の低いドメインが使用されています。"
+  ],
+  "batch_seconds": 3.31
+ },
+ "hxxps://o8p2bq[.]info/srantvpp/": {
+  "index": 1,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "正規のサービスとは全く関係のない不審なドメインが使われています。",
+   "URLの文字列がランダムで、フィッシングサイト特有の構成になっています。"
+  ],
+  "impersonated_brand": "不明",
+  "batch_seconds": 3.93
+ },
+ "hxxps://eki-net[.]wudixian[.]com/cuexgdim": {
+  "index": 2,
+  "verdict": "phishing",
+  "confidence": 98,
+  "reasons": [
+   "「eki-net」という名前が含まれていますが、公式のドメインではありません。",
+   "全く関係のない海外の無料ドメインや怪しいサブドメインが悪用されています。"
+  ],
+  "impersonated_brand": "えきねっと",
+  "batch_seconds": 3.93
+ },
+ "hxxps://nourmgw[.]com/topics/plpnwrzrvs": {
+  "index": 3,
+  "verdict": "phishing",
+  "confidence": 90,
+  "reasons": [
+   "ドメイン名がランダムな英字の羅列になっており、企業の公式サイトではありません。",
+   "パスワードなどを盗み取るための偽サイトの可能性があります。"
+  ],
+  "impersonated_brand": "不明",
+  "batch_seconds": 3.93
+ },
+ "hxxps://qudongkeji[.]com/content/mrbuqugajk": {
+  "index": 4,
+  "verdict": "phishing",
+  "confidence": 90,
+  "reasons": [
+   "サービス名を表さない無関係なドメイン名が使用されています。",
+   "URLの構造が典型的な詐欺サイトの特徴を示しています。"
+  ],
+  "impersonated_brand": "不明",
+  "batch_seconds": 3.93
+ },
+ "hxxps://spv[.]manhattanfamilyattorneys[.]com/": {
+  "index": 5,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "法律事務所のドメイン名の一部が使われていますが、全く関係のないサービスを装っている可能性が高いです。",
+   "URLのパスやサブドメインの構成が不自然です。"
+  ],
+  "impersonated_brand": "不明",
+  "batch_seconds": 3.93
+ },
+ "hxxps://37watch[.]com/xserver-webmail-service[.]php?id=info@example[.]com": {
+  "index": 6,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "「xserver」という有名なサービス名を騙っていますが、公式のドメインではありません。",
+   "メールのログイン画面を装って個人情報を盗み取る手口です。"
+  ],
+  "impersonated_brand": "エックスサーバー",
+  "batch_seconds": 3.93
+ },
+ "hxxps://snois[.]shop/bldsbWdP/": {
+  "index": 7,
+  "verdict": "phishing",
+  "confidence": 90,
+  "reasons": [
+   "ショップを装った怪しいドメイン名が使われています。",
+   "URLがランダムな文字列を含んでおり、安全にアクセスできません。"
+  ],
+  "impersonated_brand": "不明",
+  "batch_seconds": 3.93
+ },
+ "hxxps://rtju63[.]pattihomer[.]shop/7owkc3tu2xs8ry92?_t=MTc4ODMxMzQyMDQ4NTpyZ21obHd5MjphYzFmNzU3Yw==": {
+  "index": 8,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "長くて複雑なパラメータやランダムなサブドメインが悪用されています。",
+   "正規の企業を装った典型的なフィッシングサイトのURLです。"
+  ],
+  "impersonated_brand": "不明",
+  "batch_seconds": 3.93
+ },
+ "hxxps://wtlfn9gv[.]bikingup[.]com/0902/RsEdQetvOSFaycWVTCHf3Ci93B_Fy1QkfQ79xYDY8IacFrkVTj1aNNYGKXQne2TetNLZcbWxmeoK3jWX1SETiJgcMbfMp9IlF_FPVsyvQHLtazGQruEGIEW9qwYXm-xbHx07t2qPhrbskmCrvrJZBAcvQ7CPtno7hGNIxDG59qGEVZAB-Sj1T0aW8rpOAAGDf0-Onarlf5YY-VANGvTjup2j5RBUT-I3s_UYMdL3WpZE_vGIYiPhG1bCqg/login": {
+  "index": 9,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "URLの末尾に「login」が含まれており、ログイン情報を盗み取る目的で作られています。",
+   "企業名と一致しない無関係なドメインが使用されています。"
+  ],
+  "impersonated_brand": "不明",
+  "batch_seconds": 3.93
+ },
+ "hxxps://jrepointwe-ekinet[.]help/jrepoint-update": {
+  "index": 10,
+  "verdict": "phishing",
+  "confidence": 99,
+  "reasons": [
+   "「jrepoint」や「ekinet」という有名サービスの名前を組み合わせて信用させようとしています。",
+   "公式のドメインではなく、詐欺目的で作られた偽のURLです。"
+  ],
+  "impersonated_brand": "JR東日本（JRE POINT・えきねっと）",
+  "batch_seconds": 3.93
+ },
+ "hxxps://zs6w8zmi[.]xyz/TITqFyWi/": {
+  "index": 1,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "URLがランダムな文字列のドメインを使用しているため。",
+   "正規の企業やサービスのドメインと一致していないため。"
+  ],
+  "batch_seconds": 4.7
+ },
+ "hxxps://ntskc[.]baobei178[.]com/": {
+  "index": 2,
+  "verdict": "phishing",
+  "confidence": 90,
+  "reasons": [
+   "ドメイン名がブランド名と関係のない無関係な文字列であるため。"
+  ],
+  "batch_seconds": 4.7
+ },
+ "hxxps://v-lsa[.]mojafasada[.]com/skdmcuj": {
+  "index": 3,
+  "verdict": "phishing",
+  "confidence": 90,
+  "reasons": [
+   "ドメインが不審な海外の無料・サブドメインサービスのものとみられるため。"
+  ],
+  "batch_seconds": 4.7
+ },
+ "hxxps://saison-card[.]lzdzzz[.]com/HFhhNIyo-login/": {
+  "index": 4,
+  "verdict": "phishing",
+  "confidence": 99,
+  "reasons": [
+   "URLにセゾンカードの名前が含まれているが、ドメインが全く関係のない文字列であるため。",
+   "有名ブランドを騙る典型的な詐欺の手口であるため。"
+  ],
+  "impersonated_brand": "クレディセゾン",
+  "batch_seconds": 4.7
+ },
+ "hxxps://ekinet-jrepointuib[.]help/login_page": {
+  "index": 5,
+  "verdict": "phishing",
+  "confidence": 99,
+  "reasons": [
+   "「ekinet」や「jrepoint」という名前が入っているが、公式のドメインではないため。",
+   "怪しいドメインを使ってログインさせようとしているため。"
+  ],
+  "impersonated_brand": "JR東日本（えきねっと・JRE POINT）",
+  "batch_seconds": 4.7
+ },
+ "hxxps://cnzhongmao[.]com/content/ojhwdrpxsl": {
+  "index": 6,
+  "verdict": "suspicious",
+  "confidence": 75,
+  "reasons": [
+   "個人のブログや無関係な企業のドメインのようで、安全性に疑問があるため。"
+  ],
+  "batch_seconds": 4.7
+ },
+ "hxxps://ekinet-jrepointuin[.]help/login_page": {
+  "index": 7,
+  "verdict": "phishing",
+  "confidence": 99,
+  "reasons": [
+   "JRのサービス名に似せた文字列が含まれているが、ドメインが不審なため。",
+   "個人情報を盗み出すための偽サイトである可能性が非常に高いため。"
+  ],
+  "impersonated_brand": "JR東日本（えきねっと・JRE POINT）",
+  "batch_seconds": 4.7
+ },
+ "hxxps://alsvk[.]info/0eg1vw-21fus": {
+  "index": 8,
+  "verdict": "phishing",
+  "confidence": 90,
+  "reasons": [
+   "URLの文字列が不規則で、一般的な企業の公式URLに見えないため。"
+  ],
+  "batch_seconds": 4.7
+ },
+ "hxxps://wenshengspring[.]com/read/wcaekqblym": {
+  "index": 9,
+  "verdict": "suspicious",
+  "confidence": 75,
+  "reasons": [
+   "ドメイン名が通常の企業サイトやサービス名と一致せず、不審な点があるため。"
+  ],
+  "batch_seconds": 4.7
+ },
+ "hxxps://aerateci[.]com/kIKGG5sd/": {
+  "index": 10,
+  "verdict": "phishing",
+  "confidence": 90,
+  "reasons": [
+   "意味のないランダムな文字列のドメインを使用しており、信頼性が低いため。"
+  ],
+  "batch_seconds": 4.7
+ },
+ "hxxps://qbrd9[.]info/319698976150": {
+  "index": 1,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "URLが意味不明な文字列の無料ドメインを使用しています。",
+   "正規の企業やサービスの公式サイトではありません。"
+  ],
+  "impersonated_brand": "不明",
+  "batch_seconds": 5.12
+ },
+ "hxxps://news-eonet[.]com/eowebmail[.]eonet[.]jp/": {
+  "index": 2,
+  "verdict": "phishing",
+  "confidence": 90,
+  "reasons": [
+   "「eonet」という有名な通信サービス名が含まれていますが、公式ドメインではありません。",
+   "不審なドメイン構造を使って本物に見せかけています。"
+  ],
+  "impersonated_brand": "eo光（ケイ・オプティコム）",
+  "batch_seconds": 5.12
+ },
+ "hxxps://oricohlin[.]eak5qx[.]info/iricyygen": {
+  "index": 3,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "「oricoh」など有名企業に似せた文字が含まれていますが、関係のないドメインです。",
+   "URLの形が怪しく、詐欺サイトの特徴に一致しています。"
+  ],
+  "impersonated_brand": "リコー",
+  "batch_seconds": 5.12
+ },
+ "hxxps://lzxscx[.]com/vKLxIduP/": {
+  "index": 4,
+  "verdict": "phishing",
+  "confidence": 90,
+  "reasons": [
+   "意味のないランダムな英字の組み合わせが使われています。",
+   "正規のサービスを装うための使い捨てドメインの可能性があります。"
+  ],
+  "impersonated_brand": "不明",
+  "batch_seconds": 5.12
+ },
+ "hxxps://my-account-jp3[.]h-giken[.]com/login": {
+  "index": 5,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "「my-account」や「login」という言葉で警戒心を薄れさせています。",
+   "ドメイン名が全く関係のない会社の名前になっています。"
+  ],
+  "impersonated_brand": "不明",
+  "batch_seconds": 5.12
+ },
+ "hxxps://qqyyhl[.]com/content/wrlmibesli": {
+  "index": 6,
+  "verdict": "phishing",
+  "confidence": 90,
+  "reasons": [
+   "不規則なアルファベットの並びで、信頼性のあるドメインではありません。",
+   "個人情報を盗み取る目的のサイトである可能性が高いです。"
+  ],
+  "impersonated_brand": "不明",
+  "batch_seconds": 5.12
+ },
+ "hxxps://wraith[.]cfd/screen/#/index": {
+  "index": 7,
+  "verdict": "phishing",
+  "confidence": 90,
+  "reasons": [
+   "セキュリティ上危険な無料の拡張子が使われています。",
+   "公式のサービスとは無関係の怪しいURLです。"
+  ],
+  "impersonated_brand": "不明",
+  "batch_seconds": 5.12
+ },
+ "hxxps://nomoreworkgroup[.]com/HXjsjiUE/": {
+  "index": 8,
+  "verdict": "phishing",
+  "confidence": 90,
+  "reasons": [
+   "ドメイン名が一般的なサービス名と一致していません。",
+   "不正なログイン画面などに誘導されるおそれがあります。"
+  ],
+  "impersonated_brand": "不明",
+  "batch_seconds": 5.12
+ },
+ "hxxps://xxxab[.]top/jp": {
+  "index": 9,
+  "verdict": "phishing",
+  "confidence": 90,
+  "reasons": [
+   "「.top」などの安価なトップレベルドメインは詐欺によく使われます。",
+   "「jp」をつけて日本向けを装っていますが公式ではありません。"
+  ],
+  "impersonated_brand": "不明",
+  "batch_seconds": 5.12
+ },
+ "hxxps://www[.]primes[.]jyaywk[.]com/Primes/Login/Singin/APP/servers/openid/return_to=3A2F": {
+  "index": 10,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "URLが非常に長く、複雑なパスで本物っぽく偽装しています。",
+   "ドメイン名が企業の名前と全く関係のない文字列です。"
+  ],
+  "impersonated_brand": "不明",
+  "batch_seconds": 5.12
+ },
+ "hxxps://zgxrwndp[.]cfd/orico/#/index": {
+  "index": 1,
+  "verdict": "phishing",
+  "confidence": 99,
+  "reasons": [
+   "オリコのサービス名が含まれていますが、ドメインが全く関係のない文字列になっています。",
+   "怪しい海外のトップレベルドメイン（.cfd）が悪用されています。"
+  ],
+  "impersonated_brand": "オリコ",
+  "batch_seconds": 2.94
+ },
+ "hxxps://dbomv[.]info/snfyx426": {
+  "index": 2,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "URLのドメイン部分が不審なランダム文字列になっています。",
+   "正規の企業サイトとは似ても似つかない怪しいURLです。"
+  ],
+  "batch_seconds": 2.94
+ },
+ "hxxps://www[.]gnjhy[.]com/MyJCB/Webmasters/UP_apps/Login": {
+  "index": 3,
+  "verdict": "phishing",
+  "confidence": 99,
+  "reasons": [
+   "JCBのログイン画面を装っていますが、公式ドメインではありません。",
+   "ドメイン名がJCBとは無関係な文字列になっています。"
+  ],
+  "impersonated_brand": "JCB",
+  "batch_seconds": 2.94
+ },
+ "hxxps://jrepointuix-ekinet[.]help/login_page": {
+  "index": 4,
+  "verdict": "phishing",
+  "confidence": 99,
+  "reasons": [
+   "JRE POINTやえきねっとを装っていますが、公式のドメインではありません。",
+   "「.help」という見慣れないドメインが使われており、偽サイトの特徴に一致します。"
+  ],
+  "impersonated_brand": "JRE POINT / えきねっと",
+  "batch_seconds": 2.94
+ },
+ "hxxps://phorvantheli[.]cfd/screen/#/index": {
+  "index": 5,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "ドメインが完全に無関係な文字列であり、信頼性がありません。",
+   "怪しいトップレベルドメイン（.cfd）が使用されています。"
+  ],
+  "batch_seconds": 2.94
+ },
+ "hxxps://photomekong[.]com/": {
+  "index": 6,
+  "verdict": "suspicious",
+  "confidence": 70,
+  "reasons": [
+   "ドメイン名が一般的なサービス名と一致せず、どのような組織のページか判別できません。",
+   "安全性が確認できないため注意が必要です。"
+  ],
+  "batch_seconds": 2.94
+ },
+ "hxxps://dbiur[.]info/hbuq8rk4vxa7": {
+  "index": 7,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "意味のないランダムな文字列がドメインに使われています。",
+   "個人情報を入力させるための典型的なフィッシングURLの形をしています。"
+  ],
+  "batch_seconds": 2.94
+ },
+ "hxxps://dagayc[.]com/qjuCMYCA/": {
+  "index": 8,
+  "verdict": "suspicious",
+  "confidence": 70,
+  "reasons": [
+   "ドメイン名が短くランダムに見え、正規の企業サイトとしては不自然です。",
+   "詳細なサービス内容がURLから判断できません。"
+  ],
+  "batch_seconds": 2.94
+ },
+ "hxxps://systems-etc-meisai[.]help/_etc_login": {
+  "index": 9,
+  "verdict": "phishing",
+  "confidence": 99,
+  "reasons": [
+   "ETCの利用明細サービスを装っていますが、公式ドメインではありません。",
+   "「.help」という不審なドメインが使われています。"
+  ],
+  "impersonated_brand": "ETC",
+  "batch_seconds": 2.94
+ },
+ "hxxps://jrepointud-ekinet[.]help/jrepoint-update": {
+  "index": 10,
+  "verdict": "phishing",
+  "confidence": 99,
+  "reasons": [
+   "JRE POINTのアップデートを騙る偽サイトです。",
+   "公式のドメインではなく、怪しい「.help」ドメインが悪用されています。"
+  ],
+  "impersonated_brand": "JRE POINT",
+  "batch_seconds": 2.94
+ },
+ "hxxps://www[.]hzhlhw[.]com/Primes/Login/Singin/APP/servers/openid/return_to=3A2F": {
+  "index": 1,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "URLのドメインが関係のない文字列になっており、正規のサービスと一致していません。",
+   "ログインページを装って個人情報を盗み取ろうとする典型的な不審なパスが含まれています。"
+  ],
+  "impersonated_brand": "Unknown",
+  "batch_seconds": 5.81
+ },
+ "hxxps://servicenoply[.]com/go/s1q7k9dfr456lizyh98w": {
+  "index": 2,
+  "verdict": "suspicious",
+  "confidence": 85,
+  "reasons": [
+   "無関係なランダムな文字列のドメインが使われています。",
+   "不審なリダイレクト用のパスが含まれています。"
+  ],
+  "batch_seconds": 5.81
+ },
+ "hxxps://ypxlu[.]com/view/alGjbfpvBs": {
+  "index": 3,
+  "verdict": "suspicious",
+  "confidence": 80,
+  "reasons": [
+   "信頼性の低い無料または使い捨てのドメイン形式です。",
+   "URLのパス部分が意味不明な文字列になっています。"
+  ],
+  "batch_seconds": 5.81
+ },
+ "hxxps://c4kmk[.]info/snfyx426": {
+  "index": 4,
+  "verdict": "suspicious",
+  "confidence": 80,
+  "reasons": [
+   "ドメイン名が不規則な文字列であり、正規企業のサイトではありません。",
+   "URLの構造が詐欺サイトでよく使われるものに似ています。"
+  ],
+  "batch_seconds": 5.81
+ },
+ "hxxps://tjqrlp[.]com/read/mrcwkgbseq": {
+  "index": 5,
+  "verdict": "suspicious",
+  "confidence": 80,
+  "reasons": [
+   "ドメインがアルファベットのランダムな羅列になっています。",
+   "正規の企業やサービス名が含まれていません。"
+  ],
+  "batch_seconds": 5.81
+ },
+ "hxxps://crowneplazachangshu[.]com/iqbnxpnw/": {
+  "index": 6,
+  "verdict": "suspicious",
+  "confidence": 75,
+  "reasons": [
+   "実在するホテルなどの名前が含まれていますが、公式のドメインと一致しているか怪しいです。",
+   "URLの末尾に不審なパスが続いています。"
+  ],
+  "impersonated_brand": "Crowne Plaza",
+  "batch_seconds": 5.81
+ },
+ "hxxps://ofhbf[.]info/246128": {
+  "index": 7,
+  "verdict": "suspicious",
+  "confidence": 80,
+  "reasons": [
+   "不審なドメイン名が使われています。",
+   "数字だけのパスがあり、フィッシングの誘導先として怪しいです。"
+  ],
+  "batch_seconds": 5.81
+ },
+ "hxxps://champchampchamp[.]com/VDrMSmEA/": {
+  "index": 8,
+  "verdict": "suspicious",
+  "confidence": 80,
+  "reasons": [
+   "ドメイン名が繰り返しの文字列で不自然です。",
+   "正規のサービスを装った詐欺に使われる可能性があります。"
+  ],
+  "batch_seconds": 5.81
+ },
+ "hxxps://jrepointod-ekinet[.]help/jrepoint-update": {
+  "index": 9,
+  "verdict": "phishing",
+  "confidence": 99,
+  "reasons": [
+   "JR東日本の「JRE POINT」や「えきねっと」を巧妙に真似た偽ドメインです。",
+   "「update」という言葉を使ってユーザーを焦らせ、個人情報やパスワードを盗もうとしています。"
+  ],
+  "impersonated_brand": "JRE POINT / えきねっと",
+  "batch_seconds": 5.81
+ },
+ "hxxps://ahaqsyfj[.]com/content/vieftfksyx": {
+  "index": 10,
+  "verdict": "suspicious",
+  "confidence": 80,
+  "reasons": [
+   "意味を持たないランダムな文字列のドメインです。",
+   "安全性が確認できない不審なURLです。"
+  ],
+  "batch_seconds": 5.81
+ },
+ "hxxps://lb68yu[.]info/348166693567": {
+  "index": 1,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "URLのドメインが完全にランダムな文字列であり、正規のサービス名が含まれていません。",
+   "不審なドメインを使った典型的な詐欺サイトのURLの形をしています。"
+  ],
+  "batch_seconds": 5.51
+ },
+ "hxxps://www[.]primes[.]anewhealthy[.]com/Primes/Login/Singin/APP/servers/openid/return_to=3A2F": {
+  "index": 2,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "Amazonプライムを装ったURLですが、ドメインが関係のない文字列になっています。",
+   "正規のAmazonのドメインではありません。"
+  ],
+  "impersonated_brand": "Amazon",
+  "batch_seconds": 5.51
+ },
+ "hxxps://kdidi[.]mjpoo[.]com/login?route=rrdi&id=271344350": {
+  "index": 3,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "KDDIを装っていますが、ドメインが全く関係のない会社のものになっています。",
+   "偽のログイン画面に誘導して個人情報を盗む目的の可能性が高いです。"
+  ],
+  "impersonated_brand": "KDDI",
+  "batch_seconds": 5.51
+ },
+ "hxxps://po3lty[.]info/recruitment/3RE6SDSSG6": {
+  "index": 4,
+  "verdict": "phishing",
+  "confidence": 90,
+  "reasons": [
+   "不審なドメイン名が使われており、正規の企業のサイトではありません。",
+   "URLの構造がフィッシングサイトの特徴に一致しています。"
+  ],
+  "batch_seconds": 5.51
+ },
+ "hxxps://dnjv1rki[.]xyz/iFJordQO/": {
+  "index": 5,
+  "verdict": "phishing",
+  "confidence": 90,
+  "reasons": [
+   "信頼性の低い拡張子のドメインが使われています。",
+   "URLから正規の企業やサービスを特定できません。"
+  ],
+  "batch_seconds": 5.51
+ },
+ "hxxps://davidsmin[.]com/ciakjgeagh/": {
+  "index": 6,
+  "verdict": "phishing",
+  "confidence": 90,
+  "reasons": [
+   "意味のない文字列のパスが含まれており、フィッシングサイトによく見られる特徴があります。",
+   "正規のサービス公式のドメインではありません。"
+  ],
+  "batch_seconds": 5.51
+ },
+ "hxxps://aihythim[.]com/poptjpdaf8": {
+  "index": 7,
+  "verdict": "phishing",
+  "confidence": 90,
+  "reasons": [
+   "不自然なドメイン名が使用されており、安全性が確認できません。",
+   "個人情報を入力させるための偽サイトである可能性が高いです。"
+  ],
+  "batch_seconds": 5.51
+ },
+ "hxxps://ockvv[.]info/snfyx426": {
+  "index": 8,
+  "verdict": "phishing",
+  "confidence": 90,
+  "reasons": [
+   "ドメイン名が不審であり、既知の正当なサービスと一致しません。",
+   "詐欺目的で作られた可能性が高いURLです。"
+  ],
+  "batch_seconds": 5.51
+ },
+ "hxxps://kuronekoyamato-jp[.]site/app/index[.]php": {
+  "index": 9,
+  "verdict": "phishing",
+  "confidence": 98,
+  "reasons": [
+   "クロネコヤマト（ヤマト運輸）を装ったドメインですが、公式のものではありません。",
+   "不在通知などを装って偽のサイトに誘導し、個人情報を盗む手口の典型です。"
+  ],
+  "impersonated_brand": "ヤマト運輸",
+  "batch_seconds": 5.51
+ },
+ "hxxps://www[.]prime[.]lagmm[.]com/Primes/Login/Singin/APP/servers/openid/return_to=3A2F": {
+  "index": 10,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "Amazonプライムを模したURLですが、ドメインが正規のAmazonとは全く異なります。",
+   "ログイン情報を盗み出すための偽サイトです。"
+  ],
+  "impersonated_brand": "Amazon",
+  "batch_seconds": 5.51
+ }
+}
