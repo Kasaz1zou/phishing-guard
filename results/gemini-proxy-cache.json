@@ -531,5 +531,138 @@
   ],
   "impersonated_brand": "Clara",
   "seconds": 3.1
+ },
+ "hxxps://www[.]friv[.]com/z/assets/fonts/frivFont[.]woff": {
+  "verdict": "legitimate",
+  "confidence": 90,
+  "reasons": [
+   "URLのパスがフォントファイルを指しており、ウェブサイトの装飾用リソースであるため。",
+   "有名なオンラインゲームサイトである「friv.com」の正式なドメインが使われているため。",
+   "個人情報やパスワードを不審に入力させるようなログイン画面ではないため。"
+  ],
+  "impersonated_brand": "Friv",
+  "seconds": 1.88
+ },
+ "hxxps://www[.]excite[.]co[.]jp:443/news/article/SportsHochi_20261214_OHT1T51113/": {
+  "verdict": "legitimate",
+  "confidence": 90,
+  "reasons": [
+   "ドメインが「excite.co.jp」であり、日本の有名な検索・情報サイトであるエキサイトの正規のドメインと一致しています。",
+   "URLの構造がニュース記事のパスになっており、不審な文字列や偽装の形跡が見当たりません。"
+  ],
+  "impersonated_brand": "Excite",
+  "seconds": 0.09
+ },
+ "hxxps://snois[.]shop/bldsbWdP/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "企業の正式なドメインとは全く異なる怪しいドメイン名が使われています。",
+   "URLの文字列がランダムな組み合わせになっており、安全なサイトの特徴が見られません。",
+   "よくある有名サービスを騙る詐欺サイトの典型的なURLパターンです。"
+  ],
+  "impersonated_brand": "Unknown",
+  "seconds": 0.1
+ },
+ "hxxps://www[.]vijesti[.]me/bbc/840992/sta-je-stanje-toka-i-zasto-moze-da-bude-kljucno-za-srecu": {
+  "verdict": "legitimate",
+  "confidence": 90,
+  "reasons": [
+   "ドメインがモンテネグロの有名なニュースサイト「vijesti.me」のものと一致しています。",
+   "URLのパスに含まれている単語は通常のニュース記事のタイトルであり、不審な点はありません。"
+  ],
+  "impersonated_brand": "none",
+  "seconds": 1.39
+ },
+ "hxxps://sjltwy[.]com/?email=phish@phishing[.]com&amp;token=gcJiUbIGI3war6FcD0kxlbZdtE8NOc2o": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "正規の企業のURLとは全く異なる不審なドメイン名が使われています。",
+   "メールアドレスやトークンがURLに含まれており、個人情報を不正に収集する目的の可能性があります。"
+  ],
+  "seconds": 0.25
+ },
+ "hxxps://szdiaosudaoju[.]cfd/review/oXrfd8Zt": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "怪しい無料のドメインが使われており、大手企業やサービスの公式URLではありません。",
+   "URLの文字列がランダムな英数字で構成されており、正規のサービスではあり得ない形をしています。"
+  ],
+  "impersonated_brand": "不明",
+  "seconds": 0.26
+ },
+ "hxxps://mondial-transports[.]com/": {
+  "verdict": "suspicious",
+  "confidence": 50,
+  "reasons": [
+   "ページの内容が取得できず、安全性を確認できません。",
+   "ドメイン名が一般的なものであり、特定の有名企業やサービス名が含まれていません。"
+  ],
+  "seconds": 0.12
+ },
+ "hxxps://9-160-34-35[.]cprapid[.]com/it/update[.]php?38rd7dr54jqf3fc9wx55": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "正規の企業のドメイン名ではなく、見知らぬサーバーのURLが使われています。",
+   "URLがIPアドレスやランダムな文字列の組み合わせになっており、不自然です。",
+   "アカウントの更新を急かして個人情報を盗み取ろうとする典型的な手口です。"
+  ],
+  "impersonated_brand": "IT service",
+  "seconds": 0.09
+ },
+ "hxxps://zxhled[.]cfd/review/EoLDRls4": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "ドメインの文字列が大手企業の公式なものと全く関係がないため。",
+   "聞き慣れない不審なトップレベルドメイン（.cfd）が使われているため。"
+  ],
+  "impersonated_brand": "不明",
+  "seconds": 0.13
+ },
+ "hxxps://click[.]millionify[.]com/semrush": {
+  "verdict": "suspicious",
+  "confidence": 85,
+  "reasons": [
+   "URLのドメインがSemrushの公式のものではなく、見慣れない広告やリダイレクト用のようなドメインになっています。",
+   "正規のサービス名がURLのパス部分に含まれていますが、ドメイン自体が無関係なサードパーティのものなので偽装の可能性があります。"
+  ],
+  "impersonated_brand": "Semrush",
+  "seconds": 0.15
+ },
+ "hxxps://ctwyue[.]cfd/review/GackiKss": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "ドメイン名が「.cfd」という見慣れないもので、有名企業の公式サイトとは全く異なります。",
+   "URLの文字列が不自然で、正規のサービス名やブランド名が含まれていません。",
+   "個人情報やパスワードを盗み取るための怪しい偽サイトの可能性が高いです。"
+  ],
+  "impersonated_brand": "不明",
+  "seconds": 0.16
+ },
+ "hxxps://cadunico[.]duckdns[.]org/": {
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "有名な企業の名前とは全く関係のない無料のドメインが使われています。",
+   "セキュリティで危険だと言われることが多い「duckdns.org」というサービスが使われています。",
+   "URLの形が本物の企業のものではなく、パスワードを盗むための偽サイトの特徴に当てはまります。"
+  ],
+  "impersonated_brand": "不明",
+  "seconds": 0.11
+ },
+ "hxxps://cultureandtrade[.]com/review/euOsberH": {
+  "verdict": "phishing",
+  "confidence": 90,
+  "reasons": [
+   "企業の公式サイトとは全く異なる不審なドメイン名が使われています。",
+   "URLのパス部分が無意味な文字列になっており、典型的な詐欺サイトの構成です。"
+  ],
+  "impersonated_brand": "Unknown",
+  "seconds": 0.12
  }
 }
