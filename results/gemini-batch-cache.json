@@ -1895,5 +1895,108 @@
   ],
   "impersonated_brand": "不明",
   "batch_seconds": 7.03
+ },
+ "hxxps://ekinet-jrepointuwn[.]help/login_page": {
+  "index": 1,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "JR東日本のサービス名を騙っていますが、公式ではない怪しいドメインが使われています。",
+   "「.help」という見慣れないドメインが使われており、正規のサイトではありません。"
+  ],
+  "impersonated_brand": "ビューカード・JRE POINT",
+  "batch_seconds": 5.01
+ },
+ "hxxps://wudaogpt[.]com/buy/obgG7LgkKc": {
+  "index": 2,
+  "verdict": "suspicious",
+  "confidence": 70,
+  "reasons": [
+   "ドメインがブランド名と無関係な文字列になっています。",
+   "URLの構造が不自然で、詳細なサービス内容が分かりません。"
+  ],
+  "batch_seconds": 5.01
+ },
+ "hxxps://ticket[.]jsgcontracting[.]com/OfZdsccI/login": {
+  "index": 3,
+  "verdict": "suspicious",
+  "confidence": 75,
+  "reasons": [
+   "チケット販売を装った別会社の無関係なドメインが使用されています。",
+   "ログインページへ誘導する不審なパスが含まれています。"
+  ],
+  "batch_seconds": 5.01
+ },
+ "hxxps://gzhrktwx[.]com/content/ewvolnmzut": {
+  "index": 4,
+  "verdict": "suspicious",
+  "confidence": 60,
+  "reasons": [
+   "ランダムな文字列のようなドメイン名が使われています。",
+   "URLから正規の企業やサービスを特定できません。"
+  ],
+  "batch_seconds": 5.01
+ },
+ "hxxps://www[.]yyzbw[.]com/os93ss019321/Redeem[.]php": {
+  "index": 5,
+  "verdict": "suspicious",
+  "confidence": 70,
+  "reasons": [
+   "何らかの引き換えページを装っていますが、ドメインが怪しいです。",
+   "正規のサービス公式URLとは一致していません。"
+  ],
+  "batch_seconds": 5.01
+ },
+ "hxxps://xingyijj[.]com/content/nplqkcvzzp": {
+  "index": 6,
+  "verdict": "suspicious",
+  "confidence": 60,
+  "reasons": [
+   "ドメイン名が不規則なアルファベットの羅列になっています。",
+   "安全性が確認できないコンテンツページです。"
+  ],
+  "batch_seconds": 5.01
+ },
+ "hxxps://jrepointwq-ekinet[.]help/jrepoint-update": {
+  "index": 7,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "JRE POINTの更新を促す偽のサイトです。",
+   "公式のドメインではなく、詐欺によく使われる「.help」が使われています。"
+  ],
+  "impersonated_brand": "JRE POINT",
+  "batch_seconds": 5.01
+ },
+ "hxxps://myxiandao[.]net/fkend2h2": {
+  "index": 8,
+  "verdict": "suspicious",
+  "confidence": 60,
+  "reasons": [
+   "サービス内容が不明な中国系の個人ドメインのような構成になっています。"
+  ],
+  "batch_seconds": 5.01
+ },
+ "hxxps://ekinet-jrepointuwf[.]help/login_page": {
+  "index": 9,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "ビューカードやJRE POINTのログイン画面に似せていますが、公式ドメインではありません。",
+   "不審な「.help」ドメインでユーザーの情報を盗み取ろうとしています。"
+  ],
+  "impersonated_brand": "ビューカード・JRE POINT",
+  "batch_seconds": 5.01
+ },
+ "hxxps://jrepointqa-ekinet[.]help/jrepoint-update": {
+  "index": 10,
+  "verdict": "phishing",
+  "confidence": 95,
+  "reasons": [
+   "JRE POINTのサービスを装った詐欺サイトの可能性が非常に高いです。",
+   "公式ではない怪しいドメインで個人情報を入力させようとしています。"
+  ],
+  "impersonated_brand": "JRE POINT",
+  "batch_seconds": 5.01
  }
 }
