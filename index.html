@@ -116,7 +116,7 @@ const ASK_LO = 10, ASK_HI = 90;
 const KEY_NAME = "phishingGuard.geminiKey";
 const getKey = () => localStorage.getItem(KEY_NAME) || "";
 // 中継サーバー（worker/README.md）。ここに URL を書くと、キーを入れていない人も Gemini を使える
-const PROXY_URL = "";
+const PROXY_URL = "https://phishing-guard-gemini.kasaz1zou.workers.dev/";
 const geminiReady = () => Boolean(getKey() || PROXY_URL);
 
 async function askViaProxy(url) {

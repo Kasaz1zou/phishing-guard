@@ -13,7 +13,7 @@ APIキーは Cloudflare の中にだけ保存され、ページや GitHub には
    - 名前：`GEMINI_API_KEY`
    - 値：Gemini の APIキー
    - 「デプロイ」を押して保存
-5. 表示される URL（`https://phishing-guard-gemini.○○○.workers.dev`）を `index.html` の `PROXY_URL` に書く
+5. 表示される URL（`https://phishing-guard-gemini.kasaz1zou.workers.dev/`）を `index.html` の `PROXY_URL` に書く（設定済み）
 
 ## 注意
 
