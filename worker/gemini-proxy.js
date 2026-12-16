@@ -13,7 +13,7 @@
 
 const MODEL = "gemini-3.5-flash-lite";
 const ALLOWED_ORIGINS = ["https://kasaz1zou.github.io", "http://localhost:8765"];
-const RATE_PER_MIN = 10;
+const RATE_PER_MIN = 40;
 
 const SYSTEM_PROMPT = `あなたはフィッシングサイトを見分けるセキュリティ専門家です。
 与えられたURLから、そのページがフィッシングサイト（正規の企業やサービスを装って
