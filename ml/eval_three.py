@@ -22,12 +22,12 @@ import cascade_eval as ce  # noqa: E402
 from model import predict  # noqa: E402
 
 ROOT = ce.ROOT
-DATA = ROOT / "data" / "dataset-2026-12-16.csv"
+DATA = ROOT / "data" / "dataset-1000.csv"
 CACHE = ROOT / "results" / "gemini-batch-cache.json"        # 10件ずつまとめて聞いた結果（全400件）
 SINGLE = ROOT / "results" / "gemini-proxy-cache.json"       # 1件ずつ聞いた結果（一部）。一致率の確認に使う
 LO, HI = 0.10, 0.90
 SWEEP = [(0.4, 0.6), (0.3, 0.7), (0.2, 0.8), (0.1, 0.9), (0.05, 0.95), (0.02, 0.98)]
-ce.TEST_DAY = "2026-12-15T04"  # これより前に報告された PhishTank のURLだけを学習に使う
+ce.TEST_DAY = "2026-12-10"  # これより前に報告された PhishTank のURLだけを学習に使う
 
 
 def rates(y, pred, region, regions):
