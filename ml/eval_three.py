@@ -10,7 +10,7 @@ Gemini の答え: results/gemini-batch-cache.json（ml/ask_gemini_batch.py で10
 自作AIは、評価データと同じホスト・ドメインのURLを除いて学習し直したもの（ml/cascade_eval.py の train_fair）。
 二段構えは、スマホ用ページと同じ「自作AIの危険度が 10〜89% のときだけ Gemini に聞く」。
 
-使い方: python ml/eval_three.py → results/three.json, results/three.csv
+使い方: python ml/eval_three.py → results/three.json, results/three.csv, results/three-per-url.csv
 """
 import csv, json, sys, time
 from pathlib import Path
@@ -30,6 +30,14 @@ SWEEP = [(0.4, 0.6), (0.3, 0.7), (0.2, 0.8), (0.1, 0.9), (0.05, 0.95), (0.02, 0.
 ce.TEST_DAY = "2026-12-10"  # これより前に報告された PhishTank のURLだけを学習に使う
 
 
+def wilson(pct, n, z=1.96):
+    """割合（%）の95%信頼区間（Wilson法）"""
+    q = pct / 100
+    c = (q + z * z / (2 * n)) / (1 + z * z / n)
+    h = z * np.sqrt(q * (1 - q) / n + z * z / (4 * n * n)) / (1 + z * z / n)
+    return [round(100 * (c - h), 1), round(100 * (c + h), 1)]
+
+
 def rates(y, pred, region, regions):
     out = {}
     for name, sel in [("全体", None)] + [(r, r) for r in regions]:
@@ -42,6 +50,10 @@ def rates(y, pred, region, regions):
             "legit_correct": round(100 * np.mean([pred[i] == 0 for i in lg]), 1),    # 正規サイトを正規と判定できた割合
             "n_phish": len(ph), "n_legit": len(lg),
         }
+        o = out[name]
+        o["ci95"] = {"accuracy": wilson(o["accuracy"], len(idx)),
+                     "phish_detected": wilson(o["phish_detected"], len(ph)),
+                     "legit_correct": wilson(o["legit_correct"], len(lg))}
     return out
 
 
@@ -54,7 +66,8 @@ def main():
         if g is None or "verdict" not in g:
             continue
         rows.append({"url": ce.refang(r["url"]), "y": int(r["label"] == "phishing"), "region": r["region"],
-                     "gemini": int(g["verdict"] in ("phishing", "suspicious")), "sec": None, "raw": r["url"]})
+                     "gemini": int(g["verdict"] in ("phishing", "suspicious")), "sec": None, "raw": r["url"],
+                     "source": r["source"], "verdict": g["verdict"]})
     print(f"評価データ: {len(rows)} 件（Gemini の答えがあるもの）")
     model = ce.train_fair(rows)
     urls = [r["url"] for r in rows]
@@ -103,6 +116,15 @@ def main():
             for k in ["全体"] + regions:
                 s = m[k]
                 w.writerow([name, k, s["accuracy"], s["phish_detected"], s["legit_correct"], m["gemini_share"], m["avg_sec_per_url"]])
+
+    # URLごとの判定（見逃し・誤警告の内訳分析用。URLは無害化した形で保存）
+    with (out / "three-per-url.csv").open("w", encoding="utf-8", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["url", "label", "region", "source", "own_risk", "asked_gemini", "gemini_verdict",
+                    "own_pred", "gemini_pred", "two_stage_pred"])
+        for i, r in enumerate(rows):
+            w.writerow([r["raw"], r["y"], r["region"], r["source"], round(float(p[i]), 4), int(ask[i]),
+                        r["verdict"], int(own[i]), int(gem[i]), int(cas[i])])
 
     print(f"自作AI 1件 {own_ms:.3f} ms / Gemini 1件 平均 {gem_sec:.2f} 秒")
     print(f"{'方法':<10}{'対象':<4}{'正解率':>8}{'検出率':>8}{'正規OK':>8}{'Gemini':>8}{'秒/件':>8}")

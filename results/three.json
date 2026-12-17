@@ -1,11 +1,11 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "n": 1000,
  "band": [
   0.1,
   0.9
  ],
- "own_ms_per_url": 0.062,
+ "own_ms_per_url": 0.071,
  "gemini_sec_per_url": 1.2,
  "gemini_sec_median": 0.27,
  "agreement_single_vs_batch": 97.8,
@@ -222,7 +222,21 @@
    "phish_detected": 92.4,
    "legit_correct": 95.6,
    "n_phish": 500,
-   "n_legit": 500
+   "n_legit": 500,
+   "ci95": {
+    "accuracy": [
+     92.4,
+     95.3
+    ],
+    "phish_detected": [
+     89.7,
+     94.4
+    ],
+    "legit_correct": [
+     93.4,
+     97.1
+    ]
+   }
   },
   {
    "lo": 0.3,
@@ -232,7 +246,21 @@
    "phish_detected": 94.2,
    "legit_correct": 95.8,
    "n_phish": 500,
-   "n_legit": 500
+   "n_legit": 500,
+   "ci95": {
+    "accuracy": [
+     93.5,
+     96.2
+    ],
+    "phish_detected": [
+     91.8,
+     95.9
+    ],
+    "legit_correct": [
+     93.7,
+     97.2
+    ]
+   }
   },
   {
    "lo": 0.2,
@@ -242,7 +270,21 @@
    "phish_detected": 96.2,
    "legit_correct": 96.2,
    "n_phish": 500,
-   "n_legit": 500
+   "n_legit": 500,
+   "ci95": {
+    "accuracy": [
+     94.8,
+     97.2
+    ],
+    "phish_detected": [
+     94.1,
+     97.6
+    ],
+    "legit_correct": [
+     94.1,
+     97.6
+    ]
+   }
   },
   {
    "lo": 0.1,
@@ -252,7 +294,21 @@
    "phish_detected": 97.6,
    "legit_correct": 96.0,
    "n_phish": 500,
-   "n_legit": 500
+   "n_legit": 500,
+   "ci95": {
+    "accuracy": [
+     95.5,
+     97.7
+    ],
+    "phish_detected": [
+     95.9,
+     98.6
+    ],
+    "legit_correct": [
+     93.9,
+     97.4
+    ]
+   }
   },
   {
    "lo": 0.05,
@@ -262,7 +318,21 @@
    "phish_detected": 98.0,
    "legit_correct": 95.0,
    "n_phish": 500,
-   "n_legit": 500
+   "n_legit": 500,
+   "ci95": {
+    "accuracy": [
+     95.2,
+     97.5
+    ],
+    "phish_detected": [
+     96.4,
+     98.9
+    ],
+    "legit_correct": [
+     92.7,
+     96.6
+    ]
+   }
   },
   {
    "lo": 0.02,
@@ -272,7 +342,21 @@
    "phish_detected": 99.2,
    "legit_correct": 94.0,
    "n_phish": 500,
-   "n_legit": 500
+   "n_legit": 500,
+   "ci95": {
+    "accuracy": [
+     95.3,
+     97.6
+    ],
+    "phish_detected": [
+     98.0,
+     99.7
+    ],
+    "legit_correct": [
+     91.6,
+     95.8
+    ]
+   }
   }
  ]
 }
