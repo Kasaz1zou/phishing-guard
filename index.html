@@ -43,6 +43,7 @@
   footer a { color: var(--ai); }
   .gem { margin-top: 12px; padding: 12px 14px; border: 1px dashed #c9b6d8; border-radius: 10px; font-size: .9rem; }
   .gem b { color: var(--ai); }
+  .askgem { margin-top: 10px; width: 100%; padding: 12px; border: 1px solid var(--ai); border-radius: 10px; background: #fff; color: var(--ai); font-weight: 700; font-size: .95rem; }
   details { margin-top: 22px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; font-size: .9rem; }
   summary { cursor: pointer; font-weight: 700; }
   details input { margin: 8px 0; font-size: 16px; }
@@ -72,6 +73,7 @@
     <p class="score" id="score"></p>
     <ul id="reasons"></ul>
     <p class="gem" id="gem" hidden></p>
+    <button type="button" id="askGem" class="askgem" hidden>🤖 この結果が怪しいと思ったら Gemini にも聞く</button>
     <p class="advice" id="advice"></p>
   </section>
 
@@ -101,7 +103,7 @@
     JPCERT/CC・PhishTank のフィッシングURLで毎月学び直す自作AIと、URLのルールで判定しています。
     <span id="meta"></span>
     判定は目安です。「安全」でも、ID・パスワードやカード番号を入れる前に、公式アプリやブックマークから開き直しましょう。<br>
-    入力したURLはこの端末の中だけで判定します。Gemini を設定したときだけ、自作AIが迷ったURLを Google の Gemini に送ります。<br>
+    入力したURLはこの端末の中だけで判定します。自作AIが迷ったURLと、「Gemini にも聞く」を押したURLだけを Google の Gemini に送ります。<br>
     <a href="https://github.com/Kasaz1zou/phishing-guard">GitHub（Chrome 拡張機能版・研究データ）</a>
   </footer>
 </main>
@@ -129,6 +131,7 @@ async function askViaProxy(url) {
   return data;
 }
 let runId = 0;
+let last = null; // 最後に調べたURLの情報（手動で Gemini に聞くとき用）
 
 const $ = (id) => document.getElementById(id);
 let model, trusted;
@@ -184,8 +187,9 @@ function showGem(html) { $("gem").hidden = !html; $("gem").innerHTML = html || "
 const esc = (t) => String(t).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
 
 // 2段目：Gemini の答えで最終判定を決める
-async function secondStage(url, r, ruleScore, ml, id) {
-  showGem("🤖 自作AIが迷ったので、Gemini にも確認しています…");
+async function secondStage(url, r, ruleScore, ml, id, manual = false) {
+  $("askGem").hidden = true;
+  showGem(manual ? "🤖 Gemini にも確認しています…" : "🤖 自作AIが迷ったので、Gemini にも確認しています…");
   $("check").disabled = true;
   try {
     const ai = getKey() ? await askGemini({ apiKey: getKey(), url }) : await askViaProxy(url);
@@ -198,7 +202,9 @@ async function secondStage(url, r, ruleScore, ml, id) {
     r.score = Math.min(100, score);
     r.level = levelOf(r.score);
     render(r);
-    showGem(`<b>二段構え：</b>自作AIの危険度が ${ml}% で迷ったため、Gemini にも聞きました。<br>` +
+    const why = manual ? "あなたのリクエストで Gemini にも聞きました。" :
+      `<b>二段構え：</b>自作AIの危険度が ${ml}% で迷ったため、Gemini にも聞きました。`;
+    showGem(why + "<br>" +
       `Gemini の判定：<b>${esc(name)}</b>（自信 ${ai.confidence}%）` +
       (ai.impersonated_brand ? `／なりすまし：${esc(ai.impersonated_brand)}` : "") +
       `<br>${(ai.reasons || []).slice(0, 3).map((x) => "・" + esc(x)).join("<br>")}`);
@@ -236,14 +242,21 @@ function check() {
   if (r.userContent) r.reasons.push({ text: "誰でもページを作れるサービス上のページです。パスワードやカード番号を聞かれたら入力しないでください", weight: 0 });
 
   render(r);
+  $("askGem").hidden = true;
+  last = { url, r, ruleScore, ml, id };
   const unsure = ml !== null && ml >= ASK_LO && ml < ASK_HI;
   if (unsure && geminiReady()) secondStage(url, r, ruleScore, ml, id);
   else if (unsure) showGem("自作AIが迷っています（危険度 " + ml + "%）。下の設定で Gemini を使うと、二段構えで確かめられます。");
   else if (ml !== null && geminiReady()) showGem(`自作AIが自信を持って判定できた（危険度 ${ml}%）ので、Gemini には聞いていません。`);
   else showGem("");
+  // 自動で Gemini に聞かなかったときは、人が「怪しい」と思えば手動で聞けるようにする
+  if (!unsure && geminiReady()) $("askGem").hidden = false;
   $("result").scrollIntoView({ behavior: "smooth", block: "nearest" });
 }
 
+$("askGem").addEventListener("click", () => {
+  if (last && last.id === runId) secondStage(last.url, last.r, last.ruleScore, last.ml, last.id, true);
+});
 $("form").addEventListener("submit", (e) => { e.preventDefault(); if (model) check(); });
 $("paste").addEventListener("click", async () => {
   try { $("url").value = await navigator.clipboard.readText(); if (model) check(); }
