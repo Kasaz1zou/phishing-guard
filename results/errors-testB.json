@@ -1,0 +1,78 @@
+{
+ "errors": {
+  "own_pred": {
+   "missed": 48,
+   "missed_by_region": {
+    "海外": 28,
+    "日本": 20
+   },
+   "false_alarm": 23,
+   "false_alarm_by_region": {
+    "日本": 2,
+    "海外": 21
+   }
+  },
+  "gemini_pred": {
+   "missed": 5,
+   "missed_by_region": {
+    "海外": 4,
+    "日本": 1
+   },
+   "false_alarm": 45,
+   "false_alarm_by_region": {
+    "日本": 10,
+    "海外": 35
+   }
+  },
+  "two_stage_pred": {
+   "missed": 11,
+   "missed_by_region": {
+    "海外": 4,
+    "日本": 7
+   },
+   "false_alarm": 19,
+   "false_alarm_by_region": {
+    "海外": 19
+   }
+  }
+ },
+ "two_stage_by_stage": {
+  "missed": {
+   "lightweight_ai_confident_wrong": 9,
+   "gemini_wrong": 2,
+   "of_which_gemini_would_be_right": 7
+  },
+  "false_alarm": {
+   "lightweight_ai_confident_wrong": 2,
+   "gemini_wrong": 17,
+   "of_which_gemini_would_be_right": 1
+  }
+ },
+ "bands": {
+  "confident": {
+   "n": 696,
+   "lightweight_ai_accuracy": 98.4,
+   "gemini_accuracy": 95.5
+  },
+  "uncertain": {
+   "n": 304,
+   "lightweight_ai_accuracy": 80.3,
+   "gemini_accuracy": 93.8
+  }
+ },
+ "gemini_false_alarm_verdicts": {
+  "suspicious": 43,
+  "phishing": 2
+ },
+ "suspicious_as_safe": {
+  "gemini_only": {
+   "phish_detected": 66.6,
+   "legit_correct": 99.6
+  },
+  "two_stage": {
+   "phish_detected": 81.0,
+   "legit_correct": 99.6
+  }
+ },
+ "gemini_false_alarms_avoided_by_two_stage": 27
+}

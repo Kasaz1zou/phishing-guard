@@ -11,6 +11,7 @@ Gemini の答え: results/gemini-batch-cache.json（ml/ask_gemini_batch.py で10
 二段構えは、スマホ用ページと同じ「自作AIの危険度が 10〜89% のときだけ Gemini に聞く」。
 
 使い方: python ml/eval_three.py → results/three.json, results/three.csv, results/three-per-url.csv
+       python ml/eval_three.py dataset-testB.csv -testB → results/three-testB.json など（再現性の確認用）
 """
 import csv, json, sys, time
 from pathlib import Path
@@ -22,7 +23,8 @@ import cascade_eval as ce  # noqa: E402
 from model import predict  # noqa: E402
 
 ROOT = ce.ROOT
-DATA = ROOT / "data" / "dataset-1000.csv"
+DATA = ROOT / "data" / (sys.argv[1] if len(sys.argv) > 1 else "dataset-1000.csv")
+SUF = sys.argv[2] if len(sys.argv) > 2 else ""  # 出力ファイル名の後ろに付ける（例: -testB）
 CACHE = ROOT / "results" / "gemini-batch-cache.json"        # 10件ずつまとめて聞いた結果（全400件）
 SINGLE = ROOT / "results" / "gemini-proxy-cache.json"       # 1件ずつ聞いた結果（一部）。一致率の確認に使う
 LO, HI = 0.10, 0.90
@@ -108,8 +110,8 @@ def main():
         result["sweep"].append({"lo": lo, "hi": hi, "gemini_share": round(100 * a.mean(), 1), **r})
 
     out = ROOT / "results"
-    (out / "three.json").write_text(json.dumps(result, ensure_ascii=False, indent=1), encoding="utf-8")
-    with (out / "three.csv").open("w", encoding="utf-8", newline="") as f:
+    (out / "three.json".replace("three", "three" + SUF)).write_text(json.dumps(result, ensure_ascii=False, indent=1), encoding="utf-8")
+    with (out / "three.csv".replace("three", "three" + SUF)).open("w", encoding="utf-8", newline="") as f:
         w = csv.writer(f)
         w.writerow(["方法", "対象", "正解率", "フィッシング検出率", "正規を正しく判定", "Gemini利用率", "1件あたり秒"])
         for name, m in result["methods"].items():
@@ -118,7 +120,7 @@ def main():
                 w.writerow([name, k, s["accuracy"], s["phish_detected"], s["legit_correct"], m["gemini_share"], m["avg_sec_per_url"]])
 
     # URLごとの判定（見逃し・誤警告の内訳分析用。URLは無害化した形で保存）
-    with (out / "three-per-url.csv").open("w", encoding="utf-8", newline="") as f:
+    with (out / "three-per-url.csv".replace("three", "three" + SUF)).open("w", encoding="utf-8", newline="") as f:
         w = csv.writer(f)
         w.writerow(["url", "label", "region", "source", "own_risk", "asked_gemini", "gemini_verdict",
                     "own_pred", "gemini_pred", "two_stage_pred"])

@@ -1,0 +1,33 @@
+{
+  "n": 2000,
+  "two_stage_vs_own": {
+    "acc_diff_pt": 4.0,
+    "ci95_pt": [
+      2.9,
+      5.15
+    ],
+    "only_two_stage_correct": 107,
+    "only_own_correct": 27,
+    "mcnemar_p": 1.8e-12
+  },
+  "two_stage_vs_gemini": {
+    "acc_diff_pt": 1.3,
+    "ci95_pt": [
+      0.55,
+      2.1
+    ],
+    "only_two_stage_correct": 45,
+    "only_gemini_correct": 19,
+    "mcnemar_p": 0.0016
+  },
+  "gemini_vs_own": {
+    "acc_diff_pt": 2.7,
+    "ci95_pt": [
+      1.35,
+      4.1
+    ],
+    "only_gemini_correct": 126,
+    "only_own_correct": 72,
+    "mcnemar_p": 0.00015
+  }
+}

@@ -10,11 +10,12 @@
   4. Gemini の誤警告の答えの内訳（suspicious / phishing）
   5. 「suspicious（怪しい）」を安全扱いにした場合との比較
 """
-import collections, csv, json
+import collections, csv, json, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-rows = list(csv.DictReader((ROOT / "results" / "three-per-url.csv").open(encoding="utf-8")))
+SUF = sys.argv[1] if len(sys.argv) > 1 else ""  # 例: -testB
+rows = list(csv.DictReader((ROOT / "results" / f"three{SUF}-per-url.csv").open(encoding="utf-8")))
 for r in rows:
     for k in ["label", "asked_gemini", "own_pred", "gemini_pred", "two_stage_pred"]:
         r[k] = int(r[k])
@@ -56,5 +57,5 @@ for name, f in [("gemini_only", lambda r: int(r["gemini_verdict"] == "phishing")
         "legit_correct": round(100 * sum(1 - f(r) for r in lg) / len(lg), 1),
     }
 
-(ROOT / "results" / "errors.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+(ROOT / "results" / f"errors{SUF}.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
 print(json.dumps(out, ensure_ascii=False, indent=1))

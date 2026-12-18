@@ -1,0 +1,362 @@
+{
+ "date": "2026-12-18",
+ "n": 1000,
+ "band": [
+  0.1,
+  0.9
+ ],
+ "own_ms_per_url": 0.052,
+ "gemini_sec_per_url": 1.2,
+ "gemini_sec_median": 0.27,
+ "agreement_single_vs_batch": null,
+ "n_agreement": 0,
+ "methods": {
+  "自作AIだけ": {
+   "gemini_share": 0.0,
+   "avg_sec_per_url": 0.0,
+   "全体": {
+    "accuracy": 92.9,
+    "phish_detected": 90.4,
+    "legit_correct": 95.4,
+    "n_phish": 500,
+    "n_legit": 500,
+    "ci95": {
+     "accuracy": [
+      91.1,
+      94.3
+     ],
+     "phish_detected": [
+      87.5,
+      92.7
+     ],
+     "legit_correct": [
+      93.2,
+      96.9
+     ]
+    }
+   },
+   "日本": {
+    "accuracy": 95.6,
+    "phish_detected": 92.0,
+    "legit_correct": 99.2,
+    "n_phish": 250,
+    "n_legit": 250,
+    "ci95": {
+     "accuracy": [
+      93.4,
+      97.1
+     ],
+     "phish_detected": [
+      88.0,
+      94.8
+     ],
+     "legit_correct": [
+      97.1,
+      99.8
+     ]
+    }
+   },
+   "海外": {
+    "accuracy": 90.2,
+    "phish_detected": 88.8,
+    "legit_correct": 91.6,
+    "n_phish": 250,
+    "n_legit": 250,
+    "ci95": {
+     "accuracy": [
+      87.3,
+      92.5
+     ],
+     "phish_detected": [
+      84.3,
+      92.1
+     ],
+     "legit_correct": [
+      87.5,
+      94.4
+     ]
+    }
+   }
+  },
+  "Geminiだけ": {
+   "gemini_share": 100.0,
+   "avg_sec_per_url": 1.204,
+   "全体": {
+    "accuracy": 95.0,
+    "phish_detected": 99.0,
+    "legit_correct": 91.0,
+    "n_phish": 500,
+    "n_legit": 500,
+    "ci95": {
+     "accuracy": [
+      93.5,
+      96.2
+     ],
+     "phish_detected": [
+      97.7,
+      99.6
+     ],
+     "legit_correct": [
+      88.2,
+      93.2
+     ]
+    }
+   },
+   "日本": {
+    "accuracy": 97.8,
+    "phish_detected": 99.6,
+    "legit_correct": 96.0,
+    "n_phish": 250,
+    "n_legit": 250,
+    "ci95": {
+     "accuracy": [
+      96.1,
+      98.8
+     ],
+     "phish_detected": [
+      97.8,
+      99.9
+     ],
+     "legit_correct": [
+      92.8,
+      97.8
+     ]
+    }
+   },
+   "海外": {
+    "accuracy": 92.2,
+    "phish_detected": 98.4,
+    "legit_correct": 86.0,
+    "n_phish": 250,
+    "n_legit": 250,
+    "ci95": {
+     "accuracy": [
+      89.5,
+      94.2
+     ],
+     "phish_detected": [
+      96.0,
+      99.4
+     ],
+     "legit_correct": [
+      81.2,
+      89.8
+     ]
+    }
+   }
+  },
+  "二段構え": {
+   "gemini_share": 30.4,
+   "avg_sec_per_url": 0.366,
+   "全体": {
+    "accuracy": 97.0,
+    "phish_detected": 97.8,
+    "legit_correct": 96.2,
+    "n_phish": 500,
+    "n_legit": 500,
+    "ci95": {
+     "accuracy": [
+      95.7,
+      97.9
+     ],
+     "phish_detected": [
+      96.1,
+      98.8
+     ],
+     "legit_correct": [
+      94.1,
+      97.6
+     ]
+    }
+   },
+   "日本": {
+    "accuracy": 98.6,
+    "phish_detected": 97.2,
+    "legit_correct": 100.0,
+    "n_phish": 250,
+    "n_legit": 250,
+    "ci95": {
+     "accuracy": [
+      97.1,
+      99.3
+     ],
+     "phish_detected": [
+      94.3,
+      98.6
+     ],
+     "legit_correct": [
+      98.5,
+      100.0
+     ]
+    }
+   },
+   "海外": {
+    "accuracy": 95.4,
+    "phish_detected": 98.4,
+    "legit_correct": 92.4,
+    "n_phish": 250,
+    "n_legit": 250,
+    "ci95": {
+     "accuracy": [
+      93.2,
+      96.9
+     ],
+     "phish_detected": [
+      96.0,
+      99.4
+     ],
+     "legit_correct": [
+      88.4,
+      95.1
+     ]
+    }
+   }
+  }
+ },
+ "sweep": [
+  {
+   "lo": 0.4,
+   "hi": 0.6,
+   "gemini_share": 5.3,
+   "accuracy": 94.6,
+   "phish_detected": 92.8,
+   "legit_correct": 96.4,
+   "n_phish": 500,
+   "n_legit": 500,
+   "ci95": {
+    "accuracy": [
+     93.0,
+     95.8
+    ],
+    "phish_detected": [
+     90.2,
+     94.8
+    ],
+    "legit_correct": [
+     94.4,
+     97.7
+    ]
+   }
+  },
+  {
+   "lo": 0.3,
+   "hi": 0.7,
+   "gemini_share": 10.5,
+   "accuracy": 95.6,
+   "phish_detected": 94.8,
+   "legit_correct": 96.4,
+   "n_phish": 500,
+   "n_legit": 500,
+   "ci95": {
+    "accuracy": [
+     94.1,
+     96.7
+    ],
+    "phish_detected": [
+     92.5,
+     96.4
+    ],
+    "legit_correct": [
+     94.4,
+     97.7
+    ]
+   }
+  },
+  {
+   "lo": 0.2,
+   "hi": 0.8,
+   "gemini_share": 16.9,
+   "accuracy": 96.3,
+   "phish_detected": 96.2,
+   "legit_correct": 96.4,
+   "n_phish": 500,
+   "n_legit": 500,
+   "ci95": {
+    "accuracy": [
+     94.9,
+     97.3
+    ],
+    "phish_detected": [
+     94.1,
+     97.6
+    ],
+    "legit_correct": [
+     94.4,
+     97.7
+    ]
+   }
+  },
+  {
+   "lo": 0.1,
+   "hi": 0.9,
+   "gemini_share": 30.4,
+   "accuracy": 97.0,
+   "phish_detected": 97.8,
+   "legit_correct": 96.2,
+   "n_phish": 500,
+   "n_legit": 500,
+   "ci95": {
+    "accuracy": [
+     95.7,
+     97.9
+    ],
+    "phish_detected": [
+     96.1,
+     98.8
+    ],
+    "legit_correct": [
+     94.1,
+     97.6
+    ]
+   }
+  },
+  {
+   "lo": 0.05,
+   "hi": 0.95,
+   "gemini_share": 43.8,
+   "accuracy": 96.6,
+   "phish_detected": 98.4,
+   "legit_correct": 94.8,
+   "n_phish": 500,
+   "n_legit": 500,
+   "ci95": {
+    "accuracy": [
+     95.3,
+     97.6
+    ],
+    "phish_detected": [
+     96.9,
+     99.2
+    ],
+    "legit_correct": [
+     92.5,
+     96.4
+    ]
+   }
+  },
+  {
+   "lo": 0.02,
+   "hi": 0.98,
+   "gemini_share": 60.1,
+   "accuracy": 95.9,
+   "phish_detected": 98.6,
+   "legit_correct": 93.2,
+   "n_phish": 500,
+   "n_legit": 500,
+   "ci95": {
+    "accuracy": [
+     94.5,
+     97.0
+    ],
+    "phish_detected": [
+     97.1,
+     99.3
+    ],
+    "legit_correct": [
+     90.6,
+     95.1
+    ]
+   }
+  }
+ ]
+}
